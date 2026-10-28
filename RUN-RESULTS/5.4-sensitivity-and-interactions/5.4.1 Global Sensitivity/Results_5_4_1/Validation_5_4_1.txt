@@ -1,0 +1,21 @@
+[PASS] Section 5.4.1. Sensitivity screening. Version 1.0.
+Input: Table_5_2_Scenario_Policy_Outcomes.csv
+LHS scenarios: 128; four policies paired: yes; complete trajectories simulated in Vensim during Section 5.2
+Other baseline, boundary, stress scenarios excluded from sampled sensitivity analysis.
+Five varying uncertainty inputs; agent tuning values were FIXED during these scenarios.
+PRCC: partial rank correlation; controls other 4 inputs; monotonic screening, not Sobol indices.
+Spearman rho included as marginal cross-check.
+Bootstrap: 400 scenario-level resamples; intervals reflect sampled design, not empirical real-world confidence intervals.
+Random forest: 5-fold held-out validation, min_samples_leaf=3, 140 trees per fold.
+Permutation importance measured on held-out folds as test R2 deterioration; NOT causal.
+Matched advantage = CRP(Adaptive) minus CRP(comparator) in identical uncertainty vectors.
+Regime thresholds, interactions, agent tuning and genuine variance decomposition need separate validation/design.
+
+Key screening results:
+Adaptive CRP: strongest PRCC Reactive Repair Workload Intensity: -0.908 (bootstrap interval -0.943 to -0.864)
+Adaptive - Rule-Based CRP: strongest PRCC Return Capture Fraction: -0.514 (bootstrap interval -0.641 to -0.349)
+Adaptive - Fixed Transfer 10 CRP: strongest PRCC Reactive Repair Workload Intensity: +0.761 (bootstrap interval +0.647 to +0.844)
+Random-forest median held-out R2:
+  Adaptive - Fixed Transfer 10 CRP: 0.730
+  Adaptive - Rule-Based CRP: 0.741
+  Adaptive CRP: 0.976

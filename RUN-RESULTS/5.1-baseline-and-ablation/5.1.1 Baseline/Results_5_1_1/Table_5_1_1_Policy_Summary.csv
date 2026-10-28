@@ -1,0 +1,8 @@
+﻿Run,Policy,Cumulative Useful Service (service units),Cumulative Virgin Material (kg),Circular Resource Productivity (service units/kg),Final Recovery Backlog (products),Peak Recovery Backlog (products),Time Integrated Recovery Backlog (product-months),Final Repair Work Backlog (labor hours),Peak Repair Work Backlog (labor hours),Time Integrated Repair Backlog (labor-hour-months),Cumulative Recycling Processing (products),Cumulative Second-Use Reentry (products),Cumulative Qualified Secondary Material Receipt (kg),Initial Labor Transfer Rate (labor hours/month),Final Labor Transfer Rate (labor hours/month),CRP Change vs Rule-Based (%)
+1,Fixed Routing,7769268.7,798963.8,9.7241811,12883.2,12883.2,773504.87,374.494,400,40918.082,42000,21600,199920,0,0,-4.3482541
+2,Rule-Based,7769268.7,764222.83,10.166235,5083.2,5083.2,305504.19,374.494,400,40918.082,49800,21600,237048,0,0,0
+3,Adaptive,7767050.7,763353.19,10.174911,4858.3,4858.3,289597.86,376.077,400,41141.727,49992.121,21600,237962.5,6.90192,0.584625,0.085342276
+4,Fixed Transfer 5,7759752.7,759734.62,10.213768,3890.57,3890.57,233952.53,388.576,400,42177.854,50820,21600,241903.2,5,5,0.46755473
+5,Fixed Transfer 10,7748433.6,755262.92,10.259253,2699.09,2699.09,162461.79,405.1,405.1,43619.12,51840,21600,246758.4,10,10,0.91497583
+6,Fixed Transfer 15,7734617.2,752004.84,10.285329,1804.47,1804.47,120335.24,424.886,424.886,45291.434,52608.996,21600,250418.83,15,15,1.1714688
+7,Fixed Transfer 20,7717090.5,749661.19,10.294104,1133.03,1133.03,96905.725,449.188,449.188,47265.725,53189.915,21600,253184,20,20,1.2577865

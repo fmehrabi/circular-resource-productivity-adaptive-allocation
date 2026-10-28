@@ -1,0 +1,16 @@
+Target,Parameter,mean,std
+Adaptive - Fixed Transfer 10 CRP,Reactive Repair Workload Intensity,1.6152292827788464,0.4688369427606567
+Adaptive - Fixed Transfer 10 CRP,Return Capture Fraction,0.023496814450519644,0.042566486108101646
+Adaptive - Fixed Transfer 10 CRP,Second Use Demand Share,-0.013708614257763674,0.021149363561271707
+Adaptive - Fixed Transfer 10 CRP,Verified Records per Resolved Product,-0.0030550310515394695,0.016825135265941978
+Adaptive - Fixed Transfer 10 CRP,Virgin Material Availability Rate,0.008291963822235576,0.0310024682345656
+Adaptive - Rule-Based CRP,Reactive Repair Workload Intensity,1.07468748520249,0.5973641576351436
+Adaptive - Rule-Based CRP,Return Capture Fraction,0.8369745412369,0.48506955026202847
+Adaptive - Rule-Based CRP,Second Use Demand Share,-0.0034844389623409243,0.012208837901044097
+Adaptive - Rule-Based CRP,Verified Records per Resolved Product,0.006411074637770858,0.00850574399530459
+Adaptive - Rule-Based CRP,Virgin Material Availability Rate,0.009249275313878702,0.020208693829219006
+Adaptive CRP,Reactive Repair Workload Intensity,1.6880949578330924,0.4100975077310242
+Adaptive CRP,Return Capture Fraction,0.0033621040875529305,0.004463319003678136
+Adaptive CRP,Second Use Demand Share,0.0032382683186610696,0.0019292942282299445
+Adaptive CRP,Verified Records per Resolved Product,-2.194668288045265e-05,0.0020285676202677592
+Adaptive CRP,Virgin Material Availability Rate,0.05965066379769916,0.022459034046937176

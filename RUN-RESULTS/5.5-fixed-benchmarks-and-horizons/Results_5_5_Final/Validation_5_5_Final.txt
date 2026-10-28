@@ -1,0 +1,11 @@
+Section 5.5 final run audit
+Matched Vensim design: 16 contexts x 7 policies = 112 runs
+Only 16 intentionally selected conditions for fixed-rate robustness; do not interpret frequencies as probabilities.
+CRP = trapezoidal integral of useful service / trapezoidal integral of virgin material.
+Fixed benchmark grid specified ex ante (5,10,15,20), no ex-post best-fixed claim.
+Max absolute physical-material balance discrepancy (kg): 2.346625
+A nonzero integration/export discrepancy does not certify the physical balance; review if unexpectedly large.
+Fixed Transfer 10: median CRP advantage (Adaptive - fixed) = 0.289257; median service % = 10.803; positive CRP scenarios = 15/16
+Fixed Transfer 15: median CRP advantage (Adaptive - fixed) = 0.402226; median service % = 17.609; positive CRP scenarios = 15/16
+Fixed Transfer 20: median CRP advantage (Adaptive - fixed) = 0.501418; median service % = 26.895; positive CRP scenarios = 15/16
+Fixed Transfer 5: median CRP advantage (Adaptive - fixed) = 0.160042; median service % = 5.246; positive CRP scenarios = 14/16

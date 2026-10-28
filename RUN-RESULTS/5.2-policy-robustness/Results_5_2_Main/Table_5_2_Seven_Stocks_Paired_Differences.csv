@@ -1,0 +1,3585 @@
+Scenario_ID,Stock,Policy,Final_Difference_vs_RuleBased
+LHS_000,Products in Use,Fixed Routing,0.0
+LHS_001,Products in Use,Fixed Routing,0.0
+LHS_002,Products in Use,Fixed Routing,-2188.7999999999956
+LHS_003,Products in Use,Fixed Routing,-4386.800000000003
+LHS_004,Products in Use,Fixed Routing,-21.0
+LHS_005,Products in Use,Fixed Routing,0.0
+LHS_006,Products in Use,Fixed Routing,-2938.5
+LHS_007,Products in Use,Fixed Routing,-2026.5999999999913
+LHS_008,Products in Use,Fixed Routing,-2271.600000000006
+LHS_009,Products in Use,Fixed Routing,0.0
+LHS_010,Products in Use,Fixed Routing,0.0
+LHS_011,Products in Use,Fixed Routing,0.0
+LHS_012,Products in Use,Fixed Routing,0.0
+LHS_013,Products in Use,Fixed Routing,-33.39999999999418
+LHS_014,Products in Use,Fixed Routing,0.0
+LHS_015,Products in Use,Fixed Routing,0.0
+LHS_016,Products in Use,Fixed Routing,0.0
+LHS_017,Products in Use,Fixed Routing,0.0
+LHS_018,Products in Use,Fixed Routing,0.0
+LHS_019,Products in Use,Fixed Routing,-570.0
+LHS_020,Products in Use,Fixed Routing,-1752.1000000000058
+LHS_021,Products in Use,Fixed Routing,0.0
+LHS_022,Products in Use,Fixed Routing,0.0
+LHS_023,Products in Use,Fixed Routing,0.0
+LHS_024,Products in Use,Fixed Routing,-1244.5
+LHS_025,Products in Use,Fixed Routing,0.0
+LHS_026,Products in Use,Fixed Routing,-3290.0
+LHS_027,Products in Use,Fixed Routing,-2030.2000000000044
+LHS_028,Products in Use,Fixed Routing,0.0
+LHS_029,Products in Use,Fixed Routing,0.0
+LHS_030,Products in Use,Fixed Routing,0.0
+LHS_031,Products in Use,Fixed Routing,0.0
+LHS_032,Products in Use,Fixed Routing,0.0
+LHS_033,Products in Use,Fixed Routing,0.0
+LHS_034,Products in Use,Fixed Routing,0.0
+LHS_035,Products in Use,Fixed Routing,0.0
+LHS_036,Products in Use,Fixed Routing,-79.80000000000291
+LHS_037,Products in Use,Fixed Routing,0.0
+LHS_038,Products in Use,Fixed Routing,0.0
+LHS_039,Products in Use,Fixed Routing,-4745.5
+LHS_040,Products in Use,Fixed Routing,-355.6000000000058
+LHS_041,Products in Use,Fixed Routing,-787.3999999999942
+LHS_042,Products in Use,Fixed Routing,-2.8000000000029104
+LHS_043,Products in Use,Fixed Routing,0.0
+LHS_044,Products in Use,Fixed Routing,0.0
+LHS_045,Products in Use,Fixed Routing,0.0
+LHS_046,Products in Use,Fixed Routing,-3591.199999999997
+LHS_047,Products in Use,Fixed Routing,-2138.300000000003
+LHS_048,Products in Use,Fixed Routing,0.0
+LHS_049,Products in Use,Fixed Routing,-2235.0999999999913
+LHS_050,Products in Use,Fixed Routing,0.0
+LHS_051,Products in Use,Fixed Routing,0.0
+LHS_052,Products in Use,Fixed Routing,0.0
+LHS_053,Products in Use,Fixed Routing,-1877.8999999999942
+LHS_054,Products in Use,Fixed Routing,-791.4000000000015
+LHS_055,Products in Use,Fixed Routing,0.0
+LHS_056,Products in Use,Fixed Routing,-2093.899999999994
+LHS_057,Products in Use,Fixed Routing,0.0
+LHS_058,Products in Use,Fixed Routing,-1996.8999999999942
+LHS_059,Products in Use,Fixed Routing,0.0
+LHS_060,Products in Use,Fixed Routing,0.0
+LHS_061,Products in Use,Fixed Routing,-279.20000000000437
+LHS_062,Products in Use,Fixed Routing,-1663.800000000003
+LHS_063,Products in Use,Fixed Routing,-264.3999999999942
+LHS_064,Products in Use,Fixed Routing,0.0
+LHS_065,Products in Use,Fixed Routing,-1232.0999999999985
+LHS_066,Products in Use,Fixed Routing,0.0
+LHS_067,Products in Use,Fixed Routing,-2715.2000000000116
+LHS_068,Products in Use,Fixed Routing,-500.79999999998836
+LHS_069,Products in Use,Fixed Routing,0.0
+LHS_070,Products in Use,Fixed Routing,-1257.0999999999913
+LHS_071,Products in Use,Fixed Routing,-377.0
+LHS_072,Products in Use,Fixed Routing,0.0
+LHS_073,Products in Use,Fixed Routing,-1.4000000000014552
+LHS_074,Products in Use,Fixed Routing,0.0
+LHS_075,Products in Use,Fixed Routing,0.0
+LHS_076,Products in Use,Fixed Routing,-3.1000000000058208
+LHS_077,Products in Use,Fixed Routing,0.0
+LHS_078,Products in Use,Fixed Routing,0.0
+LHS_079,Products in Use,Fixed Routing,0.0
+LHS_080,Products in Use,Fixed Routing,0.0
+LHS_081,Products in Use,Fixed Routing,-1729.699999999997
+LHS_082,Products in Use,Fixed Routing,-1331.6000000000058
+LHS_083,Products in Use,Fixed Routing,0.0
+LHS_084,Products in Use,Fixed Routing,0.0
+LHS_085,Products in Use,Fixed Routing,0.0
+LHS_086,Products in Use,Fixed Routing,0.0
+LHS_087,Products in Use,Fixed Routing,0.0
+LHS_088,Products in Use,Fixed Routing,-2410.800000000003
+LHS_089,Products in Use,Fixed Routing,0.0
+LHS_090,Products in Use,Fixed Routing,0.0
+LHS_091,Products in Use,Fixed Routing,0.0
+LHS_092,Products in Use,Fixed Routing,0.0
+LHS_093,Products in Use,Fixed Routing,0.0
+LHS_094,Products in Use,Fixed Routing,-3017.5
+LHS_095,Products in Use,Fixed Routing,0.0
+LHS_096,Products in Use,Fixed Routing,-230.20000000001164
+LHS_097,Products in Use,Fixed Routing,0.0
+LHS_098,Products in Use,Fixed Routing,0.0
+LHS_099,Products in Use,Fixed Routing,0.0
+LHS_100,Products in Use,Fixed Routing,0.0
+LHS_101,Products in Use,Fixed Routing,0.0
+LHS_102,Products in Use,Fixed Routing,0.0
+LHS_103,Products in Use,Fixed Routing,0.0
+LHS_104,Products in Use,Fixed Routing,-589.8000000000029
+LHS_105,Products in Use,Fixed Routing,-5189.800000000003
+LHS_106,Products in Use,Fixed Routing,-605.6000000000058
+LHS_107,Products in Use,Fixed Routing,-2679.0
+LHS_108,Products in Use,Fixed Routing,0.0
+LHS_109,Products in Use,Fixed Routing,-2070.300000000003
+LHS_110,Products in Use,Fixed Routing,-1735.2000000000044
+LHS_111,Products in Use,Fixed Routing,-1444.5
+LHS_112,Products in Use,Fixed Routing,0.0
+LHS_113,Products in Use,Fixed Routing,-1025.0
+LHS_114,Products in Use,Fixed Routing,-1893.2000000000044
+LHS_115,Products in Use,Fixed Routing,0.0
+LHS_116,Products in Use,Fixed Routing,0.0
+LHS_117,Products in Use,Fixed Routing,-2691.5999999999913
+LHS_118,Products in Use,Fixed Routing,0.0
+LHS_119,Products in Use,Fixed Routing,0.0
+LHS_120,Products in Use,Fixed Routing,0.0
+LHS_121,Products in Use,Fixed Routing,0.0
+LHS_122,Products in Use,Fixed Routing,-1375.199999999997
+LHS_123,Products in Use,Fixed Routing,-5221.0
+LHS_124,Products in Use,Fixed Routing,0.0
+LHS_125,Products in Use,Fixed Routing,-4937.999999999993
+LHS_126,Products in Use,Fixed Routing,-2122.0
+LHS_127,Products in Use,Fixed Routing,-1078.3999999999942
+LHS_000,Products in Use,Rule-Based,0.0
+LHS_001,Products in Use,Rule-Based,0.0
+LHS_002,Products in Use,Rule-Based,0.0
+LHS_003,Products in Use,Rule-Based,0.0
+LHS_004,Products in Use,Rule-Based,0.0
+LHS_005,Products in Use,Rule-Based,0.0
+LHS_006,Products in Use,Rule-Based,0.0
+LHS_007,Products in Use,Rule-Based,0.0
+LHS_008,Products in Use,Rule-Based,0.0
+LHS_009,Products in Use,Rule-Based,0.0
+LHS_010,Products in Use,Rule-Based,0.0
+LHS_011,Products in Use,Rule-Based,0.0
+LHS_012,Products in Use,Rule-Based,0.0
+LHS_013,Products in Use,Rule-Based,0.0
+LHS_014,Products in Use,Rule-Based,0.0
+LHS_015,Products in Use,Rule-Based,0.0
+LHS_016,Products in Use,Rule-Based,0.0
+LHS_017,Products in Use,Rule-Based,0.0
+LHS_018,Products in Use,Rule-Based,0.0
+LHS_019,Products in Use,Rule-Based,0.0
+LHS_020,Products in Use,Rule-Based,0.0
+LHS_021,Products in Use,Rule-Based,0.0
+LHS_022,Products in Use,Rule-Based,0.0
+LHS_023,Products in Use,Rule-Based,0.0
+LHS_024,Products in Use,Rule-Based,0.0
+LHS_025,Products in Use,Rule-Based,0.0
+LHS_026,Products in Use,Rule-Based,0.0
+LHS_027,Products in Use,Rule-Based,0.0
+LHS_028,Products in Use,Rule-Based,0.0
+LHS_029,Products in Use,Rule-Based,0.0
+LHS_030,Products in Use,Rule-Based,0.0
+LHS_031,Products in Use,Rule-Based,0.0
+LHS_032,Products in Use,Rule-Based,0.0
+LHS_033,Products in Use,Rule-Based,0.0
+LHS_034,Products in Use,Rule-Based,0.0
+LHS_035,Products in Use,Rule-Based,0.0
+LHS_036,Products in Use,Rule-Based,0.0
+LHS_037,Products in Use,Rule-Based,0.0
+LHS_038,Products in Use,Rule-Based,0.0
+LHS_039,Products in Use,Rule-Based,0.0
+LHS_040,Products in Use,Rule-Based,0.0
+LHS_041,Products in Use,Rule-Based,0.0
+LHS_042,Products in Use,Rule-Based,0.0
+LHS_043,Products in Use,Rule-Based,0.0
+LHS_044,Products in Use,Rule-Based,0.0
+LHS_045,Products in Use,Rule-Based,0.0
+LHS_046,Products in Use,Rule-Based,0.0
+LHS_047,Products in Use,Rule-Based,0.0
+LHS_048,Products in Use,Rule-Based,0.0
+LHS_049,Products in Use,Rule-Based,0.0
+LHS_050,Products in Use,Rule-Based,0.0
+LHS_051,Products in Use,Rule-Based,0.0
+LHS_052,Products in Use,Rule-Based,0.0
+LHS_053,Products in Use,Rule-Based,0.0
+LHS_054,Products in Use,Rule-Based,0.0
+LHS_055,Products in Use,Rule-Based,0.0
+LHS_056,Products in Use,Rule-Based,0.0
+LHS_057,Products in Use,Rule-Based,0.0
+LHS_058,Products in Use,Rule-Based,0.0
+LHS_059,Products in Use,Rule-Based,0.0
+LHS_060,Products in Use,Rule-Based,0.0
+LHS_061,Products in Use,Rule-Based,0.0
+LHS_062,Products in Use,Rule-Based,0.0
+LHS_063,Products in Use,Rule-Based,0.0
+LHS_064,Products in Use,Rule-Based,0.0
+LHS_065,Products in Use,Rule-Based,0.0
+LHS_066,Products in Use,Rule-Based,0.0
+LHS_067,Products in Use,Rule-Based,0.0
+LHS_068,Products in Use,Rule-Based,0.0
+LHS_069,Products in Use,Rule-Based,0.0
+LHS_070,Products in Use,Rule-Based,0.0
+LHS_071,Products in Use,Rule-Based,0.0
+LHS_072,Products in Use,Rule-Based,0.0
+LHS_073,Products in Use,Rule-Based,0.0
+LHS_074,Products in Use,Rule-Based,0.0
+LHS_075,Products in Use,Rule-Based,0.0
+LHS_076,Products in Use,Rule-Based,0.0
+LHS_077,Products in Use,Rule-Based,0.0
+LHS_078,Products in Use,Rule-Based,0.0
+LHS_079,Products in Use,Rule-Based,0.0
+LHS_080,Products in Use,Rule-Based,0.0
+LHS_081,Products in Use,Rule-Based,0.0
+LHS_082,Products in Use,Rule-Based,0.0
+LHS_083,Products in Use,Rule-Based,0.0
+LHS_084,Products in Use,Rule-Based,0.0
+LHS_085,Products in Use,Rule-Based,0.0
+LHS_086,Products in Use,Rule-Based,0.0
+LHS_087,Products in Use,Rule-Based,0.0
+LHS_088,Products in Use,Rule-Based,0.0
+LHS_089,Products in Use,Rule-Based,0.0
+LHS_090,Products in Use,Rule-Based,0.0
+LHS_091,Products in Use,Rule-Based,0.0
+LHS_092,Products in Use,Rule-Based,0.0
+LHS_093,Products in Use,Rule-Based,0.0
+LHS_094,Products in Use,Rule-Based,0.0
+LHS_095,Products in Use,Rule-Based,0.0
+LHS_096,Products in Use,Rule-Based,0.0
+LHS_097,Products in Use,Rule-Based,0.0
+LHS_098,Products in Use,Rule-Based,0.0
+LHS_099,Products in Use,Rule-Based,0.0
+LHS_100,Products in Use,Rule-Based,0.0
+LHS_101,Products in Use,Rule-Based,0.0
+LHS_102,Products in Use,Rule-Based,0.0
+LHS_103,Products in Use,Rule-Based,0.0
+LHS_104,Products in Use,Rule-Based,0.0
+LHS_105,Products in Use,Rule-Based,0.0
+LHS_106,Products in Use,Rule-Based,0.0
+LHS_107,Products in Use,Rule-Based,0.0
+LHS_108,Products in Use,Rule-Based,0.0
+LHS_109,Products in Use,Rule-Based,0.0
+LHS_110,Products in Use,Rule-Based,0.0
+LHS_111,Products in Use,Rule-Based,0.0
+LHS_112,Products in Use,Rule-Based,0.0
+LHS_113,Products in Use,Rule-Based,0.0
+LHS_114,Products in Use,Rule-Based,0.0
+LHS_115,Products in Use,Rule-Based,0.0
+LHS_116,Products in Use,Rule-Based,0.0
+LHS_117,Products in Use,Rule-Based,0.0
+LHS_118,Products in Use,Rule-Based,0.0
+LHS_119,Products in Use,Rule-Based,0.0
+LHS_120,Products in Use,Rule-Based,0.0
+LHS_121,Products in Use,Rule-Based,0.0
+LHS_122,Products in Use,Rule-Based,0.0
+LHS_123,Products in Use,Rule-Based,0.0
+LHS_124,Products in Use,Rule-Based,0.0
+LHS_125,Products in Use,Rule-Based,0.0
+LHS_126,Products in Use,Rule-Based,0.0
+LHS_127,Products in Use,Rule-Based,0.0
+LHS_000,Products in Use,Adaptive,-1.5
+LHS_001,Products in Use,Adaptive,-1.1999999999970896
+LHS_002,Products in Use,Adaptive,66.5
+LHS_003,Products in Use,Adaptive,-7.30000000000291
+LHS_004,Products in Use,Adaptive,0.09999999999854481
+LHS_005,Products in Use,Adaptive,-0.9000000000087311
+LHS_006,Products in Use,Adaptive,9.30000000000291
+LHS_007,Products in Use,Adaptive,-1.2999999999883585
+LHS_008,Products in Use,Adaptive,15.30000000000291
+LHS_009,Products in Use,Adaptive,0.0
+LHS_010,Products in Use,Adaptive,3.0
+LHS_011,Products in Use,Adaptive,0.3000000000029104
+LHS_012,Products in Use,Adaptive,13.30000000000291
+LHS_013,Products in Use,Adaptive,-0.19999999999708962
+LHS_014,Products in Use,Adaptive,-2.5
+LHS_015,Products in Use,Adaptive,-5.19999999999709
+LHS_016,Products in Use,Adaptive,-6.0
+LHS_017,Products in Use,Adaptive,-2.8999999999941792
+LHS_018,Products in Use,Adaptive,-1.9000000000087311
+LHS_019,Products in Use,Adaptive,0.09999999999126885
+LHS_020,Products in Use,Adaptive,54.5
+LHS_021,Products in Use,Adaptive,-0.5
+LHS_022,Products in Use,Adaptive,-0.8999999999941792
+LHS_023,Products in Use,Adaptive,-1.0
+LHS_024,Products in Use,Adaptive,13.599999999991269
+LHS_025,Products in Use,Adaptive,0.0
+LHS_026,Products in Use,Adaptive,-10.599999999991269
+LHS_027,Products in Use,Adaptive,54.69999999999709
+LHS_028,Products in Use,Adaptive,-2.8999999999941792
+LHS_029,Products in Use,Adaptive,14.39999999999418
+LHS_030,Products in Use,Adaptive,-11.60000000000582
+LHS_031,Products in Use,Adaptive,-1.3000000000029104
+LHS_032,Products in Use,Adaptive,1.3999999999941792
+LHS_033,Products in Use,Adaptive,53.60000000000582
+LHS_034,Products in Use,Adaptive,0.9000000000087311
+LHS_035,Products in Use,Adaptive,7.700000000004366
+LHS_036,Products in Use,Adaptive,0.10000000000582077
+LHS_037,Products in Use,Adaptive,47.70000000001164
+LHS_038,Products in Use,Adaptive,20.5
+LHS_039,Products in Use,Adaptive,46.900000000001455
+LHS_040,Products in Use,Adaptive,-0.5
+LHS_041,Products in Use,Adaptive,41.90000000000873
+LHS_042,Products in Use,Adaptive,12.69999999999709
+LHS_043,Products in Use,Adaptive,0.9000000000087311
+LHS_044,Products in Use,Adaptive,-1.1999999999970896
+LHS_045,Products in Use,Adaptive,6.100000000005821
+LHS_046,Products in Use,Adaptive,-12.299999999988358
+LHS_047,Products in Use,Adaptive,-0.10000000000582077
+LHS_048,Products in Use,Adaptive,-1.2000000000116415
+LHS_049,Products in Use,Adaptive,57.5
+LHS_050,Products in Use,Adaptive,-0.5
+LHS_051,Products in Use,Adaptive,-2.0
+LHS_052,Products in Use,Adaptive,-0.10000000000582077
+LHS_053,Products in Use,Adaptive,41.90000000000873
+LHS_054,Products in Use,Adaptive,0.09999999999854481
+LHS_055,Products in Use,Adaptive,-1.1999999999970896
+LHS_056,Products in Use,Adaptive,0.20000000001164153
+LHS_057,Products in Use,Adaptive,-55.5
+LHS_058,Products in Use,Adaptive,-1.3999999999941792
+LHS_059,Products in Use,Adaptive,-14.700000000011642
+LHS_060,Products in Use,Adaptive,-0.5
+LHS_061,Products in Use,Adaptive,0.19999999999708962
+LHS_062,Products in Use,Adaptive,11.599999999991269
+LHS_063,Products in Use,Adaptive,-1.2999999999883585
+LHS_064,Products in Use,Adaptive,-4.0
+LHS_065,Products in Use,Adaptive,49.69999999999709
+LHS_066,Products in Use,Adaptive,59.09999999999127
+LHS_067,Products in Use,Adaptive,7.5
+LHS_068,Products in Use,Adaptive,51.80000000000291
+LHS_069,Products in Use,Adaptive,47.90000000000873
+LHS_070,Products in Use,Adaptive,0.7000000000116415
+LHS_071,Products in Use,Adaptive,-6.69999999999709
+LHS_072,Products in Use,Adaptive,13.89999999999418
+LHS_073,Products in Use,Adaptive,76.80000000000291
+LHS_074,Products in Use,Adaptive,74.60000000000582
+LHS_075,Products in Use,Adaptive,1.8000000000029104
+LHS_076,Products in Use,Adaptive,0.7999999999883585
+LHS_077,Products in Use,Adaptive,-0.09999999999126885
+LHS_078,Products in Use,Adaptive,0.10000000000582077
+LHS_079,Products in Use,Adaptive,-0.09999999999126885
+LHS_080,Products in Use,Adaptive,20.30000000000291
+LHS_081,Products in Use,Adaptive,40.5
+LHS_082,Products in Use,Adaptive,0.8000000000029104
+LHS_083,Products in Use,Adaptive,-16.10000000000582
+LHS_084,Products in Use,Adaptive,-0.10000000000582077
+LHS_085,Products in Use,Adaptive,5.900000000008731
+LHS_086,Products in Use,Adaptive,4.400000000008731
+LHS_087,Products in Use,Adaptive,12.60000000000582
+LHS_088,Products in Use,Adaptive,44.69999999999709
+LHS_089,Products in Use,Adaptive,0.0
+LHS_090,Products in Use,Adaptive,-0.5999999999912689
+LHS_091,Products in Use,Adaptive,22.39999999999418
+LHS_092,Products in Use,Adaptive,16.19999999999709
+LHS_093,Products in Use,Adaptive,15.30000000000291
+LHS_094,Products in Use,Adaptive,47.30000000000291
+LHS_095,Products in Use,Adaptive,27.0
+LHS_096,Products in Use,Adaptive,2.8999999999941792
+LHS_097,Products in Use,Adaptive,57.599999999998545
+LHS_098,Products in Use,Adaptive,-0.09999999999126885
+LHS_099,Products in Use,Adaptive,0.0
+LHS_100,Products in Use,Adaptive,4.400000000001455
+LHS_101,Products in Use,Adaptive,-5.80000000000291
+LHS_102,Products in Use,Adaptive,-3.8000000000029104
+LHS_103,Products in Use,Adaptive,57.5
+LHS_104,Products in Use,Adaptive,11.299999999995634
+LHS_105,Products in Use,Adaptive,45.29999999998836
+LHS_106,Products in Use,Adaptive,0.6999999999970896
+LHS_107,Products in Use,Adaptive,0.5
+LHS_108,Products in Use,Adaptive,62.89999999999418
+LHS_109,Products in Use,Adaptive,41.89999999999418
+LHS_110,Products in Use,Adaptive,-0.10000000000582077
+LHS_111,Products in Use,Adaptive,46.599999999998545
+LHS_112,Products in Use,Adaptive,0.10000000000582077
+LHS_113,Products in Use,Adaptive,-2.2999999999956344
+LHS_114,Products in Use,Adaptive,66.39999999999418
+LHS_115,Products in Use,Adaptive,19.30000000000291
+LHS_116,Products in Use,Adaptive,17.0
+LHS_117,Products in Use,Adaptive,54.10000000000582
+LHS_118,Products in Use,Adaptive,-1.5
+LHS_119,Products in Use,Adaptive,-1.8999999999941792
+LHS_120,Products in Use,Adaptive,-2.599999999991269
+LHS_121,Products in Use,Adaptive,-13.299999999988358
+LHS_122,Products in Use,Adaptive,9.89999999999418
+LHS_123,Products in Use,Adaptive,-7.299999999995634
+LHS_124,Products in Use,Adaptive,1.0999999999985448
+LHS_125,Products in Use,Adaptive,-13.89999999999418
+LHS_126,Products in Use,Adaptive,51.80000000000291
+LHS_127,Products in Use,Adaptive,26.60000000000582
+LHS_000,Products in Use,Fixed Transfer 10,-19.19999999999709
+LHS_001,Products in Use,Fixed Transfer 10,-34.59999999999127
+LHS_002,Products in Use,Fixed Transfer 10,525.7999999999956
+LHS_003,Products in Use,Fixed Transfer 10,-139.10000000000582
+LHS_004,Products in Use,Fixed Transfer 10,-8.200000000004366
+LHS_005,Products in Use,Fixed Transfer 10,-8.900000000008731
+LHS_006,Products in Use,Fixed Transfer 10,-133.0
+LHS_007,Products in Use,Fixed Transfer 10,-18.39999999999418
+LHS_008,Products in Use,Fixed Transfer 10,-33.69999999999709
+LHS_009,Products in Use,Fixed Transfer 10,-4.599999999998545
+LHS_010,Products in Use,Fixed Transfer 10,-24.30000000000291
+LHS_011,Products in Use,Fixed Transfer 10,-24.19999999999709
+LHS_012,Products in Use,Fixed Transfer 10,-26.90000000000873
+LHS_013,Products in Use,Fixed Transfer 10,-8.5
+LHS_014,Products in Use,Fixed Transfer 10,475.6000000000058
+LHS_015,Products in Use,Fixed Transfer 10,-113.60000000000582
+LHS_016,Products in Use,Fixed Transfer 10,628.0999999999985
+LHS_017,Products in Use,Fixed Transfer 10,-49.09999999999127
+LHS_018,Products in Use,Fixed Transfer 10,-26.80000000000291
+LHS_019,Products in Use,Fixed Transfer 10,-8.5
+LHS_020,Products in Use,Fixed Transfer 10,509.8000000000029
+LHS_021,Products in Use,Fixed Transfer 10,-54.30000000000291
+LHS_022,Products in Use,Fixed Transfer 10,-9.80000000000291
+LHS_023,Products in Use,Fixed Transfer 10,-10.60000000000582
+LHS_024,Products in Use,Fixed Transfer 10,-371.6000000000058
+LHS_025,Products in Use,Fixed Transfer 10,548.0
+LHS_026,Products in Use,Fixed Transfer 10,484.1999999999971
+LHS_027,Products in Use,Fixed Transfer 10,511.29999999999563
+LHS_028,Products in Use,Fixed Transfer 10,366.0
+LHS_029,Products in Use,Fixed Transfer 10,-29.0
+LHS_030,Products in Use,Fixed Transfer 10,-357.40000000000873
+LHS_031,Products in Use,Fixed Transfer 10,-16.19999999999709
+LHS_032,Products in Use,Fixed Transfer 10,-45.0
+LHS_033,Products in Use,Fixed Transfer 10,629.5
+LHS_034,Products in Use,Fixed Transfer 10,-18.79999999998836
+LHS_035,Products in Use,Fixed Transfer 10,-81.0
+LHS_036,Products in Use,Fixed Transfer 10,-10.0
+LHS_037,Products in Use,Fixed Transfer 10,644.5
+LHS_038,Products in Use,Fixed Transfer 10,120.60000000000582
+LHS_039,Products in Use,Fixed Transfer 10,398.1999999999971
+LHS_040,Products in Use,Fixed Transfer 10,-4.600000000005821
+LHS_041,Products in Use,Fixed Transfer 10,477.90000000000873
+LHS_042,Products in Use,Fixed Transfer 10,-23.599999999998545
+LHS_043,Products in Use,Fixed Transfer 10,-150.6999999999971
+LHS_044,Products in Use,Fixed Transfer 10,241.89999999999418
+LHS_045,Products in Use,Fixed Transfer 10,-32.30000000000291
+LHS_046,Products in Use,Fixed Transfer 10,-472.29999999998836
+LHS_047,Products in Use,Fixed Transfer 10,-4.80000000000291
+LHS_048,Products in Use,Fixed Transfer 10,-58.80000000000291
+LHS_049,Products in Use,Fixed Transfer 10,523.2000000000116
+LHS_050,Products in Use,Fixed Transfer 10,-4.399999999994179
+LHS_051,Products in Use,Fixed Transfer 10,-82.5
+LHS_052,Products in Use,Fixed Transfer 10,-5.0
+LHS_053,Products in Use,Fixed Transfer 10,-521.1999999999971
+LHS_054,Products in Use,Fixed Transfer 10,-5.700000000004366
+LHS_055,Products in Use,Fixed Transfer 10,-12.39999999999418
+LHS_056,Products in Use,Fixed Transfer 10,-14.5
+LHS_057,Products in Use,Fixed Transfer 10,-78.19999999999709
+LHS_058,Products in Use,Fixed Transfer 10,-17.5
+LHS_059,Products in Use,Fixed Transfer 10,-503.20000000001164
+LHS_060,Products in Use,Fixed Transfer 10,-43.89999999999418
+LHS_061,Products in Use,Fixed Transfer 10,-6.5
+LHS_062,Products in Use,Fixed Transfer 10,-401.3000000000029
+LHS_063,Products in Use,Fixed Transfer 10,-15.099999999991269
+LHS_064,Products in Use,Fixed Transfer 10,-77.0
+LHS_065,Products in Use,Fixed Transfer 10,500.3000000000029
+LHS_066,Products in Use,Fixed Transfer 10,-442.90000000000873
+LHS_067,Products in Use,Fixed Transfer 10,353.6999999999971
+LHS_068,Products in Use,Fixed Transfer 10,-452.5
+LHS_069,Products in Use,Fixed Transfer 10,592.8000000000029
+LHS_070,Products in Use,Fixed Transfer 10,-28.79999999998836
+LHS_071,Products in Use,Fixed Transfer 10,498.8000000000029
+LHS_072,Products in Use,Fixed Transfer 10,-29.30000000000291
+LHS_073,Products in Use,Fixed Transfer 10,-198.79999999999563
+LHS_074,Products in Use,Fixed Transfer 10,681.5
+LHS_075,Products in Use,Fixed Transfer 10,-106.79999999998836
+LHS_076,Products in Use,Fixed Transfer 10,-2.900000000008731
+LHS_077,Products in Use,Fixed Transfer 10,-7.599999999991269
+LHS_078,Products in Use,Fixed Transfer 10,-16.10000000000582
+LHS_079,Products in Use,Fixed Transfer 10,-6.5
+LHS_080,Products in Use,Fixed Transfer 10,-50.30000000000291
+LHS_081,Products in Use,Fixed Transfer 10,483.8000000000029
+LHS_082,Products in Use,Fixed Transfer 10,-57.5
+LHS_083,Products in Use,Fixed Transfer 10,-37.5
+LHS_084,Products in Use,Fixed Transfer 10,-4.69999999999709
+LHS_085,Products in Use,Fixed Transfer 10,-401.59999999999127
+LHS_086,Products in Use,Fixed Transfer 10,-40.89999999999418
+LHS_087,Products in Use,Fixed Transfer 10,-25.09999999999127
+LHS_088,Products in Use,Fixed Transfer 10,481.8999999999942
+LHS_089,Products in Use,Fixed Transfer 10,-5.0
+LHS_090,Products in Use,Fixed Transfer 10,-5.80000000000291
+LHS_091,Products in Use,Fixed Transfer 10,-467.6999999999971
+LHS_092,Products in Use,Fixed Transfer 10,-36.30000000000291
+LHS_093,Products in Use,Fixed Transfer 10,-25.19999999999709
+LHS_094,Products in Use,Fixed Transfer 10,486.1999999999971
+LHS_095,Products in Use,Fixed Transfer 10,-302.1999999999971
+LHS_096,Products in Use,Fixed Transfer 10,-198.60000000000582
+LHS_097,Products in Use,Fixed Transfer 10,-508.59999999999854
+LHS_098,Products in Use,Fixed Transfer 10,-8.19999999999709
+LHS_099,Products in Use,Fixed Transfer 10,-7.0
+LHS_100,Products in Use,Fixed Transfer 10,-32.099999999998545
+LHS_101,Products in Use,Fixed Transfer 10,-220.6999999999971
+LHS_102,Products in Use,Fixed Transfer 10,-70.10000000000582
+LHS_103,Products in Use,Fixed Transfer 10,619.3999999999942
+LHS_104,Products in Use,Fixed Transfer 10,-18.30000000000291
+LHS_105,Products in Use,Fixed Transfer 10,462.29999999998836
+LHS_106,Products in Use,Fixed Transfer 10,-29.60000000000582
+LHS_107,Products in Use,Fixed Transfer 10,-38.70000000001164
+LHS_108,Products in Use,Fixed Transfer 10,-322.90000000000873
+LHS_109,Products in Use,Fixed Transfer 10,448.8000000000029
+LHS_110,Products in Use,Fixed Transfer 10,-3.0
+LHS_111,Products in Use,Fixed Transfer 10,466.29999999999563
+LHS_112,Products in Use,Fixed Transfer 10,-6.399999999994179
+LHS_113,Products in Use,Fixed Transfer 10,-112.19999999999709
+LHS_114,Products in Use,Fixed Transfer 10,522.8000000000029
+LHS_115,Products in Use,Fixed Transfer 10,279.0
+LHS_116,Products in Use,Fixed Transfer 10,-38.39999999999418
+LHS_117,Products in Use,Fixed Transfer 10,502.1999999999971
+LHS_118,Products in Use,Fixed Transfer 10,-73.69999999999709
+LHS_119,Products in Use,Fixed Transfer 10,-28.39999999999418
+LHS_120,Products in Use,Fixed Transfer 10,-43.30000000000291
+LHS_121,Products in Use,Fixed Transfer 10,-425.1999999999971
+LHS_122,Products in Use,Fixed Transfer 10,-19.30000000000291
+LHS_123,Products in Use,Fixed Transfer 10,484.40000000000146
+LHS_124,Products in Use,Fixed Transfer 10,-9.400000000001455
+LHS_125,Products in Use,Fixed Transfer 10,496.70000000001164
+LHS_126,Products in Use,Fixed Transfer 10,-513.5
+LHS_127,Products in Use,Fixed Transfer 10,-3.7999999999883585
+LHS_000,Product Service Fleet,Fixed Routing,0.0
+LHS_001,Product Service Fleet,Fixed Routing,0.0
+LHS_002,Product Service Fleet,Fixed Routing,0.0
+LHS_003,Product Service Fleet,Fixed Routing,0.0
+LHS_004,Product Service Fleet,Fixed Routing,0.0
+LHS_005,Product Service Fleet,Fixed Routing,0.0
+LHS_006,Product Service Fleet,Fixed Routing,0.0
+LHS_007,Product Service Fleet,Fixed Routing,0.0
+LHS_008,Product Service Fleet,Fixed Routing,0.0
+LHS_009,Product Service Fleet,Fixed Routing,0.0
+LHS_010,Product Service Fleet,Fixed Routing,0.0
+LHS_011,Product Service Fleet,Fixed Routing,0.0
+LHS_012,Product Service Fleet,Fixed Routing,0.0
+LHS_013,Product Service Fleet,Fixed Routing,0.0
+LHS_014,Product Service Fleet,Fixed Routing,0.0
+LHS_015,Product Service Fleet,Fixed Routing,0.0
+LHS_016,Product Service Fleet,Fixed Routing,0.0
+LHS_017,Product Service Fleet,Fixed Routing,0.0
+LHS_018,Product Service Fleet,Fixed Routing,0.0
+LHS_019,Product Service Fleet,Fixed Routing,0.0
+LHS_020,Product Service Fleet,Fixed Routing,0.0
+LHS_021,Product Service Fleet,Fixed Routing,0.0
+LHS_022,Product Service Fleet,Fixed Routing,0.0
+LHS_023,Product Service Fleet,Fixed Routing,0.0
+LHS_024,Product Service Fleet,Fixed Routing,0.0
+LHS_025,Product Service Fleet,Fixed Routing,0.0
+LHS_026,Product Service Fleet,Fixed Routing,0.0
+LHS_027,Product Service Fleet,Fixed Routing,0.0
+LHS_028,Product Service Fleet,Fixed Routing,0.0
+LHS_029,Product Service Fleet,Fixed Routing,0.0
+LHS_030,Product Service Fleet,Fixed Routing,0.0
+LHS_031,Product Service Fleet,Fixed Routing,0.0
+LHS_032,Product Service Fleet,Fixed Routing,0.0
+LHS_033,Product Service Fleet,Fixed Routing,0.0
+LHS_034,Product Service Fleet,Fixed Routing,0.0
+LHS_035,Product Service Fleet,Fixed Routing,0.0
+LHS_036,Product Service Fleet,Fixed Routing,0.0
+LHS_037,Product Service Fleet,Fixed Routing,0.0
+LHS_038,Product Service Fleet,Fixed Routing,0.0
+LHS_039,Product Service Fleet,Fixed Routing,0.0
+LHS_040,Product Service Fleet,Fixed Routing,0.0
+LHS_041,Product Service Fleet,Fixed Routing,0.0
+LHS_042,Product Service Fleet,Fixed Routing,0.0
+LHS_043,Product Service Fleet,Fixed Routing,0.0
+LHS_044,Product Service Fleet,Fixed Routing,0.0
+LHS_045,Product Service Fleet,Fixed Routing,0.0
+LHS_046,Product Service Fleet,Fixed Routing,0.0
+LHS_047,Product Service Fleet,Fixed Routing,0.0
+LHS_048,Product Service Fleet,Fixed Routing,0.0
+LHS_049,Product Service Fleet,Fixed Routing,0.0
+LHS_050,Product Service Fleet,Fixed Routing,0.0
+LHS_051,Product Service Fleet,Fixed Routing,0.0
+LHS_052,Product Service Fleet,Fixed Routing,0.0
+LHS_053,Product Service Fleet,Fixed Routing,0.0
+LHS_054,Product Service Fleet,Fixed Routing,0.0
+LHS_055,Product Service Fleet,Fixed Routing,0.0
+LHS_056,Product Service Fleet,Fixed Routing,0.0
+LHS_057,Product Service Fleet,Fixed Routing,0.0
+LHS_058,Product Service Fleet,Fixed Routing,0.0
+LHS_059,Product Service Fleet,Fixed Routing,0.0
+LHS_060,Product Service Fleet,Fixed Routing,0.0
+LHS_061,Product Service Fleet,Fixed Routing,0.0
+LHS_062,Product Service Fleet,Fixed Routing,0.0
+LHS_063,Product Service Fleet,Fixed Routing,0.0
+LHS_064,Product Service Fleet,Fixed Routing,0.0
+LHS_065,Product Service Fleet,Fixed Routing,0.0
+LHS_066,Product Service Fleet,Fixed Routing,0.0
+LHS_067,Product Service Fleet,Fixed Routing,0.0
+LHS_068,Product Service Fleet,Fixed Routing,0.0
+LHS_069,Product Service Fleet,Fixed Routing,0.0
+LHS_070,Product Service Fleet,Fixed Routing,0.0
+LHS_071,Product Service Fleet,Fixed Routing,0.0
+LHS_072,Product Service Fleet,Fixed Routing,0.0
+LHS_073,Product Service Fleet,Fixed Routing,0.0
+LHS_074,Product Service Fleet,Fixed Routing,0.0
+LHS_075,Product Service Fleet,Fixed Routing,0.0
+LHS_076,Product Service Fleet,Fixed Routing,0.0
+LHS_077,Product Service Fleet,Fixed Routing,0.0
+LHS_078,Product Service Fleet,Fixed Routing,0.0
+LHS_079,Product Service Fleet,Fixed Routing,0.0
+LHS_080,Product Service Fleet,Fixed Routing,0.0
+LHS_081,Product Service Fleet,Fixed Routing,0.0
+LHS_082,Product Service Fleet,Fixed Routing,0.0
+LHS_083,Product Service Fleet,Fixed Routing,0.0
+LHS_084,Product Service Fleet,Fixed Routing,0.0
+LHS_085,Product Service Fleet,Fixed Routing,0.0
+LHS_086,Product Service Fleet,Fixed Routing,0.0
+LHS_087,Product Service Fleet,Fixed Routing,0.0
+LHS_088,Product Service Fleet,Fixed Routing,0.0
+LHS_089,Product Service Fleet,Fixed Routing,0.0
+LHS_090,Product Service Fleet,Fixed Routing,0.0
+LHS_091,Product Service Fleet,Fixed Routing,0.0
+LHS_092,Product Service Fleet,Fixed Routing,0.0
+LHS_093,Product Service Fleet,Fixed Routing,0.0
+LHS_094,Product Service Fleet,Fixed Routing,0.0
+LHS_095,Product Service Fleet,Fixed Routing,0.0
+LHS_096,Product Service Fleet,Fixed Routing,0.0
+LHS_097,Product Service Fleet,Fixed Routing,0.0
+LHS_098,Product Service Fleet,Fixed Routing,0.0
+LHS_099,Product Service Fleet,Fixed Routing,0.0
+LHS_100,Product Service Fleet,Fixed Routing,0.0
+LHS_101,Product Service Fleet,Fixed Routing,0.0
+LHS_102,Product Service Fleet,Fixed Routing,0.0
+LHS_103,Product Service Fleet,Fixed Routing,0.0
+LHS_104,Product Service Fleet,Fixed Routing,0.0
+LHS_105,Product Service Fleet,Fixed Routing,0.0
+LHS_106,Product Service Fleet,Fixed Routing,0.0
+LHS_107,Product Service Fleet,Fixed Routing,0.0
+LHS_108,Product Service Fleet,Fixed Routing,0.0
+LHS_109,Product Service Fleet,Fixed Routing,0.0
+LHS_110,Product Service Fleet,Fixed Routing,0.0
+LHS_111,Product Service Fleet,Fixed Routing,0.0
+LHS_112,Product Service Fleet,Fixed Routing,0.0
+LHS_113,Product Service Fleet,Fixed Routing,0.0
+LHS_114,Product Service Fleet,Fixed Routing,0.0
+LHS_115,Product Service Fleet,Fixed Routing,0.0
+LHS_116,Product Service Fleet,Fixed Routing,0.0
+LHS_117,Product Service Fleet,Fixed Routing,0.0
+LHS_118,Product Service Fleet,Fixed Routing,0.0
+LHS_119,Product Service Fleet,Fixed Routing,0.0
+LHS_120,Product Service Fleet,Fixed Routing,0.0
+LHS_121,Product Service Fleet,Fixed Routing,0.0
+LHS_122,Product Service Fleet,Fixed Routing,0.0
+LHS_123,Product Service Fleet,Fixed Routing,0.0
+LHS_124,Product Service Fleet,Fixed Routing,0.0
+LHS_125,Product Service Fleet,Fixed Routing,0.0
+LHS_126,Product Service Fleet,Fixed Routing,0.0
+LHS_127,Product Service Fleet,Fixed Routing,0.0
+LHS_000,Product Service Fleet,Rule-Based,0.0
+LHS_001,Product Service Fleet,Rule-Based,0.0
+LHS_002,Product Service Fleet,Rule-Based,0.0
+LHS_003,Product Service Fleet,Rule-Based,0.0
+LHS_004,Product Service Fleet,Rule-Based,0.0
+LHS_005,Product Service Fleet,Rule-Based,0.0
+LHS_006,Product Service Fleet,Rule-Based,0.0
+LHS_007,Product Service Fleet,Rule-Based,0.0
+LHS_008,Product Service Fleet,Rule-Based,0.0
+LHS_009,Product Service Fleet,Rule-Based,0.0
+LHS_010,Product Service Fleet,Rule-Based,0.0
+LHS_011,Product Service Fleet,Rule-Based,0.0
+LHS_012,Product Service Fleet,Rule-Based,0.0
+LHS_013,Product Service Fleet,Rule-Based,0.0
+LHS_014,Product Service Fleet,Rule-Based,0.0
+LHS_015,Product Service Fleet,Rule-Based,0.0
+LHS_016,Product Service Fleet,Rule-Based,0.0
+LHS_017,Product Service Fleet,Rule-Based,0.0
+LHS_018,Product Service Fleet,Rule-Based,0.0
+LHS_019,Product Service Fleet,Rule-Based,0.0
+LHS_020,Product Service Fleet,Rule-Based,0.0
+LHS_021,Product Service Fleet,Rule-Based,0.0
+LHS_022,Product Service Fleet,Rule-Based,0.0
+LHS_023,Product Service Fleet,Rule-Based,0.0
+LHS_024,Product Service Fleet,Rule-Based,0.0
+LHS_025,Product Service Fleet,Rule-Based,0.0
+LHS_026,Product Service Fleet,Rule-Based,0.0
+LHS_027,Product Service Fleet,Rule-Based,0.0
+LHS_028,Product Service Fleet,Rule-Based,0.0
+LHS_029,Product Service Fleet,Rule-Based,0.0
+LHS_030,Product Service Fleet,Rule-Based,0.0
+LHS_031,Product Service Fleet,Rule-Based,0.0
+LHS_032,Product Service Fleet,Rule-Based,0.0
+LHS_033,Product Service Fleet,Rule-Based,0.0
+LHS_034,Product Service Fleet,Rule-Based,0.0
+LHS_035,Product Service Fleet,Rule-Based,0.0
+LHS_036,Product Service Fleet,Rule-Based,0.0
+LHS_037,Product Service Fleet,Rule-Based,0.0
+LHS_038,Product Service Fleet,Rule-Based,0.0
+LHS_039,Product Service Fleet,Rule-Based,0.0
+LHS_040,Product Service Fleet,Rule-Based,0.0
+LHS_041,Product Service Fleet,Rule-Based,0.0
+LHS_042,Product Service Fleet,Rule-Based,0.0
+LHS_043,Product Service Fleet,Rule-Based,0.0
+LHS_044,Product Service Fleet,Rule-Based,0.0
+LHS_045,Product Service Fleet,Rule-Based,0.0
+LHS_046,Product Service Fleet,Rule-Based,0.0
+LHS_047,Product Service Fleet,Rule-Based,0.0
+LHS_048,Product Service Fleet,Rule-Based,0.0
+LHS_049,Product Service Fleet,Rule-Based,0.0
+LHS_050,Product Service Fleet,Rule-Based,0.0
+LHS_051,Product Service Fleet,Rule-Based,0.0
+LHS_052,Product Service Fleet,Rule-Based,0.0
+LHS_053,Product Service Fleet,Rule-Based,0.0
+LHS_054,Product Service Fleet,Rule-Based,0.0
+LHS_055,Product Service Fleet,Rule-Based,0.0
+LHS_056,Product Service Fleet,Rule-Based,0.0
+LHS_057,Product Service Fleet,Rule-Based,0.0
+LHS_058,Product Service Fleet,Rule-Based,0.0
+LHS_059,Product Service Fleet,Rule-Based,0.0
+LHS_060,Product Service Fleet,Rule-Based,0.0
+LHS_061,Product Service Fleet,Rule-Based,0.0
+LHS_062,Product Service Fleet,Rule-Based,0.0
+LHS_063,Product Service Fleet,Rule-Based,0.0
+LHS_064,Product Service Fleet,Rule-Based,0.0
+LHS_065,Product Service Fleet,Rule-Based,0.0
+LHS_066,Product Service Fleet,Rule-Based,0.0
+LHS_067,Product Service Fleet,Rule-Based,0.0
+LHS_068,Product Service Fleet,Rule-Based,0.0
+LHS_069,Product Service Fleet,Rule-Based,0.0
+LHS_070,Product Service Fleet,Rule-Based,0.0
+LHS_071,Product Service Fleet,Rule-Based,0.0
+LHS_072,Product Service Fleet,Rule-Based,0.0
+LHS_073,Product Service Fleet,Rule-Based,0.0
+LHS_074,Product Service Fleet,Rule-Based,0.0
+LHS_075,Product Service Fleet,Rule-Based,0.0
+LHS_076,Product Service Fleet,Rule-Based,0.0
+LHS_077,Product Service Fleet,Rule-Based,0.0
+LHS_078,Product Service Fleet,Rule-Based,0.0
+LHS_079,Product Service Fleet,Rule-Based,0.0
+LHS_080,Product Service Fleet,Rule-Based,0.0
+LHS_081,Product Service Fleet,Rule-Based,0.0
+LHS_082,Product Service Fleet,Rule-Based,0.0
+LHS_083,Product Service Fleet,Rule-Based,0.0
+LHS_084,Product Service Fleet,Rule-Based,0.0
+LHS_085,Product Service Fleet,Rule-Based,0.0
+LHS_086,Product Service Fleet,Rule-Based,0.0
+LHS_087,Product Service Fleet,Rule-Based,0.0
+LHS_088,Product Service Fleet,Rule-Based,0.0
+LHS_089,Product Service Fleet,Rule-Based,0.0
+LHS_090,Product Service Fleet,Rule-Based,0.0
+LHS_091,Product Service Fleet,Rule-Based,0.0
+LHS_092,Product Service Fleet,Rule-Based,0.0
+LHS_093,Product Service Fleet,Rule-Based,0.0
+LHS_094,Product Service Fleet,Rule-Based,0.0
+LHS_095,Product Service Fleet,Rule-Based,0.0
+LHS_096,Product Service Fleet,Rule-Based,0.0
+LHS_097,Product Service Fleet,Rule-Based,0.0
+LHS_098,Product Service Fleet,Rule-Based,0.0
+LHS_099,Product Service Fleet,Rule-Based,0.0
+LHS_100,Product Service Fleet,Rule-Based,0.0
+LHS_101,Product Service Fleet,Rule-Based,0.0
+LHS_102,Product Service Fleet,Rule-Based,0.0
+LHS_103,Product Service Fleet,Rule-Based,0.0
+LHS_104,Product Service Fleet,Rule-Based,0.0
+LHS_105,Product Service Fleet,Rule-Based,0.0
+LHS_106,Product Service Fleet,Rule-Based,0.0
+LHS_107,Product Service Fleet,Rule-Based,0.0
+LHS_108,Product Service Fleet,Rule-Based,0.0
+LHS_109,Product Service Fleet,Rule-Based,0.0
+LHS_110,Product Service Fleet,Rule-Based,0.0
+LHS_111,Product Service Fleet,Rule-Based,0.0
+LHS_112,Product Service Fleet,Rule-Based,0.0
+LHS_113,Product Service Fleet,Rule-Based,0.0
+LHS_114,Product Service Fleet,Rule-Based,0.0
+LHS_115,Product Service Fleet,Rule-Based,0.0
+LHS_116,Product Service Fleet,Rule-Based,0.0
+LHS_117,Product Service Fleet,Rule-Based,0.0
+LHS_118,Product Service Fleet,Rule-Based,0.0
+LHS_119,Product Service Fleet,Rule-Based,0.0
+LHS_120,Product Service Fleet,Rule-Based,0.0
+LHS_121,Product Service Fleet,Rule-Based,0.0
+LHS_122,Product Service Fleet,Rule-Based,0.0
+LHS_123,Product Service Fleet,Rule-Based,0.0
+LHS_124,Product Service Fleet,Rule-Based,0.0
+LHS_125,Product Service Fleet,Rule-Based,0.0
+LHS_126,Product Service Fleet,Rule-Based,0.0
+LHS_127,Product Service Fleet,Rule-Based,0.0
+LHS_000,Product Service Fleet,Adaptive,0.0
+LHS_001,Product Service Fleet,Adaptive,0.0
+LHS_002,Product Service Fleet,Adaptive,0.0
+LHS_003,Product Service Fleet,Adaptive,0.0
+LHS_004,Product Service Fleet,Adaptive,0.0
+LHS_005,Product Service Fleet,Adaptive,0.0
+LHS_006,Product Service Fleet,Adaptive,0.0
+LHS_007,Product Service Fleet,Adaptive,0.0
+LHS_008,Product Service Fleet,Adaptive,0.0
+LHS_009,Product Service Fleet,Adaptive,0.0
+LHS_010,Product Service Fleet,Adaptive,0.0
+LHS_011,Product Service Fleet,Adaptive,0.0
+LHS_012,Product Service Fleet,Adaptive,0.0
+LHS_013,Product Service Fleet,Adaptive,0.0
+LHS_014,Product Service Fleet,Adaptive,0.0
+LHS_015,Product Service Fleet,Adaptive,0.0
+LHS_016,Product Service Fleet,Adaptive,0.0
+LHS_017,Product Service Fleet,Adaptive,0.0
+LHS_018,Product Service Fleet,Adaptive,0.0
+LHS_019,Product Service Fleet,Adaptive,0.0
+LHS_020,Product Service Fleet,Adaptive,0.0
+LHS_021,Product Service Fleet,Adaptive,0.0
+LHS_022,Product Service Fleet,Adaptive,0.0
+LHS_023,Product Service Fleet,Adaptive,0.0
+LHS_024,Product Service Fleet,Adaptive,0.0
+LHS_025,Product Service Fleet,Adaptive,0.0
+LHS_026,Product Service Fleet,Adaptive,0.0
+LHS_027,Product Service Fleet,Adaptive,0.0
+LHS_028,Product Service Fleet,Adaptive,0.0
+LHS_029,Product Service Fleet,Adaptive,0.0
+LHS_030,Product Service Fleet,Adaptive,0.0
+LHS_031,Product Service Fleet,Adaptive,0.0
+LHS_032,Product Service Fleet,Adaptive,0.0
+LHS_033,Product Service Fleet,Adaptive,0.0
+LHS_034,Product Service Fleet,Adaptive,0.0
+LHS_035,Product Service Fleet,Adaptive,0.0
+LHS_036,Product Service Fleet,Adaptive,0.0
+LHS_037,Product Service Fleet,Adaptive,0.0
+LHS_038,Product Service Fleet,Adaptive,0.0
+LHS_039,Product Service Fleet,Adaptive,0.0
+LHS_040,Product Service Fleet,Adaptive,0.0
+LHS_041,Product Service Fleet,Adaptive,0.0
+LHS_042,Product Service Fleet,Adaptive,0.0
+LHS_043,Product Service Fleet,Adaptive,0.0
+LHS_044,Product Service Fleet,Adaptive,0.0
+LHS_045,Product Service Fleet,Adaptive,0.0
+LHS_046,Product Service Fleet,Adaptive,0.0
+LHS_047,Product Service Fleet,Adaptive,0.0
+LHS_048,Product Service Fleet,Adaptive,0.0
+LHS_049,Product Service Fleet,Adaptive,0.0
+LHS_050,Product Service Fleet,Adaptive,0.0
+LHS_051,Product Service Fleet,Adaptive,0.0
+LHS_052,Product Service Fleet,Adaptive,0.0
+LHS_053,Product Service Fleet,Adaptive,0.0
+LHS_054,Product Service Fleet,Adaptive,0.0
+LHS_055,Product Service Fleet,Adaptive,0.0
+LHS_056,Product Service Fleet,Adaptive,0.0
+LHS_057,Product Service Fleet,Adaptive,0.0
+LHS_058,Product Service Fleet,Adaptive,0.0
+LHS_059,Product Service Fleet,Adaptive,0.0
+LHS_060,Product Service Fleet,Adaptive,0.0
+LHS_061,Product Service Fleet,Adaptive,0.0
+LHS_062,Product Service Fleet,Adaptive,0.0
+LHS_063,Product Service Fleet,Adaptive,0.0
+LHS_064,Product Service Fleet,Adaptive,0.0
+LHS_065,Product Service Fleet,Adaptive,0.0
+LHS_066,Product Service Fleet,Adaptive,0.0
+LHS_067,Product Service Fleet,Adaptive,0.0
+LHS_068,Product Service Fleet,Adaptive,0.0
+LHS_069,Product Service Fleet,Adaptive,0.0
+LHS_070,Product Service Fleet,Adaptive,0.0
+LHS_071,Product Service Fleet,Adaptive,0.0
+LHS_072,Product Service Fleet,Adaptive,0.0
+LHS_073,Product Service Fleet,Adaptive,0.0
+LHS_074,Product Service Fleet,Adaptive,0.0
+LHS_075,Product Service Fleet,Adaptive,0.0
+LHS_076,Product Service Fleet,Adaptive,0.0
+LHS_077,Product Service Fleet,Adaptive,0.0
+LHS_078,Product Service Fleet,Adaptive,0.0
+LHS_079,Product Service Fleet,Adaptive,0.0
+LHS_080,Product Service Fleet,Adaptive,0.0
+LHS_081,Product Service Fleet,Adaptive,0.0
+LHS_082,Product Service Fleet,Adaptive,0.0
+LHS_083,Product Service Fleet,Adaptive,0.0
+LHS_084,Product Service Fleet,Adaptive,0.0
+LHS_085,Product Service Fleet,Adaptive,0.0
+LHS_086,Product Service Fleet,Adaptive,0.0
+LHS_087,Product Service Fleet,Adaptive,0.0
+LHS_088,Product Service Fleet,Adaptive,0.0
+LHS_089,Product Service Fleet,Adaptive,0.0
+LHS_090,Product Service Fleet,Adaptive,0.0
+LHS_091,Product Service Fleet,Adaptive,0.0
+LHS_092,Product Service Fleet,Adaptive,0.0
+LHS_093,Product Service Fleet,Adaptive,0.0
+LHS_094,Product Service Fleet,Adaptive,0.0
+LHS_095,Product Service Fleet,Adaptive,0.0
+LHS_096,Product Service Fleet,Adaptive,0.0
+LHS_097,Product Service Fleet,Adaptive,0.0
+LHS_098,Product Service Fleet,Adaptive,0.0
+LHS_099,Product Service Fleet,Adaptive,0.0
+LHS_100,Product Service Fleet,Adaptive,0.0
+LHS_101,Product Service Fleet,Adaptive,0.0
+LHS_102,Product Service Fleet,Adaptive,0.0
+LHS_103,Product Service Fleet,Adaptive,0.0
+LHS_104,Product Service Fleet,Adaptive,0.0
+LHS_105,Product Service Fleet,Adaptive,0.0
+LHS_106,Product Service Fleet,Adaptive,0.0
+LHS_107,Product Service Fleet,Adaptive,0.0
+LHS_108,Product Service Fleet,Adaptive,0.0
+LHS_109,Product Service Fleet,Adaptive,0.0
+LHS_110,Product Service Fleet,Adaptive,0.0
+LHS_111,Product Service Fleet,Adaptive,0.0
+LHS_112,Product Service Fleet,Adaptive,0.0
+LHS_113,Product Service Fleet,Adaptive,0.0
+LHS_114,Product Service Fleet,Adaptive,0.0
+LHS_115,Product Service Fleet,Adaptive,0.0
+LHS_116,Product Service Fleet,Adaptive,0.0
+LHS_117,Product Service Fleet,Adaptive,0.0
+LHS_118,Product Service Fleet,Adaptive,0.0
+LHS_119,Product Service Fleet,Adaptive,0.0
+LHS_120,Product Service Fleet,Adaptive,0.0
+LHS_121,Product Service Fleet,Adaptive,0.0
+LHS_122,Product Service Fleet,Adaptive,0.0
+LHS_123,Product Service Fleet,Adaptive,0.0
+LHS_124,Product Service Fleet,Adaptive,0.0
+LHS_125,Product Service Fleet,Adaptive,0.0
+LHS_126,Product Service Fleet,Adaptive,0.0
+LHS_127,Product Service Fleet,Adaptive,0.0
+LHS_000,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_001,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_002,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_003,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_004,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_005,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_006,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_007,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_008,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_009,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_010,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_011,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_012,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_013,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_014,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_015,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_016,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_017,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_018,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_019,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_020,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_021,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_022,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_023,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_024,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_025,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_026,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_027,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_028,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_029,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_030,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_031,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_032,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_033,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_034,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_035,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_036,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_037,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_038,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_039,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_040,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_041,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_042,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_043,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_044,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_045,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_046,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_047,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_048,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_049,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_050,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_051,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_052,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_053,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_054,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_055,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_056,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_057,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_058,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_059,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_060,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_061,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_062,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_063,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_064,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_065,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_066,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_067,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_068,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_069,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_070,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_071,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_072,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_073,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_074,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_075,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_076,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_077,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_078,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_079,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_080,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_081,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_082,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_083,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_084,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_085,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_086,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_087,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_088,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_089,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_090,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_091,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_092,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_093,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_094,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_095,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_096,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_097,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_098,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_099,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_100,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_101,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_102,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_103,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_104,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_105,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_106,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_107,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_108,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_109,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_110,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_111,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_112,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_113,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_114,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_115,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_116,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_117,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_118,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_119,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_120,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_121,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_122,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_123,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_124,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_125,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_126,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_127,Product Service Fleet,Fixed Transfer 10,0.0
+LHS_000,Repair Work Backlog,Fixed Routing,0.0
+LHS_001,Repair Work Backlog,Fixed Routing,0.0
+LHS_002,Repair Work Backlog,Fixed Routing,-8.519000000000005
+LHS_003,Repair Work Backlog,Fixed Routing,-1370.2939999999999
+LHS_004,Repair Work Backlog,Fixed Routing,-0.1629999999999825
+LHS_005,Repair Work Backlog,Fixed Routing,0.0
+LHS_006,Repair Work Backlog,Fixed Routing,-938.4099999999999
+LHS_007,Repair Work Backlog,Fixed Routing,-23.379999999999995
+LHS_008,Repair Work Backlog,Fixed Routing,-775.6499999999996
+LHS_009,Repair Work Backlog,Fixed Routing,0.0
+LHS_010,Repair Work Backlog,Fixed Routing,0.0
+LHS_011,Repair Work Backlog,Fixed Routing,0.0
+LHS_012,Repair Work Backlog,Fixed Routing,0.0
+LHS_013,Repair Work Backlog,Fixed Routing,-0.257000000000005
+LHS_014,Repair Work Backlog,Fixed Routing,0.0
+LHS_015,Repair Work Backlog,Fixed Routing,0.0
+LHS_016,Repair Work Backlog,Fixed Routing,0.0
+LHS_017,Repair Work Backlog,Fixed Routing,0.0
+LHS_018,Repair Work Backlog,Fixed Routing,0.0
+LHS_019,Repair Work Backlog,Fixed Routing,-4.181999999999988
+LHS_020,Repair Work Backlog,Fixed Routing,-18.25999999999999
+LHS_021,Repair Work Backlog,Fixed Routing,0.0
+LHS_022,Repair Work Backlog,Fixed Routing,0.0
+LHS_023,Repair Work Backlog,Fixed Routing,0.0
+LHS_024,Repair Work Backlog,Fixed Routing,-226.57499999999993
+LHS_025,Repair Work Backlog,Fixed Routing,0.0
+LHS_026,Repair Work Backlog,Fixed Routing,-1324.54
+LHS_027,Repair Work Backlog,Fixed Routing,-20.09899999999999
+LHS_028,Repair Work Backlog,Fixed Routing,0.0
+LHS_029,Repair Work Backlog,Fixed Routing,0.0
+LHS_030,Repair Work Backlog,Fixed Routing,0.0
+LHS_031,Repair Work Backlog,Fixed Routing,0.0
+LHS_032,Repair Work Backlog,Fixed Routing,0.0
+LHS_033,Repair Work Backlog,Fixed Routing,0.0
+LHS_034,Repair Work Backlog,Fixed Routing,0.0
+LHS_035,Repair Work Backlog,Fixed Routing,0.0
+LHS_036,Repair Work Backlog,Fixed Routing,-0.6680000000000064
+LHS_037,Repair Work Backlog,Fixed Routing,0.0
+LHS_038,Repair Work Backlog,Fixed Routing,0.0
+LHS_039,Repair Work Backlog,Fixed Routing,-116.94900000000001
+LHS_040,Repair Work Backlog,Fixed Routing,-1.5889999999999986
+LHS_041,Repair Work Backlog,Fixed Routing,-4.454000000000008
+LHS_042,Repair Work Backlog,Fixed Routing,-3.149999999999636
+LHS_043,Repair Work Backlog,Fixed Routing,0.0
+LHS_044,Repair Work Backlog,Fixed Routing,0.0
+LHS_045,Repair Work Backlog,Fixed Routing,0.0
+LHS_046,Repair Work Backlog,Fixed Routing,-873.8739999999999
+LHS_047,Repair Work Backlog,Fixed Routing,-11.283000000000015
+LHS_048,Repair Work Backlog,Fixed Routing,0.0
+LHS_049,Repair Work Backlog,Fixed Routing,-11.125
+LHS_050,Repair Work Backlog,Fixed Routing,0.0
+LHS_051,Repair Work Backlog,Fixed Routing,0.0
+LHS_052,Repair Work Backlog,Fixed Routing,0.0
+LHS_053,Repair Work Backlog,Fixed Routing,-698.0700000000002
+LHS_054,Repair Work Backlog,Fixed Routing,-4.619999999999976
+LHS_055,Repair Work Backlog,Fixed Routing,0.0
+LHS_056,Repair Work Backlog,Fixed Routing,-22.05899999999997
+LHS_057,Repair Work Backlog,Fixed Routing,0.0
+LHS_058,Repair Work Backlog,Fixed Routing,-22.25200000000001
+LHS_059,Repair Work Backlog,Fixed Routing,0.0
+LHS_060,Repair Work Backlog,Fixed Routing,0.0
+LHS_061,Repair Work Backlog,Fixed Routing,-1.8349999999999795
+LHS_062,Repair Work Backlog,Fixed Routing,-265.692
+LHS_063,Repair Work Backlog,Fixed Routing,-2.7659999999999627
+LHS_064,Repair Work Backlog,Fixed Routing,0.0
+LHS_065,Repair Work Backlog,Fixed Routing,-17.218999999999994
+LHS_066,Repair Work Backlog,Fixed Routing,0.0
+LHS_067,Repair Work Backlog,Fixed Routing,-939.0700000000002
+LHS_068,Repair Work Backlog,Fixed Routing,-150.2800000000002
+LHS_069,Repair Work Backlog,Fixed Routing,0.0
+LHS_070,Repair Work Backlog,Fixed Routing,-22.642999999999972
+LHS_071,Repair Work Backlog,Fixed Routing,-161.72999999999956
+LHS_072,Repair Work Backlog,Fixed Routing,0.0
+LHS_073,Repair Work Backlog,Fixed Routing,-1.9700000000002547
+LHS_074,Repair Work Backlog,Fixed Routing,0.0
+LHS_075,Repair Work Backlog,Fixed Routing,0.0
+LHS_076,Repair Work Backlog,Fixed Routing,-0.014000000000010004
+LHS_077,Repair Work Backlog,Fixed Routing,0.0
+LHS_078,Repair Work Backlog,Fixed Routing,0.0
+LHS_079,Repair Work Backlog,Fixed Routing,0.0
+LHS_080,Repair Work Backlog,Fixed Routing,0.0
+LHS_081,Repair Work Backlog,Fixed Routing,-30.69799999999998
+LHS_082,Repair Work Backlog,Fixed Routing,-38.15300000000002
+LHS_083,Repair Work Backlog,Fixed Routing,0.0
+LHS_084,Repair Work Backlog,Fixed Routing,0.0
+LHS_085,Repair Work Backlog,Fixed Routing,0.0
+LHS_086,Repair Work Backlog,Fixed Routing,0.0
+LHS_087,Repair Work Backlog,Fixed Routing,0.0
+LHS_088,Repair Work Backlog,Fixed Routing,-38.69400000000002
+LHS_089,Repair Work Backlog,Fixed Routing,0.0
+LHS_090,Repair Work Backlog,Fixed Routing,0.0
+LHS_091,Repair Work Backlog,Fixed Routing,0.0
+LHS_092,Repair Work Backlog,Fixed Routing,0.0
+LHS_093,Repair Work Backlog,Fixed Routing,0.0
+LHS_094,Repair Work Backlog,Fixed Routing,-49.22200000000004
+LHS_095,Repair Work Backlog,Fixed Routing,0.0
+LHS_096,Repair Work Backlog,Fixed Routing,-17.990999999999985
+LHS_097,Repair Work Backlog,Fixed Routing,0.0
+LHS_098,Repair Work Backlog,Fixed Routing,0.0
+LHS_099,Repair Work Backlog,Fixed Routing,0.0
+LHS_100,Repair Work Backlog,Fixed Routing,0.0
+LHS_101,Repair Work Backlog,Fixed Routing,0.0
+LHS_102,Repair Work Backlog,Fixed Routing,0.0
+LHS_103,Repair Work Backlog,Fixed Routing,0.0
+LHS_104,Repair Work Backlog,Fixed Routing,-281.8699999999999
+LHS_105,Repair Work Backlog,Fixed Routing,-102.29499999999996
+LHS_106,Repair Work Backlog,Fixed Routing,-10.567999999999984
+LHS_107,Repair Work Backlog,Fixed Routing,-52.45100000000002
+LHS_108,Repair Work Backlog,Fixed Routing,0.0
+LHS_109,Repair Work Backlog,Fixed Routing,-53.851
+LHS_110,Repair Work Backlog,Fixed Routing,-6.930000000000007
+LHS_111,Repair Work Backlog,Fixed Routing,-31.360000000000014
+LHS_112,Repair Work Backlog,Fixed Routing,0.0
+LHS_113,Repair Work Backlog,Fixed Routing,-227.17999999999995
+LHS_114,Repair Work Backlog,Fixed Routing,-10.237000000000023
+LHS_115,Repair Work Backlog,Fixed Routing,0.0
+LHS_116,Repair Work Backlog,Fixed Routing,0.0
+LHS_117,Repair Work Backlog,Fixed Routing,-32.33299999999997
+LHS_118,Repair Work Backlog,Fixed Routing,0.0
+LHS_119,Repair Work Backlog,Fixed Routing,0.0
+LHS_120,Repair Work Backlog,Fixed Routing,0.0
+LHS_121,Repair Work Backlog,Fixed Routing,0.0
+LHS_122,Repair Work Backlog,Fixed Routing,-481.1900000000005
+LHS_123,Repair Work Backlog,Fixed Routing,-2124.52
+LHS_124,Repair Work Backlog,Fixed Routing,0.0
+LHS_125,Repair Work Backlog,Fixed Routing,-2047.7399999999989
+LHS_126,Repair Work Backlog,Fixed Routing,-939.4540000000001
+LHS_127,Repair Work Backlog,Fixed Routing,-398.4699999999998
+LHS_000,Repair Work Backlog,Rule-Based,0.0
+LHS_001,Repair Work Backlog,Rule-Based,0.0
+LHS_002,Repair Work Backlog,Rule-Based,0.0
+LHS_003,Repair Work Backlog,Rule-Based,0.0
+LHS_004,Repair Work Backlog,Rule-Based,0.0
+LHS_005,Repair Work Backlog,Rule-Based,0.0
+LHS_006,Repair Work Backlog,Rule-Based,0.0
+LHS_007,Repair Work Backlog,Rule-Based,0.0
+LHS_008,Repair Work Backlog,Rule-Based,0.0
+LHS_009,Repair Work Backlog,Rule-Based,0.0
+LHS_010,Repair Work Backlog,Rule-Based,0.0
+LHS_011,Repair Work Backlog,Rule-Based,0.0
+LHS_012,Repair Work Backlog,Rule-Based,0.0
+LHS_013,Repair Work Backlog,Rule-Based,0.0
+LHS_014,Repair Work Backlog,Rule-Based,0.0
+LHS_015,Repair Work Backlog,Rule-Based,0.0
+LHS_016,Repair Work Backlog,Rule-Based,0.0
+LHS_017,Repair Work Backlog,Rule-Based,0.0
+LHS_018,Repair Work Backlog,Rule-Based,0.0
+LHS_019,Repair Work Backlog,Rule-Based,0.0
+LHS_020,Repair Work Backlog,Rule-Based,0.0
+LHS_021,Repair Work Backlog,Rule-Based,0.0
+LHS_022,Repair Work Backlog,Rule-Based,0.0
+LHS_023,Repair Work Backlog,Rule-Based,0.0
+LHS_024,Repair Work Backlog,Rule-Based,0.0
+LHS_025,Repair Work Backlog,Rule-Based,0.0
+LHS_026,Repair Work Backlog,Rule-Based,0.0
+LHS_027,Repair Work Backlog,Rule-Based,0.0
+LHS_028,Repair Work Backlog,Rule-Based,0.0
+LHS_029,Repair Work Backlog,Rule-Based,0.0
+LHS_030,Repair Work Backlog,Rule-Based,0.0
+LHS_031,Repair Work Backlog,Rule-Based,0.0
+LHS_032,Repair Work Backlog,Rule-Based,0.0
+LHS_033,Repair Work Backlog,Rule-Based,0.0
+LHS_034,Repair Work Backlog,Rule-Based,0.0
+LHS_035,Repair Work Backlog,Rule-Based,0.0
+LHS_036,Repair Work Backlog,Rule-Based,0.0
+LHS_037,Repair Work Backlog,Rule-Based,0.0
+LHS_038,Repair Work Backlog,Rule-Based,0.0
+LHS_039,Repair Work Backlog,Rule-Based,0.0
+LHS_040,Repair Work Backlog,Rule-Based,0.0
+LHS_041,Repair Work Backlog,Rule-Based,0.0
+LHS_042,Repair Work Backlog,Rule-Based,0.0
+LHS_043,Repair Work Backlog,Rule-Based,0.0
+LHS_044,Repair Work Backlog,Rule-Based,0.0
+LHS_045,Repair Work Backlog,Rule-Based,0.0
+LHS_046,Repair Work Backlog,Rule-Based,0.0
+LHS_047,Repair Work Backlog,Rule-Based,0.0
+LHS_048,Repair Work Backlog,Rule-Based,0.0
+LHS_049,Repair Work Backlog,Rule-Based,0.0
+LHS_050,Repair Work Backlog,Rule-Based,0.0
+LHS_051,Repair Work Backlog,Rule-Based,0.0
+LHS_052,Repair Work Backlog,Rule-Based,0.0
+LHS_053,Repair Work Backlog,Rule-Based,0.0
+LHS_054,Repair Work Backlog,Rule-Based,0.0
+LHS_055,Repair Work Backlog,Rule-Based,0.0
+LHS_056,Repair Work Backlog,Rule-Based,0.0
+LHS_057,Repair Work Backlog,Rule-Based,0.0
+LHS_058,Repair Work Backlog,Rule-Based,0.0
+LHS_059,Repair Work Backlog,Rule-Based,0.0
+LHS_060,Repair Work Backlog,Rule-Based,0.0
+LHS_061,Repair Work Backlog,Rule-Based,0.0
+LHS_062,Repair Work Backlog,Rule-Based,0.0
+LHS_063,Repair Work Backlog,Rule-Based,0.0
+LHS_064,Repair Work Backlog,Rule-Based,0.0
+LHS_065,Repair Work Backlog,Rule-Based,0.0
+LHS_066,Repair Work Backlog,Rule-Based,0.0
+LHS_067,Repair Work Backlog,Rule-Based,0.0
+LHS_068,Repair Work Backlog,Rule-Based,0.0
+LHS_069,Repair Work Backlog,Rule-Based,0.0
+LHS_070,Repair Work Backlog,Rule-Based,0.0
+LHS_071,Repair Work Backlog,Rule-Based,0.0
+LHS_072,Repair Work Backlog,Rule-Based,0.0
+LHS_073,Repair Work Backlog,Rule-Based,0.0
+LHS_074,Repair Work Backlog,Rule-Based,0.0
+LHS_075,Repair Work Backlog,Rule-Based,0.0
+LHS_076,Repair Work Backlog,Rule-Based,0.0
+LHS_077,Repair Work Backlog,Rule-Based,0.0
+LHS_078,Repair Work Backlog,Rule-Based,0.0
+LHS_079,Repair Work Backlog,Rule-Based,0.0
+LHS_080,Repair Work Backlog,Rule-Based,0.0
+LHS_081,Repair Work Backlog,Rule-Based,0.0
+LHS_082,Repair Work Backlog,Rule-Based,0.0
+LHS_083,Repair Work Backlog,Rule-Based,0.0
+LHS_084,Repair Work Backlog,Rule-Based,0.0
+LHS_085,Repair Work Backlog,Rule-Based,0.0
+LHS_086,Repair Work Backlog,Rule-Based,0.0
+LHS_087,Repair Work Backlog,Rule-Based,0.0
+LHS_088,Repair Work Backlog,Rule-Based,0.0
+LHS_089,Repair Work Backlog,Rule-Based,0.0
+LHS_090,Repair Work Backlog,Rule-Based,0.0
+LHS_091,Repair Work Backlog,Rule-Based,0.0
+LHS_092,Repair Work Backlog,Rule-Based,0.0
+LHS_093,Repair Work Backlog,Rule-Based,0.0
+LHS_094,Repair Work Backlog,Rule-Based,0.0
+LHS_095,Repair Work Backlog,Rule-Based,0.0
+LHS_096,Repair Work Backlog,Rule-Based,0.0
+LHS_097,Repair Work Backlog,Rule-Based,0.0
+LHS_098,Repair Work Backlog,Rule-Based,0.0
+LHS_099,Repair Work Backlog,Rule-Based,0.0
+LHS_100,Repair Work Backlog,Rule-Based,0.0
+LHS_101,Repair Work Backlog,Rule-Based,0.0
+LHS_102,Repair Work Backlog,Rule-Based,0.0
+LHS_103,Repair Work Backlog,Rule-Based,0.0
+LHS_104,Repair Work Backlog,Rule-Based,0.0
+LHS_105,Repair Work Backlog,Rule-Based,0.0
+LHS_106,Repair Work Backlog,Rule-Based,0.0
+LHS_107,Repair Work Backlog,Rule-Based,0.0
+LHS_108,Repair Work Backlog,Rule-Based,0.0
+LHS_109,Repair Work Backlog,Rule-Based,0.0
+LHS_110,Repair Work Backlog,Rule-Based,0.0
+LHS_111,Repair Work Backlog,Rule-Based,0.0
+LHS_112,Repair Work Backlog,Rule-Based,0.0
+LHS_113,Repair Work Backlog,Rule-Based,0.0
+LHS_114,Repair Work Backlog,Rule-Based,0.0
+LHS_115,Repair Work Backlog,Rule-Based,0.0
+LHS_116,Repair Work Backlog,Rule-Based,0.0
+LHS_117,Repair Work Backlog,Rule-Based,0.0
+LHS_118,Repair Work Backlog,Rule-Based,0.0
+LHS_119,Repair Work Backlog,Rule-Based,0.0
+LHS_120,Repair Work Backlog,Rule-Based,0.0
+LHS_121,Repair Work Backlog,Rule-Based,0.0
+LHS_122,Repair Work Backlog,Rule-Based,0.0
+LHS_123,Repair Work Backlog,Rule-Based,0.0
+LHS_124,Repair Work Backlog,Rule-Based,0.0
+LHS_125,Repair Work Backlog,Rule-Based,0.0
+LHS_126,Repair Work Backlog,Rule-Based,0.0
+LHS_127,Repair Work Backlog,Rule-Based,0.0
+LHS_000,Repair Work Backlog,Adaptive,1.09699999999998
+LHS_001,Repair Work Backlog,Adaptive,2.316000000000031
+LHS_002,Repair Work Backlog,Adaptive,0.39400000000000546
+LHS_003,Repair Work Backlog,Adaptive,16.23999999999978
+LHS_004,Repair Work Backlog,Adaptive,0.021000000000015007
+LHS_005,Repair Work Backlog,Adaptive,0.40500000000000114
+LHS_006,Repair Work Backlog,Adaptive,-16.529999999999745
+LHS_007,Repair Work Backlog,Adaptive,1.3640000000000327
+LHS_008,Repair Work Backlog,Adaptive,-160.44999999999982
+LHS_009,Repair Work Backlog,Adaptive,0.0049999999999954525
+LHS_010,Repair Work Backlog,Adaptive,-29.480000000001382
+LHS_011,Repair Work Backlog,Adaptive,-0.11700000000001864
+LHS_012,Repair Work Backlog,Adaptive,-166.4499999999989
+LHS_013,Repair Work Backlog,Adaptive,-0.007000000000005002
+LHS_014,Repair Work Backlog,Adaptive,13.099999999999909
+LHS_015,Repair Work Backlog,Adaptive,4.962999999999965
+LHS_016,Repair Work Backlog,Adaptive,-17.789999999999964
+LHS_017,Repair Work Backlog,Adaptive,2.0749999999999886
+LHS_018,Repair Work Backlog,Adaptive,1.4950000000000045
+LHS_019,Repair Work Backlog,Adaptive,-0.014000000000010004
+LHS_020,Repair Work Backlog,Adaptive,1.2280000000000086
+LHS_021,Repair Work Backlog,Adaptive,-11.260000000000218
+LHS_022,Repair Work Backlog,Adaptive,0.41100000000000136
+LHS_023,Repair Work Backlog,Adaptive,0.48399999999998045
+LHS_024,Repair Work Backlog,Adaptive,-21.519999999999982
+LHS_025,Repair Work Backlog,Adaptive,3.2100000000000364
+LHS_026,Repair Work Backlog,Adaptive,-59.79999999999927
+LHS_027,Repair Work Backlog,Adaptive,1.117999999999995
+LHS_028,Repair Work Backlog,Adaptive,10.190000000000055
+LHS_029,Repair Work Backlog,Adaptive,-167.29000000000087
+LHS_030,Repair Work Backlog,Adaptive,14.039999999999964
+LHS_031,Repair Work Backlog,Adaptive,0.8929999999999723
+LHS_032,Repair Work Backlog,Adaptive,-14.430000000000291
+LHS_033,Repair Work Backlog,Adaptive,0.7299999999999898
+LHS_034,Repair Work Backlog,Adaptive,-22.840000000000146
+LHS_035,Repair Work Backlog,Adaptive,0.6800000000000068
+LHS_036,Repair Work Backlog,Adaptive,-0.021000000000015007
+LHS_037,Repair Work Backlog,Adaptive,0.6539999999999964
+LHS_038,Repair Work Backlog,Adaptive,-20.210000000000036
+LHS_039,Repair Work Backlog,Adaptive,4.701999999999998
+LHS_040,Repair Work Backlog,Adaptive,0.19999999999998863
+LHS_041,Repair Work Backlog,Adaptive,0.554000000000002
+LHS_042,Repair Work Backlog,Adaptive,-159.63999999999942
+LHS_043,Repair Work Backlog,Adaptive,-1.7100000000000364
+LHS_044,Repair Work Backlog,Adaptive,-8.589999999999236
+LHS_045,Repair Work Backlog,Adaptive,-41.88999999999942
+LHS_046,Repair Work Backlog,Adaptive,10.019999999999982
+LHS_047,Repair Work Backlog,Adaptive,0.0069999999999765805
+LHS_048,Repair Work Backlog,Adaptive,-5.980000000000473
+LHS_049,Repair Work Backlog,Adaptive,0.4849999999999852
+LHS_050,Repair Work Backlog,Adaptive,-0.0049999999999954525
+LHS_051,Repair Work Backlog,Adaptive,-3.0399999999999636
+LHS_052,Repair Work Backlog,Adaptive,-0.01099999999999568
+LHS_053,Repair Work Backlog,Adaptive,-60.41000000000008
+LHS_054,Repair Work Backlog,Adaptive,0.006000000000000227
+LHS_055,Repair Work Backlog,Adaptive,0.5059999999999718
+LHS_056,Repair Work Backlog,Adaptive,-0.014999999999986358
+LHS_057,Repair Work Backlog,Adaptive,-191.6800000000003
+LHS_058,Repair Work Backlog,Adaptive,0.6349999999999909
+LHS_059,Repair Work Backlog,Adaptive,12.88000000000011
+LHS_060,Repair Work Backlog,Adaptive,-11.150000000000546
+LHS_061,Repair Work Backlog,Adaptive,0.02200000000001978
+LHS_062,Repair Work Backlog,Adaptive,-7.204000000000065
+LHS_063,Repair Work Backlog,Adaptive,0.8070000000000164
+LHS_064,Repair Work Backlog,Adaptive,3.3299999999999272
+LHS_065,Repair Work Backlog,Adaptive,1.656000000000006
+LHS_066,Repair Work Backlog,Adaptive,-82.58999999999969
+LHS_067,Repair Work Backlog,Adaptive,-39.77000000000044
+LHS_068,Repair Work Backlog,Adaptive,-75.26000000000022
+LHS_069,Repair Work Backlog,Adaptive,3.399000000000001
+LHS_070,Repair Work Backlog,Adaptive,-0.19299999999998363
+LHS_071,Repair Work Backlog,Adaptive,-30.349999999999454
+LHS_072,Repair Work Backlog,Adaptive,-138.39000000000033
+LHS_073,Repair Work Backlog,Adaptive,-105.90000000000009
+LHS_074,Repair Work Backlog,Adaptive,0.5460000000000207
+LHS_075,Repair Work Backlog,Adaptive,-1.4729999999999563
+LHS_076,Repair Work Backlog,Adaptive,0.002999999999985903
+LHS_077,Repair Work Backlog,Adaptive,-0.021000000000015007
+LHS_078,Repair Work Backlog,Adaptive,-0.06399999999996453
+LHS_079,Repair Work Backlog,Adaptive,-0.016999999999995907
+LHS_080,Repair Work Backlog,Adaptive,-149.98999999999978
+LHS_081,Repair Work Backlog,Adaptive,1.914000000000044
+LHS_082,Repair Work Backlog,Adaptive,-0.4830000000000041
+LHS_083,Repair Work Backlog,Adaptive,22.409999999999854
+LHS_084,Repair Work Backlog,Adaptive,0.07800000000000296
+LHS_085,Repair Work Backlog,Adaptive,-1.3799999999996544
+LHS_086,Repair Work Backlog,Adaptive,-26.6299999999992
+LHS_087,Repair Work Backlog,Adaptive,-173.6800000000003
+LHS_088,Repair Work Backlog,Adaptive,2.194000000000017
+LHS_089,Repair Work Backlog,Adaptive,-0.014000000000010004
+LHS_090,Repair Work Backlog,Adaptive,0.2709999999999866
+LHS_091,Repair Work Backlog,Adaptive,-34.90000000000009
+LHS_092,Repair Work Backlog,Adaptive,-158.71000000000004
+LHS_093,Repair Work Backlog,Adaptive,-152.09000000000015
+LHS_094,Repair Work Backlog,Adaptive,2.2609999999999673
+LHS_095,Repair Work Backlog,Adaptive,1.6589999999999918
+LHS_096,Repair Work Backlog,Adaptive,0.07999999999992724
+LHS_097,Repair Work Backlog,Adaptive,-71.62000000000012
+LHS_098,Repair Work Backlog,Adaptive,-0.022999999999996135
+LHS_099,Repair Work Backlog,Adaptive,0.007999999999981355
+LHS_100,Repair Work Backlog,Adaptive,0.22399999999998954
+LHS_101,Repair Work Backlog,Adaptive,13.108999999999924
+LHS_102,Repair Work Backlog,Adaptive,3.816000000000031
+LHS_103,Repair Work Backlog,Adaptive,3.087000000000046
+LHS_104,Repair Work Backlog,Adaptive,-169.35000000000036
+LHS_105,Repair Work Backlog,Adaptive,3.515000000000043
+LHS_106,Repair Work Backlog,Adaptive,0.08100000000001728
+LHS_107,Repair Work Backlog,Adaptive,-0.24600000000003774
+LHS_108,Repair Work Backlog,Adaptive,-88.55999999999995
+LHS_109,Repair Work Backlog,Adaptive,3.8040000000000305
+LHS_110,Repair Work Backlog,Adaptive,0.0010000000000047748
+LHS_111,Repair Work Backlog,Adaptive,2.812999999999988
+LHS_112,Repair Work Backlog,Adaptive,-0.019000000000005457
+LHS_113,Repair Work Backlog,Adaptive,52.86099999999999
+LHS_114,Repair Work Backlog,Adaptive,0.59699999999998
+LHS_115,Repair Work Backlog,Adaptive,13.283999999999992
+LHS_116,Repair Work Backlog,Adaptive,-157.90000000000055
+LHS_117,Repair Work Backlog,Adaptive,1.55600000000004
+LHS_118,Repair Work Backlog,Adaptive,-6.010000000000218
+LHS_119,Repair Work Backlog,Adaptive,1.0780000000000314
+LHS_120,Repair Work Backlog,Adaptive,2.6370000000000005
+LHS_121,Repair Work Backlog,Adaptive,13.420000000000073
+LHS_122,Repair Work Backlog,Adaptive,-126.31999999999971
+LHS_123,Repair Work Backlog,Adaptive,-26.699999999999818
+LHS_124,Repair Work Backlog,Adaptive,0.022999999999996135
+LHS_125,Repair Work Backlog,Adaptive,-52.1299999999992
+LHS_126,Repair Work Backlog,Adaptive,-62.66000000000008
+LHS_127,Repair Work Backlog,Adaptive,-37.32999999999993
+LHS_000,Repair Work Backlog,Fixed Transfer 10,21.314999999999998
+LHS_001,Repair Work Backlog,Fixed Transfer 10,41.212000000000046
+LHS_002,Repair Work Backlog,Fixed Transfer 10,5.582999999999998
+LHS_003,Repair Work Backlog,Fixed Transfer 10,1012.4099999999999
+LHS_004,Repair Work Backlog,Fixed Transfer 10,8.353000000000009
+LHS_005,Repair Work Backlog,Fixed Transfer 10,9.546999999999997
+LHS_006,Repair Work Backlog,Fixed Transfer 10,1056.7399999999998
+LHS_007,Repair Work Backlog,Fixed Transfer 10,20.406000000000006
+LHS_008,Repair Work Backlog,Fixed Transfer 10,1137.420000000001
+LHS_009,Repair Work Backlog,Fixed Transfer 10,5.409999999999997
+LHS_010,Repair Work Backlog,Fixed Transfer 10,1149.3999999999996
+LHS_011,Repair Work Backlog,Fixed Transfer 10,27.478999999999985
+LHS_012,Repair Work Backlog,Fixed Transfer 10,1146.0
+LHS_013,Repair Work Backlog,Fixed Transfer 10,9.492000000000019
+LHS_014,Repair Work Backlog,Fixed Transfer 10,1280.06
+LHS_015,Repair Work Backlog,Fixed Transfer 10,171.62800000000004
+LHS_016,Repair Work Backlog,Fixed Transfer 10,1414.4700000000003
+LHS_017,Repair Work Backlog,Fixed Transfer 10,61.65100000000007
+LHS_018,Repair Work Backlog,Fixed Transfer 10,31.036
+LHS_019,Repair Work Backlog,Fixed Transfer 10,9.47799999999998
+LHS_020,Repair Work Backlog,Fixed Transfer 10,22.557999999999993
+LHS_021,Repair Work Backlog,Fixed Transfer 10,1115.3500000000004
+LHS_022,Repair Work Backlog,Fixed Transfer 10,10.324000000000012
+LHS_023,Repair Work Backlog,Fixed Transfer 10,11.307999999999993
+LHS_024,Repair Work Backlog,Fixed Transfer 10,649.8400000000001
+LHS_025,Repair Work Backlog,Fixed Transfer 10,1321.9699999999993
+LHS_026,Repair Work Backlog,Fixed Transfer 10,1342.7700000000004
+LHS_027,Repair Work Backlog,Fixed Transfer 10,20.120000000000005
+LHS_028,Repair Work Backlog,Fixed Transfer 10,1217.37
+LHS_029,Repair Work Backlog,Fixed Transfer 10,1143.3799999999992
+LHS_030,Repair Work Backlog,Fixed Transfer 10,609.1599999999999
+LHS_031,Repair Work Backlog,Fixed Transfer 10,17.80899999999997
+LHS_032,Repair Work Backlog,Fixed Transfer 10,1124.7199999999993
+LHS_033,Repair Work Backlog,Fixed Transfer 10,12.155000000000001
+LHS_034,Repair Work Backlog,Fixed Transfer 10,1157.2800000000007
+LHS_035,Repair Work Backlog,Fixed Transfer 10,41.49000000000001
+LHS_036,Repair Work Backlog,Fixed Transfer 10,11.23599999999999
+LHS_037,Repair Work Backlog,Fixed Transfer 10,11.920999999999992
+LHS_038,Repair Work Backlog,Fixed Transfer 10,1133.25
+LHS_039,Repair Work Backlog,Fixed Transfer 10,110.30600000000004
+LHS_040,Repair Work Backlog,Fixed Transfer 10,4.790999999999997
+LHS_041,Repair Work Backlog,Fixed Transfer 10,9.834000000000003
+LHS_042,Repair Work Backlog,Fixed Transfer 10,1158.7200000000003
+LHS_043,Repair Work Backlog,Fixed Transfer 10,1046.71
+LHS_044,Repair Work Backlog,Fixed Transfer 10,1187.6500000000005
+LHS_045,Repair Work Backlog,Fixed Transfer 10,1138.9899999999998
+LHS_046,Repair Work Backlog,Fixed Transfer 10,828.8399999999999
+LHS_047,Repair Work Backlog,Fixed Transfer 10,5.064999999999998
+LHS_048,Repair Work Backlog,Fixed Transfer 10,1111.0299999999997
+LHS_049,Repair Work Backlog,Fixed Transfer 10,8.093999999999994
+LHS_050,Repair Work Backlog,Fixed Transfer 10,4.784999999999997
+LHS_051,Repair Work Backlog,Fixed Transfer 10,1090.7799999999997
+LHS_052,Repair Work Backlog,Fixed Transfer 10,5.147999999999996
+LHS_053,Repair Work Backlog,Fixed Transfer 10,957.8399999999997
+LHS_054,Repair Work Backlog,Fixed Transfer 10,5.915999999999997
+LHS_055,Repair Work Backlog,Fixed Transfer 10,13.221000000000004
+LHS_056,Repair Work Backlog,Fixed Transfer 10,16.75999999999999
+LHS_057,Repair Work Backlog,Fixed Transfer 10,1187.6900000000005
+LHS_058,Repair Work Backlog,Fixed Transfer 10,19.36899999999997
+LHS_059,Repair Work Backlog,Fixed Transfer 10,806.5000000000002
+LHS_060,Repair Work Backlog,Fixed Transfer 10,1125.92
+LHS_061,Repair Work Backlog,Fixed Transfer 10,6.13900000000001
+LHS_062,Repair Work Backlog,Fixed Transfer 10,760.372
+LHS_063,Repair Work Backlog,Fixed Transfer 10,16.495000000000005
+LHS_064,Repair Work Backlog,Fixed Transfer 10,106.43999999999994
+LHS_065,Repair Work Backlog,Fixed Transfer 10,32.55099999999999
+LHS_066,Repair Work Backlog,Fixed Transfer 10,1010.96
+LHS_067,Repair Work Backlog,Fixed Transfer 10,1206.2600000000002
+LHS_068,Repair Work Backlog,Fixed Transfer 10,959.1399999999999
+LHS_069,Repair Work Backlog,Fixed Transfer 10,82.45199999999994
+LHS_070,Repair Work Backlog,Fixed Transfer 10,37.531000000000006
+LHS_071,Repair Work Backlog,Fixed Transfer 10,1380.1900000000005
+LHS_072,Repair Work Backlog,Fixed Transfer 10,1142.8199999999997
+LHS_073,Repair Work Backlog,Fixed Transfer 10,1076.1299999999997
+LHS_074,Repair Work Backlog,Fixed Transfer 10,8.142000000000024
+LHS_075,Repair Work Backlog,Fixed Transfer 10,159.24
+LHS_076,Repair Work Backlog,Fixed Transfer 10,4.314999999999998
+LHS_077,Repair Work Backlog,Fixed Transfer 10,7.871999999999986
+LHS_078,Repair Work Backlog,Fixed Transfer 10,17.593999999999994
+LHS_079,Repair Work Backlog,Fixed Transfer 10,6.688000000000017
+LHS_080,Repair Work Backlog,Fixed Transfer 10,1119.29
+LHS_081,Repair Work Backlog,Fixed Transfer 10,45.622000000000014
+LHS_082,Repair Work Backlog,Fixed Transfer 10,74.68900000000002
+LHS_083,Repair Work Backlog,Fixed Transfer 10,1110.04
+LHS_084,Repair Work Backlog,Fixed Transfer 10,4.859000000000009
+LHS_085,Repair Work Backlog,Fixed Transfer 10,962.04
+LHS_086,Repair Work Backlog,Fixed Transfer 10,1129.2600000000011
+LHS_087,Repair Work Backlog,Fixed Transfer 10,1148.4699999999993
+LHS_088,Repair Work Backlog,Fixed Transfer 10,44.432000000000016
+LHS_089,Repair Work Backlog,Fixed Transfer 10,5.277999999999992
+LHS_090,Repair Work Backlog,Fixed Transfer 10,6.040999999999997
+LHS_091,Repair Work Backlog,Fixed Transfer 10,762.95
+LHS_092,Repair Work Backlog,Fixed Transfer 10,1134.3899999999994
+LHS_093,Repair Work Backlog,Fixed Transfer 10,1158.62
+LHS_094,Repair Work Backlog,Fixed Transfer 10,46.29199999999997
+LHS_095,Repair Work Backlog,Fixed Transfer 10,478.0909999999999
+LHS_096,Repair Work Backlog,Fixed Transfer 10,302.24799999999993
+LHS_097,Repair Work Backlog,Fixed Transfer 10,1023.3400000000001
+LHS_098,Repair Work Backlog,Fixed Transfer 10,8.65900000000002
+LHS_099,Repair Work Backlog,Fixed Transfer 10,7.692999999999984
+LHS_100,Repair Work Backlog,Fixed Transfer 10,24.605999999999995
+LHS_101,Repair Work Backlog,Fixed Transfer 10,375.7629999999999
+LHS_102,Repair Work Backlog,Fixed Transfer 10,94.755
+LHS_103,Repair Work Backlog,Fixed Transfer 10,66.36700000000002
+LHS_104,Repair Work Backlog,Fixed Transfer 10,1163.5300000000007
+LHS_105,Repair Work Backlog,Fixed Transfer 10,75.65500000000003
+LHS_106,Repair Work Backlog,Fixed Transfer 10,30.153999999999996
+LHS_107,Repair Work Backlog,Fixed Transfer 10,46.86499999999995
+LHS_108,Repair Work Backlog,Fixed Transfer 10,1014.1399999999999
+LHS_109,Repair Work Backlog,Fixed Transfer 10,91.043
+LHS_110,Repair Work Backlog,Fixed Transfer 10,3.3959999999999866
+LHS_111,Repair Work Backlog,Fixed Transfer 10,60.377999999999986
+LHS_112,Repair Work Backlog,Fixed Transfer 10,6.788999999999987
+LHS_113,Repair Work Backlog,Fixed Transfer 10,1053.6709999999998
+LHS_114,Repair Work Backlog,Fixed Transfer 10,8.938999999999993
+LHS_115,Repair Work Backlog,Fixed Transfer 10,542.8720000000001
+LHS_116,Repair Work Backlog,Fixed Transfer 10,1132.0199999999995
+LHS_117,Repair Work Backlog,Fixed Transfer 10,29.213000000000022
+LHS_118,Repair Work Backlog,Fixed Transfer 10,1097.9399999999996
+LHS_119,Repair Work Backlog,Fixed Transfer 10,33.02600000000001
+LHS_120,Repair Work Backlog,Fixed Transfer 10,53.577999999999975
+LHS_121,Repair Work Backlog,Fixed Transfer 10,707.26
+LHS_122,Repair Work Backlog,Fixed Transfer 10,1156.7800000000007
+LHS_123,Repair Work Backlog,Fixed Transfer 10,1313.33
+LHS_124,Repair Work Backlog,Fixed Transfer 10,6.001999999999981
+LHS_125,Repair Work Backlog,Fixed Transfer 10,1340.800000000001
+LHS_126,Repair Work Backlog,Fixed Transfer 10,1017.1499999999999
+LHS_127,Repair Work Backlog,Fixed Transfer 10,1082.6399999999999
+LHS_000,Recovery Backlog,Fixed Routing,3564.959999999999
+LHS_001,Recovery Backlog,Fixed Routing,0.0
+LHS_002,Recovery Backlog,Fixed Routing,6434.9000000000015
+LHS_003,Recovery Backlog,Fixed Routing,15312.7
+LHS_004,Recovery Backlog,Fixed Routing,-0.1610000000000582
+LHS_005,Recovery Backlog,Fixed Routing,2519.5
+LHS_006,Recovery Backlog,Fixed Routing,15833.380000000001
+LHS_007,Recovery Backlog,Fixed Routing,9096.94
+LHS_008,Recovery Backlog,Fixed Routing,8764.759
+LHS_009,Recovery Backlog,Fixed Routing,0.0
+LHS_010,Recovery Backlog,Fixed Routing,11889.0
+LHS_011,Recovery Backlog,Fixed Routing,69.73699999999997
+LHS_012,Recovery Backlog,Fixed Routing,0.0
+LHS_013,Recovery Backlog,Fixed Routing,2.719000000000051
+LHS_014,Recovery Backlog,Fixed Routing,0.0
+LHS_015,Recovery Backlog,Fixed Routing,0.0
+LHS_016,Recovery Backlog,Fixed Routing,0.0
+LHS_017,Recovery Backlog,Fixed Routing,13474.5
+LHS_018,Recovery Backlog,Fixed Routing,15682.190000000002
+LHS_019,Recovery Backlog,Fixed Routing,101.00099999999998
+LHS_020,Recovery Backlog,Fixed Routing,5257.699999999997
+LHS_021,Recovery Backlog,Fixed Routing,0.0
+LHS_022,Recovery Backlog,Fixed Routing,0.0
+LHS_023,Recovery Backlog,Fixed Routing,0.0
+LHS_024,Recovery Backlog,Fixed Routing,2867.283
+LHS_025,Recovery Backlog,Fixed Routing,0.0
+LHS_026,Recovery Backlog,Fixed Routing,10733.2
+LHS_027,Recovery Backlog,Fixed Routing,6079.399999999998
+LHS_028,Recovery Backlog,Fixed Routing,0.0
+LHS_029,Recovery Backlog,Fixed Routing,0.0
+LHS_030,Recovery Backlog,Fixed Routing,1803.119999999999
+LHS_031,Recovery Backlog,Fixed Routing,140.9300000000003
+LHS_032,Recovery Backlog,Fixed Routing,1006.6999999999971
+LHS_033,Recovery Backlog,Fixed Routing,0.0
+LHS_034,Recovery Backlog,Fixed Routing,13987.3
+LHS_035,Recovery Backlog,Fixed Routing,0.0
+LHS_036,Recovery Backlog,Fixed Routing,12.225999999999999
+LHS_037,Recovery Backlog,Fixed Routing,0.0
+LHS_038,Recovery Backlog,Fixed Routing,0.0
+LHS_039,Recovery Backlog,Fixed Routing,14350.7
+LHS_040,Recovery Backlog,Fixed Routing,17929.6
+LHS_041,Recovery Backlog,Fixed Routing,2673.699999999999
+LHS_042,Recovery Backlog,Fixed Routing,-0.019000000000005457
+LHS_043,Recovery Backlog,Fixed Routing,10917.099999999999
+LHS_044,Recovery Backlog,Fixed Routing,0.0
+LHS_045,Recovery Backlog,Fixed Routing,0.0
+LHS_046,Recovery Backlog,Fixed Routing,12777.599999999999
+LHS_047,Recovery Backlog,Fixed Routing,5262.588000000001
+LHS_048,Recovery Backlog,Fixed Routing,0.0
+LHS_049,Recovery Backlog,Fixed Routing,6977.27
+LHS_050,Recovery Backlog,Fixed Routing,0.0
+LHS_051,Recovery Backlog,Fixed Routing,15133.500000000004
+LHS_052,Recovery Backlog,Fixed Routing,9644.851
+LHS_053,Recovery Backlog,Fixed Routing,6325.45
+LHS_054,Recovery Backlog,Fixed Routing,126.68799999999999
+LHS_055,Recovery Backlog,Fixed Routing,0.0
+LHS_056,Recovery Backlog,Fixed Routing,5606.637000000001
+LHS_057,Recovery Backlog,Fixed Routing,0.0
+LHS_058,Recovery Backlog,Fixed Routing,20116.9
+LHS_059,Recovery Backlog,Fixed Routing,0.0
+LHS_060,Recovery Backlog,Fixed Routing,0.0
+LHS_061,Recovery Backlog,Fixed Routing,31.01800000000003
+LHS_062,Recovery Backlog,Fixed Routing,5494.888
+LHS_063,Recovery Backlog,Fixed Routing,15229.59
+LHS_064,Recovery Backlog,Fixed Routing,0.0
+LHS_065,Recovery Backlog,Fixed Routing,3740.4000000000015
+LHS_066,Recovery Backlog,Fixed Routing,0.0
+LHS_067,Recovery Backlog,Fixed Routing,9483.54
+LHS_068,Recovery Backlog,Fixed Routing,138.024
+LHS_069,Recovery Backlog,Fixed Routing,0.0
+LHS_070,Recovery Backlog,Fixed Routing,2054.26
+LHS_071,Recovery Backlog,Fixed Routing,1165.0
+LHS_072,Recovery Backlog,Fixed Routing,0.0
+LHS_073,Recovery Backlog,Fixed Routing,-0.027000000000043656
+LHS_074,Recovery Backlog,Fixed Routing,0.0
+LHS_075,Recovery Backlog,Fixed Routing,0.0
+LHS_076,Recovery Backlog,Fixed Routing,-0.026000000000067303
+LHS_077,Recovery Backlog,Fixed Routing,0.0
+LHS_078,Recovery Backlog,Fixed Routing,0.0
+LHS_079,Recovery Backlog,Fixed Routing,9266.125
+LHS_080,Recovery Backlog,Fixed Routing,38.148000000000025
+LHS_081,Recovery Backlog,Fixed Routing,5364.08
+LHS_082,Recovery Backlog,Fixed Routing,17723.741
+LHS_083,Recovery Backlog,Fixed Routing,0.0
+LHS_084,Recovery Backlog,Fixed Routing,0.0
+LHS_085,Recovery Backlog,Fixed Routing,7550.21
+LHS_086,Recovery Backlog,Fixed Routing,4453.6
+LHS_087,Recovery Backlog,Fixed Routing,0.0
+LHS_088,Recovery Backlog,Fixed Routing,7685.670000000002
+LHS_089,Recovery Backlog,Fixed Routing,104.74800000000005
+LHS_090,Recovery Backlog,Fixed Routing,0.0
+LHS_091,Recovery Backlog,Fixed Routing,0.0
+LHS_092,Recovery Backlog,Fixed Routing,0.0
+LHS_093,Recovery Backlog,Fixed Routing,0.0
+LHS_094,Recovery Backlog,Fixed Routing,9403.499999999998
+LHS_095,Recovery Backlog,Fixed Routing,0.0
+LHS_096,Recovery Backlog,Fixed Routing,38.47300000000001
+LHS_097,Recovery Backlog,Fixed Routing,0.0
+LHS_098,Recovery Backlog,Fixed Routing,0.0
+LHS_099,Recovery Backlog,Fixed Routing,0.0
+LHS_100,Recovery Backlog,Fixed Routing,0.0
+LHS_101,Recovery Backlog,Fixed Routing,0.0
+LHS_102,Recovery Backlog,Fixed Routing,0.0
+LHS_103,Recovery Backlog,Fixed Routing,0.0
+LHS_104,Recovery Backlog,Fixed Routing,91.89700000000005
+LHS_105,Recovery Backlog,Fixed Routing,16592.960000000003
+LHS_106,Recovery Backlog,Fixed Routing,97.37900000000002
+LHS_107,Recovery Backlog,Fixed Routing,13566.181
+LHS_108,Recovery Backlog,Fixed Routing,0.0
+LHS_109,Recovery Backlog,Fixed Routing,6431.4000000000015
+LHS_110,Recovery Backlog,Fixed Routing,4342.884999999999
+LHS_111,Recovery Backlog,Fixed Routing,4306.0
+LHS_112,Recovery Backlog,Fixed Routing,43.355999999999995
+LHS_113,Recovery Backlog,Fixed Routing,3429.7000000000007
+LHS_114,Recovery Backlog,Fixed Routing,5582.700000000001
+LHS_115,Recovery Backlog,Fixed Routing,0.0
+LHS_116,Recovery Backlog,Fixed Routing,12878.35
+LHS_117,Recovery Backlog,Fixed Routing,8174.0
+LHS_118,Recovery Backlog,Fixed Routing,3058.2000000000007
+LHS_119,Recovery Backlog,Fixed Routing,16079.599999999999
+LHS_120,Recovery Backlog,Fixed Routing,0.0
+LHS_121,Recovery Backlog,Fixed Routing,0.0
+LHS_122,Recovery Backlog,Fixed Routing,5420.820000000001
+LHS_123,Recovery Backlog,Fixed Routing,16540.399999999998
+LHS_124,Recovery Backlog,Fixed Routing,0.0
+LHS_125,Recovery Backlog,Fixed Routing,15857.9
+LHS_126,Recovery Backlog,Fixed Routing,7293.318
+LHS_127,Recovery Backlog,Fixed Routing,4203.9
+LHS_000,Recovery Backlog,Rule-Based,0.0
+LHS_001,Recovery Backlog,Rule-Based,0.0
+LHS_002,Recovery Backlog,Rule-Based,0.0
+LHS_003,Recovery Backlog,Rule-Based,0.0
+LHS_004,Recovery Backlog,Rule-Based,0.0
+LHS_005,Recovery Backlog,Rule-Based,0.0
+LHS_006,Recovery Backlog,Rule-Based,0.0
+LHS_007,Recovery Backlog,Rule-Based,0.0
+LHS_008,Recovery Backlog,Rule-Based,0.0
+LHS_009,Recovery Backlog,Rule-Based,0.0
+LHS_010,Recovery Backlog,Rule-Based,0.0
+LHS_011,Recovery Backlog,Rule-Based,0.0
+LHS_012,Recovery Backlog,Rule-Based,0.0
+LHS_013,Recovery Backlog,Rule-Based,0.0
+LHS_014,Recovery Backlog,Rule-Based,0.0
+LHS_015,Recovery Backlog,Rule-Based,0.0
+LHS_016,Recovery Backlog,Rule-Based,0.0
+LHS_017,Recovery Backlog,Rule-Based,0.0
+LHS_018,Recovery Backlog,Rule-Based,0.0
+LHS_019,Recovery Backlog,Rule-Based,0.0
+LHS_020,Recovery Backlog,Rule-Based,0.0
+LHS_021,Recovery Backlog,Rule-Based,0.0
+LHS_022,Recovery Backlog,Rule-Based,0.0
+LHS_023,Recovery Backlog,Rule-Based,0.0
+LHS_024,Recovery Backlog,Rule-Based,0.0
+LHS_025,Recovery Backlog,Rule-Based,0.0
+LHS_026,Recovery Backlog,Rule-Based,0.0
+LHS_027,Recovery Backlog,Rule-Based,0.0
+LHS_028,Recovery Backlog,Rule-Based,0.0
+LHS_029,Recovery Backlog,Rule-Based,0.0
+LHS_030,Recovery Backlog,Rule-Based,0.0
+LHS_031,Recovery Backlog,Rule-Based,0.0
+LHS_032,Recovery Backlog,Rule-Based,0.0
+LHS_033,Recovery Backlog,Rule-Based,0.0
+LHS_034,Recovery Backlog,Rule-Based,0.0
+LHS_035,Recovery Backlog,Rule-Based,0.0
+LHS_036,Recovery Backlog,Rule-Based,0.0
+LHS_037,Recovery Backlog,Rule-Based,0.0
+LHS_038,Recovery Backlog,Rule-Based,0.0
+LHS_039,Recovery Backlog,Rule-Based,0.0
+LHS_040,Recovery Backlog,Rule-Based,0.0
+LHS_041,Recovery Backlog,Rule-Based,0.0
+LHS_042,Recovery Backlog,Rule-Based,0.0
+LHS_043,Recovery Backlog,Rule-Based,0.0
+LHS_044,Recovery Backlog,Rule-Based,0.0
+LHS_045,Recovery Backlog,Rule-Based,0.0
+LHS_046,Recovery Backlog,Rule-Based,0.0
+LHS_047,Recovery Backlog,Rule-Based,0.0
+LHS_048,Recovery Backlog,Rule-Based,0.0
+LHS_049,Recovery Backlog,Rule-Based,0.0
+LHS_050,Recovery Backlog,Rule-Based,0.0
+LHS_051,Recovery Backlog,Rule-Based,0.0
+LHS_052,Recovery Backlog,Rule-Based,0.0
+LHS_053,Recovery Backlog,Rule-Based,0.0
+LHS_054,Recovery Backlog,Rule-Based,0.0
+LHS_055,Recovery Backlog,Rule-Based,0.0
+LHS_056,Recovery Backlog,Rule-Based,0.0
+LHS_057,Recovery Backlog,Rule-Based,0.0
+LHS_058,Recovery Backlog,Rule-Based,0.0
+LHS_059,Recovery Backlog,Rule-Based,0.0
+LHS_060,Recovery Backlog,Rule-Based,0.0
+LHS_061,Recovery Backlog,Rule-Based,0.0
+LHS_062,Recovery Backlog,Rule-Based,0.0
+LHS_063,Recovery Backlog,Rule-Based,0.0
+LHS_064,Recovery Backlog,Rule-Based,0.0
+LHS_065,Recovery Backlog,Rule-Based,0.0
+LHS_066,Recovery Backlog,Rule-Based,0.0
+LHS_067,Recovery Backlog,Rule-Based,0.0
+LHS_068,Recovery Backlog,Rule-Based,0.0
+LHS_069,Recovery Backlog,Rule-Based,0.0
+LHS_070,Recovery Backlog,Rule-Based,0.0
+LHS_071,Recovery Backlog,Rule-Based,0.0
+LHS_072,Recovery Backlog,Rule-Based,0.0
+LHS_073,Recovery Backlog,Rule-Based,0.0
+LHS_074,Recovery Backlog,Rule-Based,0.0
+LHS_075,Recovery Backlog,Rule-Based,0.0
+LHS_076,Recovery Backlog,Rule-Based,0.0
+LHS_077,Recovery Backlog,Rule-Based,0.0
+LHS_078,Recovery Backlog,Rule-Based,0.0
+LHS_079,Recovery Backlog,Rule-Based,0.0
+LHS_080,Recovery Backlog,Rule-Based,0.0
+LHS_081,Recovery Backlog,Rule-Based,0.0
+LHS_082,Recovery Backlog,Rule-Based,0.0
+LHS_083,Recovery Backlog,Rule-Based,0.0
+LHS_084,Recovery Backlog,Rule-Based,0.0
+LHS_085,Recovery Backlog,Rule-Based,0.0
+LHS_086,Recovery Backlog,Rule-Based,0.0
+LHS_087,Recovery Backlog,Rule-Based,0.0
+LHS_088,Recovery Backlog,Rule-Based,0.0
+LHS_089,Recovery Backlog,Rule-Based,0.0
+LHS_090,Recovery Backlog,Rule-Based,0.0
+LHS_091,Recovery Backlog,Rule-Based,0.0
+LHS_092,Recovery Backlog,Rule-Based,0.0
+LHS_093,Recovery Backlog,Rule-Based,0.0
+LHS_094,Recovery Backlog,Rule-Based,0.0
+LHS_095,Recovery Backlog,Rule-Based,0.0
+LHS_096,Recovery Backlog,Rule-Based,0.0
+LHS_097,Recovery Backlog,Rule-Based,0.0
+LHS_098,Recovery Backlog,Rule-Based,0.0
+LHS_099,Recovery Backlog,Rule-Based,0.0
+LHS_100,Recovery Backlog,Rule-Based,0.0
+LHS_101,Recovery Backlog,Rule-Based,0.0
+LHS_102,Recovery Backlog,Rule-Based,0.0
+LHS_103,Recovery Backlog,Rule-Based,0.0
+LHS_104,Recovery Backlog,Rule-Based,0.0
+LHS_105,Recovery Backlog,Rule-Based,0.0
+LHS_106,Recovery Backlog,Rule-Based,0.0
+LHS_107,Recovery Backlog,Rule-Based,0.0
+LHS_108,Recovery Backlog,Rule-Based,0.0
+LHS_109,Recovery Backlog,Rule-Based,0.0
+LHS_110,Recovery Backlog,Rule-Based,0.0
+LHS_111,Recovery Backlog,Rule-Based,0.0
+LHS_112,Recovery Backlog,Rule-Based,0.0
+LHS_113,Recovery Backlog,Rule-Based,0.0
+LHS_114,Recovery Backlog,Rule-Based,0.0
+LHS_115,Recovery Backlog,Rule-Based,0.0
+LHS_116,Recovery Backlog,Rule-Based,0.0
+LHS_117,Recovery Backlog,Rule-Based,0.0
+LHS_118,Recovery Backlog,Rule-Based,0.0
+LHS_119,Recovery Backlog,Rule-Based,0.0
+LHS_120,Recovery Backlog,Rule-Based,0.0
+LHS_121,Recovery Backlog,Rule-Based,0.0
+LHS_122,Recovery Backlog,Rule-Based,0.0
+LHS_123,Recovery Backlog,Rule-Based,0.0
+LHS_124,Recovery Backlog,Rule-Based,0.0
+LHS_125,Recovery Backlog,Rule-Based,0.0
+LHS_126,Recovery Backlog,Rule-Based,0.0
+LHS_127,Recovery Backlog,Rule-Based,0.0
+LHS_000,Recovery Backlog,Adaptive,-276.8600000000006
+LHS_001,Recovery Backlog,Adaptive,-63.539999999999964
+LHS_002,Recovery Backlog,Adaptive,-326.7999999999993
+LHS_003,Recovery Backlog,Adaptive,-60.70000000000073
+LHS_004,Recovery Backlog,Adaptive,0.0009999999999763531
+LHS_005,Recovery Backlog,Adaptive,-432.1000000000022
+LHS_006,Recovery Backlog,Adaptive,75.06999999999971
+LHS_007,Recovery Backlog,Adaptive,-124.27999999999997
+LHS_008,Recovery Backlog,Adaptive,0.13900000000001
+LHS_009,Recovery Backlog,Adaptive,0.0
+LHS_010,Recovery Backlog,Adaptive,78.5
+LHS_011,Recovery Backlog,Adaptive,0.0009999999999763531
+LHS_012,Recovery Backlog,Adaptive,0.09300000000007458
+LHS_013,Recovery Backlog,Adaptive,-0.0019999999999527063
+LHS_014,Recovery Backlog,Adaptive,-21.299999999999272
+LHS_015,Recovery Backlog,Adaptive,-216.5
+LHS_016,Recovery Backlog,Adaptive,24.299999999999272
+LHS_017,Recovery Backlog,Adaptive,-298.90000000000146
+LHS_018,Recovery Backlog,Adaptive,-254.77000000000044
+LHS_019,Recovery Backlog,Adaptive,0.0
+LHS_020,Recovery Backlog,Adaptive,-264.40000000000146
+LHS_021,Recovery Backlog,Adaptive,21.200000000000728
+LHS_022,Recovery Backlog,Adaptive,-432.6000000000022
+LHS_023,Recovery Backlog,Adaptive,-416.3000000000011
+LHS_024,Recovery Backlog,Adaptive,-0.09699999999997999
+LHS_025,Recovery Backlog,Adaptive,-1.5
+LHS_026,Recovery Backlog,Adaptive,97.89999999999964
+LHS_027,Recovery Backlog,Adaptive,-261.40000000000146
+LHS_028,Recovery Backlog,Adaptive,-9.700000000000728
+LHS_029,Recovery Backlog,Adaptive,0.1089999999999236
+LHS_030,Recovery Backlog,Adaptive,-109.88000000000102
+LHS_031,Recovery Backlog,Adaptive,-309.1399999999994
+LHS_032,Recovery Backlog,Adaptive,38.599999999998545
+LHS_033,Recovery Backlog,Adaptive,-361.9599999999991
+LHS_034,Recovery Backlog,Adaptive,52.5
+LHS_035,Recovery Backlog,Adaptive,0.06200000000001182
+LHS_036,Recovery Backlog,Adaptive,0.0009999999999763531
+LHS_037,Recovery Backlog,Adaptive,-274.8499999999999
+LHS_038,Recovery Backlog,Adaptive,79.43000000000029
+LHS_039,Recovery Backlog,Adaptive,-213.90000000000146
+LHS_040,Recovery Backlog,Adaptive,-451.0
+LHS_041,Recovery Backlog,Adaptive,-400.3000000000011
+LHS_042,Recovery Backlog,Adaptive,0.08799999999996544
+LHS_043,Recovery Backlog,Adaptive,17.5
+LHS_044,Recovery Backlog,Adaptive,27.600000000000364
+LHS_045,Recovery Backlog,Adaptive,117.86999999999989
+LHS_046,Recovery Backlog,Adaptive,-129.90000000000146
+LHS_047,Recovery Backlog,Adaptive,-0.0009999999999763531
+LHS_048,Recovery Backlog,Adaptive,7.400000000001455
+LHS_049,Recovery Backlog,Adaptive,-297.4599999999991
+LHS_050,Recovery Backlog,Adaptive,-0.004000000000019099
+LHS_051,Recovery Backlog,Adaptive,-0.5
+LHS_052,Recovery Backlog,Adaptive,-0.0009999999999763531
+LHS_053,Recovery Backlog,Adaptive,-0.2460000000000946
+LHS_054,Recovery Backlog,Adaptive,0.0010000000000331966
+LHS_055,Recovery Backlog,Adaptive,-417.7000000000007
+LHS_056,Recovery Backlog,Adaptive,0.0009999999999763531
+LHS_057,Recovery Backlog,Adaptive,307.7890000000001
+LHS_058,Recovery Backlog,Adaptive,-374.7999999999993
+LHS_059,Recovery Backlog,Adaptive,-105.79999999999927
+LHS_060,Recovery Backlog,Adaptive,20.299999999999272
+LHS_061,Recovery Backlog,Adaptive,0.0020000000000095497
+LHS_062,Recovery Backlog,Adaptive,0.02800000000002001
+LHS_063,Recovery Backlog,Adaptive,-328.3399999999983
+LHS_064,Recovery Backlog,Adaptive,-253.89999999999964
+LHS_065,Recovery Backlog,Adaptive,-240.1999999999989
+LHS_066,Recovery Backlog,Adaptive,-0.26499999999998636
+LHS_067,Recovery Backlog,Adaptive,102.94999999999982
+LHS_068,Recovery Backlog,Adaptive,-0.2899999999999636
+LHS_069,Recovery Backlog,Adaptive,-218.40000000000146
+LHS_070,Recovery Backlog,Adaptive,0.002000000000066393
+LHS_071,Recovery Backlog,Adaptive,42.400000000001455
+LHS_072,Recovery Backlog,Adaptive,91.17000000000007
+LHS_073,Recovery Backlog,Adaptive,-0.25900000000001455
+LHS_074,Recovery Backlog,Adaptive,-312.89999999999964
+LHS_075,Recovery Backlog,Adaptive,-0.0009999999999763531
+LHS_076,Recovery Backlog,Adaptive,0.005999999999971806
+LHS_077,Recovery Backlog,Adaptive,0.0
+LHS_078,Recovery Backlog,Adaptive,0.0009999999999763531
+LHS_079,Recovery Backlog,Adaptive,-0.00100000000009004
+LHS_080,Recovery Backlog,Adaptive,0.1710000000000491
+LHS_081,Recovery Backlog,Adaptive,-192.52000000000044
+LHS_082,Recovery Backlog,Adaptive,0.0009999999999763531
+LHS_083,Recovery Backlog,Adaptive,-68.39999999999782
+LHS_084,Recovery Backlog,Adaptive,-3.4429999999999836
+LHS_085,Recovery Backlog,Adaptive,48.159999999999854
+LHS_086,Recovery Backlog,Adaptive,79.0
+LHS_087,Recovery Backlog,Adaptive,52.55200000000002
+LHS_088,Recovery Backlog,Adaptive,-230.77999999999884
+LHS_089,Recovery Backlog,Adaptive,0.0
+LHS_090,Recovery Backlog,Adaptive,-449.0
+LHS_091,Recovery Backlog,Adaptive,-0.1790000000000873
+LHS_092,Recovery Backlog,Adaptive,0.12000000000000455
+LHS_093,Recovery Backlog,Adaptive,0.11299999999999955
+LHS_094,Recovery Backlog,Adaptive,-222.3000000000011
+LHS_095,Recovery Backlog,Adaptive,0.2720000000000482
+LHS_096,Recovery Backlog,Adaptive,0.021000000000015007
+LHS_097,Recovery Backlog,Adaptive,-0.14800000000002456
+LHS_098,Recovery Backlog,Adaptive,-0.0009999999999763531
+LHS_099,Recovery Backlog,Adaptive,0.0
+LHS_100,Recovery Backlog,Adaptive,0.038000000000010914
+LHS_101,Recovery Backlog,Adaptive,-59.40000000000009
+LHS_102,Recovery Backlog,Adaptive,-182.57999999999993
+LHS_103,Recovery Backlog,Adaptive,-197.90000000000146
+LHS_104,Recovery Backlog,Adaptive,0.07800000000003138
+LHS_105,Recovery Backlog,Adaptive,-197.75
+LHS_106,Recovery Backlog,Adaptive,0.005000000000109139
+LHS_107,Recovery Backlog,Adaptive,0.0019999999999527063
+LHS_108,Recovery Backlog,Adaptive,-0.2400000000000091
+LHS_109,Recovery Backlog,Adaptive,-205.79999999999927
+LHS_110,Recovery Backlog,Adaptive,-0.002000000000066393
+LHS_111,Recovery Backlog,Adaptive,-222.79999999999927
+LHS_112,Recovery Backlog,Adaptive,0.0
+LHS_113,Recovery Backlog,Adaptive,-104.89999999999964
+LHS_114,Recovery Backlog,Adaptive,-329.2999999999993
+LHS_115,Recovery Backlog,Adaptive,-176.79999999999927
+LHS_116,Recovery Backlog,Adaptive,0.14699999999993452
+LHS_117,Recovery Backlog,Adaptive,-260.90000000000146
+LHS_118,Recovery Backlog,Adaptive,6.299999999999272
+LHS_119,Recovery Backlog,Adaptive,-333.90000000000146
+LHS_120,Recovery Backlog,Adaptive,-171.89999999999964
+LHS_121,Recovery Backlog,Adaptive,-128.89999999999964
+LHS_122,Recovery Backlog,Adaptive,145.8800000000001
+LHS_123,Recovery Backlog,Adaptive,41.399999999999636
+LHS_124,Recovery Backlog,Adaptive,0.009999999999990905
+LHS_125,Recovery Backlog,Adaptive,77.89999999999964
+LHS_126,Recovery Backlog,Adaptive,-0.1269999999999527
+LHS_127,Recovery Backlog,Adaptive,98.88000000000011
+LHS_000,Recovery Backlog,Fixed Transfer 10,-2388.3200000000006
+LHS_001,Recovery Backlog,Fixed Transfer 10,-584.548
+LHS_002,Recovery Backlog,Fixed Transfer 10,-1931.0999999999985
+LHS_003,Recovery Backlog,Fixed Transfer 10,-1667.9000000000015
+LHS_004,Recovery Backlog,Fixed Transfer 10,0.007999999999924512
+LHS_005,Recovery Backlog,Fixed Transfer 10,-2393.7000000000007
+LHS_006,Recovery Backlog,Fixed Transfer 10,-2320.120000000001
+LHS_007,Recovery Backlog,Fixed Transfer 10,-1301.199
+LHS_008,Recovery Backlog,Fixed Transfer 10,-0.30599999999992633
+LHS_009,Recovery Backlog,Fixed Transfer 10,0.011000000000080945
+LHS_010,Recovery Backlog,Fixed Transfer 10,-2384.0999999999985
+LHS_011,Recovery Backlog,Fixed Transfer 10,0.08400000000006003
+LHS_012,Recovery Backlog,Fixed Transfer 10,-0.18799999999998818
+LHS_013,Recovery Backlog,Fixed Transfer 10,0.02400000000000091
+LHS_014,Recovery Backlog,Fixed Transfer 10,-1735.3999999999978
+LHS_015,Recovery Backlog,Fixed Transfer 10,-2326.529999999999
+LHS_016,Recovery Backlog,Fixed Transfer 10,-1792.7999999999993
+LHS_017,Recovery Backlog,Fixed Transfer 10,-2365.9000000000015
+LHS_018,Recovery Backlog,Fixed Transfer 10,-2383.4800000000005
+LHS_019,Recovery Backlog,Fixed Transfer 10,0.022000000000048203
+LHS_020,Recovery Backlog,Fixed Transfer 10,-1940.800000000003
+LHS_021,Recovery Backlog,Fixed Transfer 10,-2358.2999999999993
+LHS_022,Recovery Backlog,Fixed Transfer 10,-2393.100000000002
+LHS_023,Recovery Backlog,Fixed Transfer 10,-2392.800000000001
+LHS_024,Recovery Backlog,Fixed Transfer 10,3.17999999999995
+LHS_025,Recovery Backlog,Fixed Transfer 10,-1806.3999999999996
+LHS_026,Recovery Backlog,Fixed Transfer 10,-2046.5500000000002
+LHS_027,Recovery Backlog,Fixed Transfer 10,-1940.800000000001
+LHS_028,Recovery Backlog,Fixed Transfer 10,-1771.5
+LHS_029,Recovery Backlog,Fixed Transfer 10,-0.21900000000005093
+LHS_030,Recovery Backlog,Fixed Transfer 10,-2177.4000000000005
+LHS_031,Recovery Backlog,Fixed Transfer 10,-2389.9799999999996
+LHS_032,Recovery Backlog,Fixed Transfer 10,-2368.7000000000007
+LHS_033,Recovery Backlog,Fixed Transfer 10,-2004.9299999999994
+LHS_034,Recovery Backlog,Fixed Transfer 10,-2386.0
+LHS_035,Recovery Backlog,Fixed Transfer 10,-0.2699999999999818
+LHS_036,Recovery Backlog,Fixed Transfer 10,0.02400000000000091
+LHS_037,Recovery Backlog,Fixed Transfer 10,-1990.25
+LHS_038,Recovery Backlog,Fixed Transfer 10,-1462.0999999999997
+LHS_039,Recovery Backlog,Fixed Transfer 10,-1901.1000000000022
+LHS_040,Recovery Backlog,Fixed Transfer 10,-2396.7000000000007
+LHS_041,Recovery Backlog,Fixed Transfer 10,-2101.2000000000007
+LHS_042,Recovery Backlog,Fixed Transfer 10,-0.16300000000001091
+LHS_043,Recovery Backlog,Fixed Transfer 10,-2303.379999999999
+LHS_044,Recovery Backlog,Fixed Transfer 10,-2139.7999999999993
+LHS_045,Recovery Backlog,Fixed Transfer 10,-2380.25
+LHS_046,Recovery Backlog,Fixed Transfer 10,-1971.9000000000015
+LHS_047,Recovery Backlog,Fixed Transfer 10,0.005999999999971806
+LHS_048,Recovery Backlog,Fixed Transfer 10,-2355.5
+LHS_049,Recovery Backlog,Fixed Transfer 10,-2022.7199999999993
+LHS_050,Recovery Backlog,Fixed Transfer 10,0.011999999999943611
+LHS_051,Recovery Backlog,Fixed Transfer 10,-2338.399999999998
+LHS_052,Recovery Backlog,Fixed Transfer 10,0.014000000000010004
+LHS_053,Recovery Backlog,Fixed Transfer 10,5.022999999999911
+LHS_054,Recovery Backlog,Fixed Transfer 10,0.006000000000028649
+LHS_055,Recovery Backlog,Fixed Transfer 10,-2390.9000000000015
+LHS_056,Recovery Backlog,Fixed Transfer 10,0.047000000000025466
+LHS_057,Recovery Backlog,Fixed Transfer 10,-15.716999999999985
+LHS_058,Recovery Backlog,Fixed Transfer 10,-2385.899999999998
+LHS_059,Recovery Backlog,Fixed Transfer 10,-2058.2999999999993
+LHS_060,Recovery Backlog,Fixed Transfer 10,-2365.9000000000015
+LHS_061,Recovery Backlog,Fixed Transfer 10,-0.0009999999999763531
+LHS_062,Recovery Backlog,Fixed Transfer 10,4.307000000000016
+LHS_063,Recovery Backlog,Fixed Transfer 10,-2390.5499999999993
+LHS_064,Recovery Backlog,Fixed Transfer 10,-2348.5
+LHS_065,Recovery Backlog,Fixed Transfer 10,-1946.5
+LHS_066,Recovery Backlog,Fixed Transfer 10,1.0399999999999636
+LHS_067,Recovery Backlog,Fixed Transfer 10,-1914.96
+LHS_068,Recovery Backlog,Fixed Transfer 10,0.09699999999997999
+LHS_069,Recovery Backlog,Fixed Transfer 10,-1818.4000000000015
+LHS_070,Recovery Backlog,Fixed Transfer 10,0.1270000000000664
+LHS_071,Recovery Backlog,Fixed Transfer 10,-1946.3999999999996
+LHS_072,Recovery Backlog,Fixed Transfer 10,-443.6700000000001
+LHS_073,Recovery Backlog,Fixed Transfer 10,-1.2970000000000255
+LHS_074,Recovery Backlog,Fixed Transfer 10,-1795.199999999999
+LHS_075,Recovery Backlog,Fixed Transfer 10,0.7880000000000109
+LHS_076,Recovery Backlog,Fixed Transfer 10,0.016999999999939064
+LHS_077,Recovery Backlog,Fixed Transfer 10,0.020000000000095497
+LHS_078,Recovery Backlog,Fixed Transfer 10,0.04800000000000182
+LHS_079,Recovery Backlog,Fixed Transfer 10,0.01599999999996271
+LHS_080,Recovery Backlog,Fixed Transfer 10,-0.4249999999999545
+LHS_081,Recovery Backlog,Fixed Transfer 10,-1968.4000000000005
+LHS_082,Recovery Backlog,Fixed Transfer 10,0.31899999999996
+LHS_083,Recovery Backlog,Fixed Transfer 10,-1355.5
+LHS_084,Recovery Backlog,Fixed Transfer 10,-24.288999999999987
+LHS_085,Recovery Backlog,Fixed Transfer 10,-2160.6500000000005
+LHS_086,Recovery Backlog,Fixed Transfer 10,-2374.25
+LHS_087,Recovery Backlog,Fixed Transfer 10,-0.2340000000000373
+LHS_088,Recovery Backlog,Fixed Transfer 10,-2019.1399999999994
+LHS_089,Recovery Backlog,Fixed Transfer 10,0.011000000000080945
+LHS_090,Recovery Backlog,Fixed Transfer 10,-2395.8999999999996
+LHS_091,Recovery Backlog,Fixed Transfer 10,4.062000000000012
+LHS_092,Recovery Backlog,Fixed Transfer 10,-0.26699999999993906
+LHS_093,Recovery Backlog,Fixed Transfer 10,-0.18500000000000227
+LHS_094,Recovery Backlog,Fixed Transfer 10,-1987.92
+LHS_095,Recovery Backlog,Fixed Transfer 10,2.3310000000000173
+LHS_096,Recovery Backlog,Fixed Transfer 10,1.0670000000000073
+LHS_097,Recovery Backlog,Fixed Transfer 10,4.356999999999971
+LHS_098,Recovery Backlog,Fixed Transfer 10,0.026000000000067303
+LHS_099,Recovery Backlog,Fixed Transfer 10,0.014000000000010004
+LHS_100,Recovery Backlog,Fixed Transfer 10,-0.04200000000003001
+LHS_101,Recovery Backlog,Fixed Transfer 10,-1048.162
+LHS_102,Recovery Backlog,Fixed Transfer 10,-2357.5699999999997
+LHS_103,Recovery Backlog,Fixed Transfer 10,-1708.5
+LHS_104,Recovery Backlog,Fixed Transfer 10,-0.12599999999997635
+LHS_105,Recovery Backlog,Fixed Transfer 10,-2067.99
+LHS_106,Recovery Backlog,Fixed Transfer 10,0.03700000000003456
+LHS_107,Recovery Backlog,Fixed Transfer 10,0.17300000000000182
+LHS_108,Recovery Backlog,Fixed Transfer 10,-2.093999999999994
+LHS_109,Recovery Backlog,Fixed Transfer 10,-1940.199999999999
+LHS_110,Recovery Backlog,Fixed Transfer 10,0.005999999999971806
+LHS_111,Recovery Backlog,Fixed Transfer 10,-1882.9000000000015
+LHS_112,Recovery Backlog,Fixed Transfer 10,0.01599999999996271
+LHS_113,Recovery Backlog,Fixed Transfer 10,-1508.5
+LHS_114,Recovery Backlog,Fixed Transfer 10,-1929.7000000000007
+LHS_115,Recovery Backlog,Fixed Transfer 10,-1801.0999999999985
+LHS_116,Recovery Backlog,Fixed Transfer 10,-0.3310000000000173
+LHS_117,Recovery Backlog,Fixed Transfer 10,-1959.0999999999985
+LHS_118,Recovery Backlog,Fixed Transfer 10,-2343.9000000000015
+LHS_119,Recovery Backlog,Fixed Transfer 10,-2378.300000000003
+LHS_120,Recovery Backlog,Fixed Transfer 10,-2222.5499999999997
+LHS_121,Recovery Backlog,Fixed Transfer 10,-2118.800000000001
+LHS_122,Recovery Backlog,Fixed Transfer 10,-1150.9
+LHS_123,Recovery Backlog,Fixed Transfer 10,-2063.3100000000013
+LHS_124,Recovery Backlog,Fixed Transfer 10,-0.022000000000048203
+LHS_125,Recovery Backlog,Fixed Transfer 10,-2067.33
+LHS_126,Recovery Backlog,Fixed Transfer 10,4.762000000000057
+LHS_127,Recovery Backlog,Fixed Transfer 10,-1364.8200000000002
+LHS_000,Circular Product Inventory,Fixed Routing,-48.980999999999995
+LHS_001,Circular Product Inventory,Fixed Routing,0.0
+LHS_002,Circular Product Inventory,Fixed Routing,-129.31600000000003
+LHS_003,Circular Product Inventory,Fixed Routing,-473.776
+LHS_004,Circular Product Inventory,Fixed Routing,-0.09499999999999886
+LHS_005,Circular Product Inventory,Fixed Routing,-33.872000000000014
+LHS_006,Circular Product Inventory,Fixed Routing,-375.61100000000005
+LHS_007,Circular Product Inventory,Fixed Routing,-166.17700000000002
+LHS_008,Circular Product Inventory,Fixed Routing,-181.29400000000004
+LHS_009,Circular Product Inventory,Fixed Routing,0.0
+LHS_010,Circular Product Inventory,Fixed Routing,-201.68599999999998
+LHS_011,Circular Product Inventory,Fixed Routing,-16.0
+LHS_012,Circular Product Inventory,Fixed Routing,0.0
+LHS_013,Circular Product Inventory,Fixed Routing,-0.8870000000000005
+LHS_014,Circular Product Inventory,Fixed Routing,0.0
+LHS_015,Circular Product Inventory,Fixed Routing,0.0
+LHS_016,Circular Product Inventory,Fixed Routing,0.0
+LHS_017,Circular Product Inventory,Fixed Routing,-240.54000000000002
+LHS_018,Circular Product Inventory,Fixed Routing,-303.305
+LHS_019,Circular Product Inventory,Fixed Routing,-27.227000000000032
+LHS_020,Circular Product Inventory,Fixed Routing,-99.97400000000005
+LHS_021,Circular Product Inventory,Fixed Routing,0.0
+LHS_022,Circular Product Inventory,Fixed Routing,0.0
+LHS_023,Circular Product Inventory,Fixed Routing,0.0
+LHS_024,Circular Product Inventory,Fixed Routing,-87.22500000000002
+LHS_025,Circular Product Inventory,Fixed Routing,0.0
+LHS_026,Circular Product Inventory,Fixed Routing,-231.02100000000002
+LHS_027,Circular Product Inventory,Fixed Routing,-118.90000000000003
+LHS_028,Circular Product Inventory,Fixed Routing,0.0
+LHS_029,Circular Product Inventory,Fixed Routing,0.0
+LHS_030,Circular Product Inventory,Fixed Routing,-23.891999999999996
+LHS_031,Circular Product Inventory,Fixed Routing,-1.8079999999999927
+LHS_032,Circular Product Inventory,Fixed Routing,-13.132000000000005
+LHS_033,Circular Product Inventory,Fixed Routing,0.0
+LHS_034,Circular Product Inventory,Fixed Routing,-254.12100000000004
+LHS_035,Circular Product Inventory,Fixed Routing,0.0
+LHS_036,Circular Product Inventory,Fixed Routing,-2.548000000000002
+LHS_037,Circular Product Inventory,Fixed Routing,0.0
+LHS_038,Circular Product Inventory,Fixed Routing,0.0
+LHS_039,Circular Product Inventory,Fixed Routing,-411.632
+LHS_040,Circular Product Inventory,Fixed Routing,-391.059
+LHS_041,Circular Product Inventory,Fixed Routing,-43.61200000000002
+LHS_042,Circular Product Inventory,Fixed Routing,-0.009999999999990905
+LHS_043,Circular Product Inventory,Fixed Routing,-179.892
+LHS_044,Circular Product Inventory,Fixed Routing,0.0
+LHS_045,Circular Product Inventory,Fixed Routing,0.0
+LHS_046,Circular Product Inventory,Fixed Routing,-323.843
+LHS_047,Circular Product Inventory,Fixed Routing,-89.524
+LHS_048,Circular Product Inventory,Fixed Routing,0.0
+LHS_049,Circular Product Inventory,Fixed Routing,-132.86900000000003
+LHS_050,Circular Product Inventory,Fixed Routing,0.0
+LHS_051,Circular Product Inventory,Fixed Routing,-286.59
+LHS_052,Circular Product Inventory,Fixed Routing,-183.776
+LHS_053,Circular Product Inventory,Fixed Routing,-131.74800000000005
+LHS_054,Circular Product Inventory,Fixed Routing,-32.331999999999994
+LHS_055,Circular Product Inventory,Fixed Routing,0.0
+LHS_056,Circular Product Inventory,Fixed Routing,-116.34200000000004
+LHS_057,Circular Product Inventory,Fixed Routing,0.0
+LHS_058,Circular Product Inventory,Fixed Routing,-576.5920000000001
+LHS_059,Circular Product Inventory,Fixed Routing,0.0
+LHS_060,Circular Product Inventory,Fixed Routing,0.0
+LHS_061,Circular Product Inventory,Fixed Routing,-7.158999999999992
+LHS_062,Circular Product Inventory,Fixed Routing,-91.04200000000003
+LHS_063,Circular Product Inventory,Fixed Routing,-293.978
+LHS_064,Circular Product Inventory,Fixed Routing,0.0
+LHS_065,Circular Product Inventory,Fixed Routing,-67.31700000000001
+LHS_066,Circular Product Inventory,Fixed Routing,0.0
+LHS_067,Circular Product Inventory,Fixed Routing,-189.77500000000003
+LHS_068,Circular Product Inventory,Fixed Routing,-36.09800000000001
+LHS_069,Circular Product Inventory,Fixed Routing,0.0
+LHS_070,Circular Product Inventory,Fixed Routing,-76.733
+LHS_071,Circular Product Inventory,Fixed Routing,-19.608000000000004
+LHS_072,Circular Product Inventory,Fixed Routing,0.0
+LHS_073,Circular Product Inventory,Fixed Routing,-0.015999999999991132
+LHS_074,Circular Product Inventory,Fixed Routing,0.0
+LHS_075,Circular Product Inventory,Fixed Routing,0.0
+LHS_076,Circular Product Inventory,Fixed Routing,-0.016999999999995907
+LHS_077,Circular Product Inventory,Fixed Routing,0.0
+LHS_078,Circular Product Inventory,Fixed Routing,0.0
+LHS_079,Circular Product Inventory,Fixed Routing,-189.55600000000004
+LHS_080,Circular Product Inventory,Fixed Routing,-8.462999999999965
+LHS_081,Circular Product Inventory,Fixed Routing,-99.23200000000003
+LHS_082,Circular Product Inventory,Fixed Routing,-465.07099999999997
+LHS_083,Circular Product Inventory,Fixed Routing,0.0
+LHS_084,Circular Product Inventory,Fixed Routing,0.0
+LHS_085,Circular Product Inventory,Fixed Routing,-113.656
+LHS_086,Circular Product Inventory,Fixed Routing,-62.37300000000005
+LHS_087,Circular Product Inventory,Fixed Routing,0.0
+LHS_088,Circular Product Inventory,Fixed Routing,-149.425
+LHS_089,Circular Product Inventory,Fixed Routing,-22.560000000000002
+LHS_090,Circular Product Inventory,Fixed Routing,0.0
+LHS_091,Circular Product Inventory,Fixed Routing,0.0
+LHS_092,Circular Product Inventory,Fixed Routing,0.0
+LHS_093,Circular Product Inventory,Fixed Routing,0.0
+LHS_094,Circular Product Inventory,Fixed Routing,-198.14900000000006
+LHS_095,Circular Product Inventory,Fixed Routing,0.0
+LHS_096,Circular Product Inventory,Fixed Routing,-8.62299999999999
+LHS_097,Circular Product Inventory,Fixed Routing,0.0
+LHS_098,Circular Product Inventory,Fixed Routing,0.0
+LHS_099,Circular Product Inventory,Fixed Routing,0.0
+LHS_100,Circular Product Inventory,Fixed Routing,0.0
+LHS_101,Circular Product Inventory,Fixed Routing,0.0
+LHS_102,Circular Product Inventory,Fixed Routing,0.0
+LHS_103,Circular Product Inventory,Fixed Routing,0.0
+LHS_104,Circular Product Inventory,Fixed Routing,-21.557999999999993
+LHS_105,Circular Product Inventory,Fixed Routing,-491.01500000000004
+LHS_106,Circular Product Inventory,Fixed Routing,-25.206999999999994
+LHS_107,Circular Product Inventory,Fixed Routing,-333.657
+LHS_108,Circular Product Inventory,Fixed Routing,0.0
+LHS_109,Circular Product Inventory,Fixed Routing,-123.79900000000004
+LHS_110,Circular Product Inventory,Fixed Routing,-71.32600000000002
+LHS_111,Circular Product Inventory,Fixed Routing,-81.06
+LHS_112,Circular Product Inventory,Fixed Routing,-8.182999999999964
+LHS_113,Circular Product Inventory,Fixed Routing,-63.039000000000044
+LHS_114,Circular Product Inventory,Fixed Routing,-108.87300000000005
+LHS_115,Circular Product Inventory,Fixed Routing,0.0
+LHS_116,Circular Product Inventory,Fixed Routing,-260.167
+LHS_117,Circular Product Inventory,Fixed Routing,-169.42200000000003
+LHS_118,Circular Product Inventory,Fixed Routing,-41.57400000000001
+LHS_119,Circular Product Inventory,Fixed Routing,-315.94700000000006
+LHS_120,Circular Product Inventory,Fixed Routing,0.0
+LHS_121,Circular Product Inventory,Fixed Routing,0.0
+LHS_122,Circular Product Inventory,Fixed Routing,-92.93800000000005
+LHS_123,Circular Product Inventory,Fixed Routing,-516.6400000000001
+LHS_124,Circular Product Inventory,Fixed Routing,0.0
+LHS_125,Circular Product Inventory,Fixed Routing,-454.71100000000007
+LHS_126,Circular Product Inventory,Fixed Routing,-120.07400000000001
+LHS_127,Circular Product Inventory,Fixed Routing,-73.07
+LHS_000,Circular Product Inventory,Rule-Based,0.0
+LHS_001,Circular Product Inventory,Rule-Based,0.0
+LHS_002,Circular Product Inventory,Rule-Based,0.0
+LHS_003,Circular Product Inventory,Rule-Based,0.0
+LHS_004,Circular Product Inventory,Rule-Based,0.0
+LHS_005,Circular Product Inventory,Rule-Based,0.0
+LHS_006,Circular Product Inventory,Rule-Based,0.0
+LHS_007,Circular Product Inventory,Rule-Based,0.0
+LHS_008,Circular Product Inventory,Rule-Based,0.0
+LHS_009,Circular Product Inventory,Rule-Based,0.0
+LHS_010,Circular Product Inventory,Rule-Based,0.0
+LHS_011,Circular Product Inventory,Rule-Based,0.0
+LHS_012,Circular Product Inventory,Rule-Based,0.0
+LHS_013,Circular Product Inventory,Rule-Based,0.0
+LHS_014,Circular Product Inventory,Rule-Based,0.0
+LHS_015,Circular Product Inventory,Rule-Based,0.0
+LHS_016,Circular Product Inventory,Rule-Based,0.0
+LHS_017,Circular Product Inventory,Rule-Based,0.0
+LHS_018,Circular Product Inventory,Rule-Based,0.0
+LHS_019,Circular Product Inventory,Rule-Based,0.0
+LHS_020,Circular Product Inventory,Rule-Based,0.0
+LHS_021,Circular Product Inventory,Rule-Based,0.0
+LHS_022,Circular Product Inventory,Rule-Based,0.0
+LHS_023,Circular Product Inventory,Rule-Based,0.0
+LHS_024,Circular Product Inventory,Rule-Based,0.0
+LHS_025,Circular Product Inventory,Rule-Based,0.0
+LHS_026,Circular Product Inventory,Rule-Based,0.0
+LHS_027,Circular Product Inventory,Rule-Based,0.0
+LHS_028,Circular Product Inventory,Rule-Based,0.0
+LHS_029,Circular Product Inventory,Rule-Based,0.0
+LHS_030,Circular Product Inventory,Rule-Based,0.0
+LHS_031,Circular Product Inventory,Rule-Based,0.0
+LHS_032,Circular Product Inventory,Rule-Based,0.0
+LHS_033,Circular Product Inventory,Rule-Based,0.0
+LHS_034,Circular Product Inventory,Rule-Based,0.0
+LHS_035,Circular Product Inventory,Rule-Based,0.0
+LHS_036,Circular Product Inventory,Rule-Based,0.0
+LHS_037,Circular Product Inventory,Rule-Based,0.0
+LHS_038,Circular Product Inventory,Rule-Based,0.0
+LHS_039,Circular Product Inventory,Rule-Based,0.0
+LHS_040,Circular Product Inventory,Rule-Based,0.0
+LHS_041,Circular Product Inventory,Rule-Based,0.0
+LHS_042,Circular Product Inventory,Rule-Based,0.0
+LHS_043,Circular Product Inventory,Rule-Based,0.0
+LHS_044,Circular Product Inventory,Rule-Based,0.0
+LHS_045,Circular Product Inventory,Rule-Based,0.0
+LHS_046,Circular Product Inventory,Rule-Based,0.0
+LHS_047,Circular Product Inventory,Rule-Based,0.0
+LHS_048,Circular Product Inventory,Rule-Based,0.0
+LHS_049,Circular Product Inventory,Rule-Based,0.0
+LHS_050,Circular Product Inventory,Rule-Based,0.0
+LHS_051,Circular Product Inventory,Rule-Based,0.0
+LHS_052,Circular Product Inventory,Rule-Based,0.0
+LHS_053,Circular Product Inventory,Rule-Based,0.0
+LHS_054,Circular Product Inventory,Rule-Based,0.0
+LHS_055,Circular Product Inventory,Rule-Based,0.0
+LHS_056,Circular Product Inventory,Rule-Based,0.0
+LHS_057,Circular Product Inventory,Rule-Based,0.0
+LHS_058,Circular Product Inventory,Rule-Based,0.0
+LHS_059,Circular Product Inventory,Rule-Based,0.0
+LHS_060,Circular Product Inventory,Rule-Based,0.0
+LHS_061,Circular Product Inventory,Rule-Based,0.0
+LHS_062,Circular Product Inventory,Rule-Based,0.0
+LHS_063,Circular Product Inventory,Rule-Based,0.0
+LHS_064,Circular Product Inventory,Rule-Based,0.0
+LHS_065,Circular Product Inventory,Rule-Based,0.0
+LHS_066,Circular Product Inventory,Rule-Based,0.0
+LHS_067,Circular Product Inventory,Rule-Based,0.0
+LHS_068,Circular Product Inventory,Rule-Based,0.0
+LHS_069,Circular Product Inventory,Rule-Based,0.0
+LHS_070,Circular Product Inventory,Rule-Based,0.0
+LHS_071,Circular Product Inventory,Rule-Based,0.0
+LHS_072,Circular Product Inventory,Rule-Based,0.0
+LHS_073,Circular Product Inventory,Rule-Based,0.0
+LHS_074,Circular Product Inventory,Rule-Based,0.0
+LHS_075,Circular Product Inventory,Rule-Based,0.0
+LHS_076,Circular Product Inventory,Rule-Based,0.0
+LHS_077,Circular Product Inventory,Rule-Based,0.0
+LHS_078,Circular Product Inventory,Rule-Based,0.0
+LHS_079,Circular Product Inventory,Rule-Based,0.0
+LHS_080,Circular Product Inventory,Rule-Based,0.0
+LHS_081,Circular Product Inventory,Rule-Based,0.0
+LHS_082,Circular Product Inventory,Rule-Based,0.0
+LHS_083,Circular Product Inventory,Rule-Based,0.0
+LHS_084,Circular Product Inventory,Rule-Based,0.0
+LHS_085,Circular Product Inventory,Rule-Based,0.0
+LHS_086,Circular Product Inventory,Rule-Based,0.0
+LHS_087,Circular Product Inventory,Rule-Based,0.0
+LHS_088,Circular Product Inventory,Rule-Based,0.0
+LHS_089,Circular Product Inventory,Rule-Based,0.0
+LHS_090,Circular Product Inventory,Rule-Based,0.0
+LHS_091,Circular Product Inventory,Rule-Based,0.0
+LHS_092,Circular Product Inventory,Rule-Based,0.0
+LHS_093,Circular Product Inventory,Rule-Based,0.0
+LHS_094,Circular Product Inventory,Rule-Based,0.0
+LHS_095,Circular Product Inventory,Rule-Based,0.0
+LHS_096,Circular Product Inventory,Rule-Based,0.0
+LHS_097,Circular Product Inventory,Rule-Based,0.0
+LHS_098,Circular Product Inventory,Rule-Based,0.0
+LHS_099,Circular Product Inventory,Rule-Based,0.0
+LHS_100,Circular Product Inventory,Rule-Based,0.0
+LHS_101,Circular Product Inventory,Rule-Based,0.0
+LHS_102,Circular Product Inventory,Rule-Based,0.0
+LHS_103,Circular Product Inventory,Rule-Based,0.0
+LHS_104,Circular Product Inventory,Rule-Based,0.0
+LHS_105,Circular Product Inventory,Rule-Based,0.0
+LHS_106,Circular Product Inventory,Rule-Based,0.0
+LHS_107,Circular Product Inventory,Rule-Based,0.0
+LHS_108,Circular Product Inventory,Rule-Based,0.0
+LHS_109,Circular Product Inventory,Rule-Based,0.0
+LHS_110,Circular Product Inventory,Rule-Based,0.0
+LHS_111,Circular Product Inventory,Rule-Based,0.0
+LHS_112,Circular Product Inventory,Rule-Based,0.0
+LHS_113,Circular Product Inventory,Rule-Based,0.0
+LHS_114,Circular Product Inventory,Rule-Based,0.0
+LHS_115,Circular Product Inventory,Rule-Based,0.0
+LHS_116,Circular Product Inventory,Rule-Based,0.0
+LHS_117,Circular Product Inventory,Rule-Based,0.0
+LHS_118,Circular Product Inventory,Rule-Based,0.0
+LHS_119,Circular Product Inventory,Rule-Based,0.0
+LHS_120,Circular Product Inventory,Rule-Based,0.0
+LHS_121,Circular Product Inventory,Rule-Based,0.0
+LHS_122,Circular Product Inventory,Rule-Based,0.0
+LHS_123,Circular Product Inventory,Rule-Based,0.0
+LHS_124,Circular Product Inventory,Rule-Based,0.0
+LHS_125,Circular Product Inventory,Rule-Based,0.0
+LHS_126,Circular Product Inventory,Rule-Based,0.0
+LHS_127,Circular Product Inventory,Rule-Based,0.0
+LHS_000,Circular Product Inventory,Adaptive,1.830000000000041
+LHS_001,Circular Product Inventory,Adaptive,1.0289999999999964
+LHS_002,Circular Product Inventory,Adaptive,1.606999999999971
+LHS_003,Circular Product Inventory,Adaptive,-0.7269999999999754
+LHS_004,Circular Product Inventory,Adaptive,0.0
+LHS_005,Circular Product Inventory,Adaptive,1.4080000000000155
+LHS_006,Circular Product Inventory,Adaptive,0.15300000000002
+LHS_007,Circular Product Inventory,Adaptive,3.3600000000000136
+LHS_008,Circular Product Inventory,Adaptive,0.36899999999997135
+LHS_009,Circular Product Inventory,Adaptive,0.0
+LHS_010,Circular Product Inventory,Adaptive,-0.4009999999999536
+LHS_011,Circular Product Inventory,Adaptive,0.0010000000000331966
+LHS_012,Circular Product Inventory,Adaptive,0.05700000000001637
+LHS_013,Circular Product Inventory,Adaptive,-0.0020000000000095497
+LHS_014,Circular Product Inventory,Adaptive,0.020000000000038654
+LHS_015,Circular Product Inventory,Adaptive,0.6330000000000382
+LHS_016,Circular Product Inventory,Adaptive,-0.11499999999995225
+LHS_017,Circular Product Inventory,Adaptive,2.40300000000002
+LHS_018,Circular Product Inventory,Adaptive,3.9039999999999964
+LHS_019,Circular Product Inventory,Adaptive,0.0
+LHS_020,Circular Product Inventory,Adaptive,1.565999999999974
+LHS_021,Circular Product Inventory,Adaptive,-0.23099999999999454
+LHS_022,Circular Product Inventory,Adaptive,0.7019999999999982
+LHS_023,Circular Product Inventory,Adaptive,0.7549999999999955
+LHS_024,Circular Product Inventory,Adaptive,-0.146000000000015
+LHS_025,Circular Product Inventory,Adaptive,-0.0049999999999954525
+LHS_026,Circular Product Inventory,Adaptive,-0.49099999999998545
+LHS_027,Circular Product Inventory,Adaptive,1.6469999999999914
+LHS_028,Circular Product Inventory,Adaptive,0.019000000000005457
+LHS_029,Circular Product Inventory,Adaptive,0.0719999999999743
+LHS_030,Circular Product Inventory,Adaptive,0.4759999999999991
+LHS_031,Circular Product Inventory,Adaptive,1.531000000000006
+LHS_032,Circular Product Inventory,Adaptive,-0.2899999999999636
+LHS_033,Circular Product Inventory,Adaptive,0.8570000000000277
+LHS_034,Circular Product Inventory,Adaptive,-0.79200000000003
+LHS_035,Circular Product Inventory,Adaptive,0.03499999999999659
+LHS_036,Circular Product Inventory,Adaptive,0.0
+LHS_037,Circular Product Inventory,Adaptive,0.8029999999999973
+LHS_038,Circular Product Inventory,Adaptive,0.1470000000000482
+LHS_039,Circular Product Inventory,Adaptive,5.050000000000068
+LHS_040,Circular Product Inventory,Adaptive,4.322000000000003
+LHS_041,Circular Product Inventory,Adaptive,1.516999999999996
+LHS_042,Circular Product Inventory,Adaptive,0.046999999999997044
+LHS_043,Circular Product Inventory,Adaptive,-0.1449999999999818
+LHS_044,Circular Product Inventory,Adaptive,-0.10099999999999909
+LHS_045,Circular Product Inventory,Adaptive,-0.07699999999999818
+LHS_046,Circular Product Inventory,Adaptive,-0.6630000000000109
+LHS_047,Circular Product Inventory,Adaptive,-0.0019999999999527063
+LHS_048,Circular Product Inventory,Adaptive,-0.21299999999996544
+LHS_049,Circular Product Inventory,Adaptive,1.5649999999999977
+LHS_050,Circular Product Inventory,Adaptive,-0.002999999999985903
+LHS_051,Circular Product Inventory,Adaptive,-0.7829999999999018
+LHS_052,Circular Product Inventory,Adaptive,-0.002999999999985903
+LHS_053,Circular Product Inventory,Adaptive,-0.4970000000000141
+LHS_054,Circular Product Inventory,Adaptive,0.0010000000000331966
+LHS_055,Circular Product Inventory,Adaptive,0.6820000000000164
+LHS_056,Circular Product Inventory,Adaptive,0.0019999999999527063
+LHS_057,Circular Product Inventory,Adaptive,-1.5009999999999764
+LHS_058,Circular Product Inventory,Adaptive,8.02699999999993
+LHS_059,Circular Product Inventory,Adaptive,-0.04800000000000182
+LHS_060,Circular Product Inventory,Adaptive,-0.2349999999999568
+LHS_061,Circular Product Inventory,Adaptive,0.0010000000000047748
+LHS_062,Circular Product Inventory,Adaptive,0.022999999999967713
+LHS_063,Circular Product Inventory,Adaptive,3.73599999999999
+LHS_064,Circular Product Inventory,Adaptive,0.6560000000000059
+LHS_065,Circular Product Inventory,Adaptive,1.4460000000000264
+LHS_066,Circular Product Inventory,Adaptive,-0.1670000000000016
+LHS_067,Circular Product Inventory,Adaptive,-0.014999999999986358
+LHS_068,Circular Product Inventory,Adaptive,-0.4309999999999832
+LHS_069,Circular Product Inventory,Adaptive,0.6870000000000118
+LHS_070,Circular Product Inventory,Adaptive,0.004000000000019099
+LHS_071,Circular Product Inventory,Adaptive,-0.20999999999997954
+LHS_072,Circular Product Inventory,Adaptive,-0.3509999999999991
+LHS_073,Circular Product Inventory,Adaptive,-0.16399999999998727
+LHS_074,Circular Product Inventory,Adaptive,0.6659999999999968
+LHS_075,Circular Product Inventory,Adaptive,0.0
+LHS_076,Circular Product Inventory,Adaptive,0.004000000000019099
+LHS_077,Circular Product Inventory,Adaptive,-0.0009999999999763531
+LHS_078,Circular Product Inventory,Adaptive,0.0010000000000047748
+LHS_079,Circular Product Inventory,Adaptive,-0.0010000000000331966
+LHS_080,Circular Product Inventory,Adaptive,0.24500000000000455
+LHS_081,Circular Product Inventory,Adaptive,1.4209999999999923
+LHS_082,Circular Product Inventory,Adaptive,0.0060000000000854925
+LHS_083,Circular Product Inventory,Adaptive,-0.06399999999996453
+LHS_084,Circular Product Inventory,Adaptive,0.18799999999998818
+LHS_085,Circular Product Inventory,Adaptive,0.31100000000003547
+LHS_086,Circular Product Inventory,Adaptive,-0.19500000000005002
+LHS_087,Circular Product Inventory,Adaptive,-0.4199999999999591
+LHS_088,Circular Product Inventory,Adaptive,2.048000000000002
+LHS_089,Circular Product Inventory,Adaptive,0.0
+LHS_090,Circular Product Inventory,Adaptive,0.7760000000000105
+LHS_091,Circular Product Inventory,Adaptive,-0.125
+LHS_092,Circular Product Inventory,Adaptive,0.07699999999999818
+LHS_093,Circular Product Inventory,Adaptive,0.060000000000002274
+LHS_094,Circular Product Inventory,Adaptive,2.2799999999999727
+LHS_095,Circular Product Inventory,Adaptive,0.19999999999998863
+LHS_096,Circular Product Inventory,Adaptive,0.021000000000015007
+LHS_097,Circular Product Inventory,Adaptive,-0.09600000000000364
+LHS_098,Circular Product Inventory,Adaptive,-0.0009999999999763531
+LHS_099,Circular Product Inventory,Adaptive,0.0
+LHS_100,Circular Product Inventory,Adaptive,0.02400000000000091
+LHS_101,Circular Product Inventory,Adaptive,0.7860000000000014
+LHS_102,Circular Product Inventory,Adaptive,0.8240000000000123
+LHS_103,Circular Product Inventory,Adaptive,0.6970000000000027
+LHS_104,Circular Product Inventory,Adaptive,0.09000000000000341
+LHS_105,Circular Product Inventory,Adaptive,6.379000000000019
+LHS_106,Circular Product Inventory,Adaptive,0.007000000000005002
+LHS_107,Circular Product Inventory,Adaptive,0.0049999999999954525
+LHS_108,Circular Product Inventory,Adaptive,-0.14699999999999136
+LHS_109,Circular Product Inventory,Adaptive,1.781000000000006
+LHS_110,Circular Product Inventory,Adaptive,-0.0020000000000095497
+LHS_111,Circular Product Inventory,Adaptive,1.54200000000003
+LHS_112,Circular Product Inventory,Adaptive,0.0
+LHS_113,Circular Product Inventory,Adaptive,2.0569999999999595
+LHS_114,Circular Product Inventory,Adaptive,1.5569999999999595
+LHS_115,Circular Product Inventory,Adaptive,0.37700000000000955
+LHS_116,Circular Product Inventory,Adaptive,0.5099999999999909
+LHS_117,Circular Product Inventory,Adaptive,1.9939999999999714
+LHS_118,Circular Product Inventory,Adaptive,-0.4159999999999968
+LHS_119,Circular Product Inventory,Adaptive,2.8299999999999272
+LHS_120,Circular Product Inventory,Adaptive,0.9420000000000073
+LHS_121,Circular Product Inventory,Adaptive,0.07400000000001228
+LHS_122,Circular Product Inventory,Adaptive,-0.3450000000000273
+LHS_123,Circular Product Inventory,Adaptive,-0.6960000000000264
+LHS_124,Circular Product Inventory,Adaptive,0.006000000000000227
+LHS_125,Circular Product Inventory,Adaptive,-1.0270000000000437
+LHS_126,Circular Product Inventory,Adaptive,-0.3299999999999841
+LHS_127,Circular Product Inventory,Adaptive,0.24300000000005184
+LHS_000,Circular Product Inventory,Fixed Transfer 10,31.57000000000005
+LHS_001,Circular Product Inventory,Fixed Transfer 10,10.528999999999996
+LHS_002,Circular Product Inventory,Fixed Transfer 10,40.502999999999986
+LHS_003,Circular Product Inventory,Fixed Transfer 10,128.13800000000003
+LHS_004,Circular Product Inventory,Fixed Transfer 10,0.005000000000023874
+LHS_005,Circular Product Inventory,Fixed Transfer 10,30.13499999999999
+LHS_006,Circular Product Inventory,Fixed Transfer 10,89.73799999999994
+LHS_007,Circular Product Inventory,Fixed Transfer 10,45.40500000000003
+LHS_008,Circular Product Inventory,Fixed Transfer 10,-0.8120000000000118
+LHS_009,Circular Product Inventory,Fixed Transfer 10,0.006000000000000227
+LHS_010,Circular Product Inventory,Fixed Transfer 10,50.863000000000056
+LHS_011,Circular Product Inventory,Fixed Transfer 10,0.11700000000001864
+LHS_012,Circular Product Inventory,Fixed Transfer 10,-0.11599999999998545
+LHS_013,Circular Product Inventory,Fixed Transfer 10,0.027999999999963165
+LHS_014,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_015,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_016,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_017,Circular Product Inventory,Fixed Transfer 10,57.56899999999996
+LHS_018,Circular Product Inventory,Fixed Transfer 10,70.53800000000001
+LHS_019,Circular Product Inventory,Fixed Transfer 10,0.029999999999972715
+LHS_020,Circular Product Inventory,Fixed Transfer 10,36.964999999999975
+LHS_021,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_022,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_023,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_024,Circular Product Inventory,Fixed Transfer 10,5.060999999999979
+LHS_025,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_026,Circular Product Inventory,Fixed Transfer 10,55.841999999999985
+LHS_027,Circular Product Inventory,Fixed Transfer 10,39.20799999999997
+LHS_028,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_029,Circular Product Inventory,Fixed Transfer 10,-0.14400000000000546
+LHS_030,Circular Product Inventory,Fixed Transfer 10,29.225000000000023
+LHS_031,Circular Product Inventory,Fixed Transfer 10,27.311000000000035
+LHS_032,Circular Product Inventory,Fixed Transfer 10,28.275000000000034
+LHS_033,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_034,Circular Product Inventory,Fixed Transfer 10,60.13599999999997
+LHS_035,Circular Product Inventory,Fixed Transfer 10,-0.13700000000000045
+LHS_036,Circular Product Inventory,Fixed Transfer 10,0.02400000000000091
+LHS_037,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_038,Circular Product Inventory,Fixed Transfer 10,15.709000000000003
+LHS_039,Circular Product Inventory,Fixed Transfer 10,101.66899999999998
+LHS_040,Circular Product Inventory,Fixed Transfer 10,94.61799999999994
+LHS_041,Circular Product Inventory,Fixed Transfer 10,31.050999999999988
+LHS_042,Circular Product Inventory,Fixed Transfer 10,-0.08699999999998909
+LHS_043,Circular Product Inventory,Fixed Transfer 10,47.474000000000046
+LHS_044,Circular Product Inventory,Fixed Transfer 10,22.623000000000047
+LHS_045,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_046,Circular Product Inventory,Fixed Transfer 10,75.45799999999997
+LHS_047,Circular Product Inventory,Fixed Transfer 10,0.013000000000033651
+LHS_048,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_049,Circular Product Inventory,Fixed Transfer 10,40.954999999999984
+LHS_050,Circular Product Inventory,Fixed Transfer 10,0.009000000000014552
+LHS_051,Circular Product Inventory,Fixed Transfer 10,66.79700000000003
+LHS_052,Circular Product Inventory,Fixed Transfer 10,0.033999999999991815
+LHS_053,Circular Product Inventory,Fixed Transfer 10,9.520999999999958
+LHS_054,Circular Product Inventory,Fixed Transfer 10,0.008000000000038199
+LHS_055,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_056,Circular Product Inventory,Fixed Transfer 10,0.09499999999997044
+LHS_057,Circular Product Inventory,Fixed Transfer 10,-6.5190000000000055
+LHS_058,Circular Product Inventory,Fixed Transfer 10,203.68299999999988
+LHS_059,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_060,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_061,Circular Product Inventory,Fixed Transfer 10,0.0
+LHS_062,Circular Product Inventory,Fixed Transfer 10,7.2409999999999854
+LHS_063,Circular Product Inventory,Fixed Transfer 10,68.42100000000005
+LHS_064,Circular Product Inventory,Fixed Transfer 10,26.491000000000042
+LHS_065,Circular Product Inventory,Fixed Transfer 10,33.40700000000004
+LHS_066,Circular Product Inventory,Fixed Transfer 10,1.0269999999999868
+LHS_067,Circular Product Inventory,Fixed Transfer 10,48.96899999999994
+LHS_068,Circular Product Inventory,Fixed Transfer 10,2.2930000000000064
+LHS_069,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_070,Circular Product Inventory,Fixed Transfer 10,0.21199999999998909
+LHS_071,Circular Product Inventory,Fixed Transfer 10,28.843000000000018
+LHS_072,Circular Product Inventory,Fixed Transfer 10,4.687999999999988
+LHS_073,Circular Product Inventory,Fixed Transfer 10,-0.6759999999999877
+LHS_074,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_075,Circular Product Inventory,Fixed Transfer 10,0.5360000000000014
+LHS_076,Circular Product Inventory,Fixed Transfer 10,0.011000000000024102
+LHS_077,Circular Product Inventory,Fixed Transfer 10,0.013000000000033651
+LHS_078,Circular Product Inventory,Fixed Transfer 10,0.03100000000000591
+LHS_079,Circular Product Inventory,Fixed Transfer 10,0.04099999999999682
+LHS_080,Circular Product Inventory,Fixed Transfer 10,-0.603999999999985
+LHS_081,Circular Product Inventory,Fixed Transfer 10,36.879999999999995
+LHS_082,Circular Product Inventory,Fixed Transfer 10,1.5590000000000828
+LHS_083,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_084,Circular Product Inventory,Fixed Transfer 10,1.2439999999999714
+LHS_085,Circular Product Inventory,Fixed Transfer 10,38.572
+LHS_086,Circular Product Inventory,Fixed Transfer 10,32.90199999999999
+LHS_087,Circular Product Inventory,Fixed Transfer 10,-0.20099999999996498
+LHS_088,Circular Product Inventory,Fixed Transfer 10,43.13499999999999
+LHS_089,Circular Product Inventory,Fixed Transfer 10,0.016000000000019554
+LHS_090,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_091,Circular Product Inventory,Fixed Transfer 10,2.8840000000000146
+LHS_092,Circular Product Inventory,Fixed Transfer 10,-0.17200000000002547
+LHS_093,Circular Product Inventory,Fixed Transfer 10,-0.09899999999998954
+LHS_094,Circular Product Inventory,Fixed Transfer 10,50.29499999999996
+LHS_095,Circular Product Inventory,Fixed Transfer 10,1.7509999999999764
+LHS_096,Circular Product Inventory,Fixed Transfer 10,1.0960000000000036
+LHS_097,Circular Product Inventory,Fixed Transfer 10,2.4180000000000064
+LHS_098,Circular Product Inventory,Fixed Transfer 10,0.021000000000015007
+LHS_099,Circular Product Inventory,Fixed Transfer 10,0.00899999999998613
+LHS_100,Circular Product Inventory,Fixed Transfer 10,-0.02199999999999136
+LHS_101,Circular Product Inventory,Fixed Transfer 10,15.703000000000031
+LHS_102,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_103,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_104,Circular Product Inventory,Fixed Transfer 10,-0.14500000000001023
+LHS_105,Circular Product Inventory,Fixed Transfer 10,137.41499999999996
+LHS_106,Circular Product Inventory,Fixed Transfer 10,0.05299999999999727
+LHS_107,Circular Product Inventory,Fixed Transfer 10,0.6170000000000755
+LHS_108,Circular Product Inventory,Fixed Transfer 10,-0.7680000000000007
+LHS_109,Circular Product Inventory,Fixed Transfer 10,39.81200000000001
+LHS_110,Circular Product Inventory,Fixed Transfer 10,0.012000000000000455
+LHS_111,Circular Product Inventory,Fixed Transfer 10,34.858000000000004
+LHS_112,Circular Product Inventory,Fixed Transfer 10,0.018000000000029104
+LHS_113,Circular Product Inventory,Fixed Transfer 10,32.968999999999994
+LHS_114,Circular Product Inventory,Fixed Transfer 10,38.002999999999986
+LHS_115,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_116,Circular Product Inventory,Fixed Transfer 10,-1.149000000000001
+LHS_117,Circular Product Inventory,Fixed Transfer 10,45.93199999999996
+LHS_118,Circular Product Inventory,Fixed Transfer 10,30.857000000000028
+LHS_119,Circular Product Inventory,Fixed Transfer 10,73.524
+LHS_120,Circular Product Inventory,Fixed Transfer 10,15.709000000000003
+LHS_121,Circular Product Inventory,Fixed Transfer 10,15.713000000000022
+LHS_122,Circular Product Inventory,Fixed Transfer 10,25.940999999999974
+LHS_123,Circular Product Inventory,Fixed Transfer 10,153.35500000000002
+LHS_124,Circular Product Inventory,Fixed Transfer 10,-0.01300000000000523
+LHS_125,Circular Product Inventory,Fixed Transfer 10,119.01799999999992
+LHS_126,Circular Product Inventory,Fixed Transfer 10,8.944999999999993
+LHS_127,Circular Product Inventory,Fixed Transfer 10,34.00200000000001
+LHS_000,Qualified Secondary Inventory,Fixed Routing,-618.96
+LHS_001,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_002,Qualified Secondary Inventory,Fixed Routing,-1568.6599999999999
+LHS_003,Qualified Secondary Inventory,Fixed Routing,-4650.549999999999
+LHS_004,Qualified Secondary Inventory,Fixed Routing,-1.3200000000001637
+LHS_005,Qualified Secondary Inventory,Fixed Routing,-431.15999999999985
+LHS_006,Qualified Secondary Inventory,Fixed Routing,-3937.1499999999996
+LHS_007,Qualified Secondary Inventory,Fixed Routing,-1976.0299999999997
+LHS_008,Qualified Secondary Inventory,Fixed Routing,-2136.0699999999997
+LHS_009,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_010,Qualified Secondary Inventory,Fixed Routing,-2351.0199999999995
+LHS_011,Qualified Secondary Inventory,Fixed Routing,-207.51000000000022
+LHS_012,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_013,Qualified Secondary Inventory,Fixed Routing,-11.690000000000055
+LHS_014,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_015,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_016,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_017,Qualified Secondary Inventory,Fixed Routing,-2741.5599999999995
+LHS_018,Qualified Secondary Inventory,Fixed Routing,-3328.3899999999994
+LHS_019,Qualified Secondary Inventory,Fixed Routing,-360.0
+LHS_020,Qualified Secondary Inventory,Fixed Routing,-1231.4799999999996
+LHS_021,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_022,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_023,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_024,Qualified Secondary Inventory,Fixed Routing,-1085.9699999999993
+LHS_025,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_026,Qualified Secondary Inventory,Fixed Routing,-2647.8099999999995
+LHS_027,Qualified Secondary Inventory,Fixed Routing,-1450.2600000000002
+LHS_028,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_029,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_030,Qualified Secondary Inventory,Fixed Routing,-305.5799999999999
+LHS_031,Qualified Secondary Inventory,Fixed Routing,-23.359999999999673
+LHS_032,Qualified Secondary Inventory,Fixed Routing,-168.80000000000018
+LHS_033,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_034,Qualified Secondary Inventory,Fixed Routing,-2873.16
+LHS_035,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_036,Qualified Secondary Inventory,Fixed Routing,-36.01999999999998
+LHS_037,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_038,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_039,Qualified Secondary Inventory,Fixed Routing,-4213.879999999999
+LHS_040,Qualified Secondary Inventory,Fixed Routing,-4057.959999999999
+LHS_041,Qualified Secondary Inventory,Fixed Routing,-552.5500000000002
+LHS_042,Qualified Secondary Inventory,Fixed Routing,-0.13999999999987267
+LHS_043,Qualified Secondary Inventory,Fixed Routing,-2122.8899999999994
+LHS_044,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_045,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_046,Qualified Secondary Inventory,Fixed Routing,-3508.6000000000004
+LHS_047,Qualified Secondary Inventory,Fixed Routing,-1085.0900000000001
+LHS_048,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_049,Qualified Secondary Inventory,Fixed Routing,-1608.71
+LHS_050,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_051,Qualified Secondary Inventory,Fixed Routing,-3177.4399999999996
+LHS_052,Qualified Secondary Inventory,Fixed Routing,-2175.2699999999995
+LHS_053,Qualified Secondary Inventory,Fixed Routing,-1591.13
+LHS_054,Qualified Secondary Inventory,Fixed Routing,-434.27
+LHS_055,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_056,Qualified Secondary Inventory,Fixed Routing,-1414.17
+LHS_057,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_058,Qualified Secondary Inventory,Fixed Routing,-5260.889999999999
+LHS_059,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_060,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_061,Qualified Secondary Inventory,Fixed Routing,-100.71000000000004
+LHS_062,Qualified Secondary Inventory,Fixed Routing,-1114.3000000000002
+LHS_063,Qualified Secondary Inventory,Fixed Routing,-3244.63
+LHS_064,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_065,Qualified Secondary Inventory,Fixed Routing,-843.0299999999997
+LHS_066,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_067,Qualified Secondary Inventory,Fixed Routing,-2227.1399999999994
+LHS_068,Qualified Secondary Inventory,Fixed Routing,-463.6200000000008
+LHS_069,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_070,Qualified Secondary Inventory,Fixed Routing,-957.5599999999995
+LHS_071,Qualified Secondary Inventory,Fixed Routing,-251.28999999999996
+LHS_072,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_073,Qualified Secondary Inventory,Fixed Routing,-0.2199999999997999
+LHS_074,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_075,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_076,Qualified Secondary Inventory,Fixed Routing,-0.22000000000025466
+LHS_077,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_078,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_079,Qualified Secondary Inventory,Fixed Routing,-2232.25
+LHS_080,Qualified Secondary Inventory,Fixed Routing,-110.52000000000044
+LHS_081,Qualified Secondary Inventory,Fixed Routing,-1222.8000000000002
+LHS_082,Qualified Secondary Inventory,Fixed Routing,-4633.639999999999
+LHS_083,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_084,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_085,Qualified Secondary Inventory,Fixed Routing,-1390.1099999999997
+LHS_086,Qualified Secondary Inventory,Fixed Routing,-783.04
+LHS_087,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_088,Qualified Secondary Inventory,Fixed Routing,-1793.1399999999994
+LHS_089,Qualified Secondary Inventory,Fixed Routing,-297.9399999999996
+LHS_090,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_091,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_092,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_093,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_094,Qualified Secondary Inventory,Fixed Routing,-2314.4399999999996
+LHS_095,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_096,Qualified Secondary Inventory,Fixed Routing,-120.26999999999998
+LHS_097,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_098,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_099,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_100,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_101,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_102,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_103,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_104,Qualified Secondary Inventory,Fixed Routing,-296.5300000000002
+LHS_105,Qualified Secondary Inventory,Fixed Routing,-4762.639999999999
+LHS_106,Qualified Secondary Inventory,Fixed Routing,-338.5700000000006
+LHS_107,Qualified Secondary Inventory,Fixed Routing,-3611.709999999999
+LHS_108,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_109,Qualified Secondary Inventory,Fixed Routing,-1506.13
+LHS_110,Qualified Secondary Inventory,Fixed Routing,-874.0900000000001
+LHS_111,Qualified Secondary Inventory,Fixed Routing,-1008.1700000000001
+LHS_112,Qualified Secondary Inventory,Fixed Routing,-112.25
+LHS_113,Qualified Secondary Inventory,Fixed Routing,-791.1300000000001
+LHS_114,Qualified Secondary Inventory,Fixed Routing,-1334.9399999999996
+LHS_115,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_116,Qualified Secondary Inventory,Fixed Routing,-2926.42
+LHS_117,Qualified Secondary Inventory,Fixed Routing,-2010.9899999999998
+LHS_118,Qualified Secondary Inventory,Fixed Routing,-527.25
+LHS_119,Qualified Secondary Inventory,Fixed Routing,-3440.0
+LHS_120,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_121,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_122,Qualified Secondary Inventory,Fixed Routing,-1148.9699999999993
+LHS_123,Qualified Secondary Inventory,Fixed Routing,-4921.99
+LHS_124,Qualified Secondary Inventory,Fixed Routing,0.0
+LHS_125,Qualified Secondary Inventory,Fixed Routing,-4522.030000000001
+LHS_126,Qualified Secondary Inventory,Fixed Routing,-1428.12
+LHS_127,Qualified Secondary Inventory,Fixed Routing,-912.46
+LHS_000,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_001,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_002,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_003,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_004,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_005,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_006,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_007,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_008,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_009,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_010,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_011,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_012,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_013,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_014,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_015,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_016,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_017,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_018,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_019,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_020,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_021,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_022,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_023,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_024,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_025,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_026,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_027,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_028,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_029,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_030,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_031,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_032,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_033,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_034,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_035,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_036,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_037,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_038,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_039,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_040,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_041,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_042,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_043,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_044,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_045,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_046,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_047,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_048,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_049,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_050,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_051,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_052,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_053,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_054,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_055,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_056,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_057,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_058,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_059,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_060,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_061,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_062,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_063,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_064,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_065,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_066,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_067,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_068,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_069,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_070,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_071,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_072,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_073,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_074,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_075,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_076,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_077,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_078,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_079,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_080,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_081,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_082,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_083,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_084,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_085,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_086,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_087,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_088,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_089,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_090,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_091,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_092,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_093,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_094,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_095,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_096,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_097,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_098,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_099,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_100,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_101,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_102,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_103,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_104,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_105,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_106,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_107,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_108,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_109,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_110,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_111,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_112,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_113,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_114,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_115,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_116,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_117,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_118,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_119,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_120,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_121,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_122,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_123,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_124,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_125,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_126,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_127,Qualified Secondary Inventory,Rule-Based,0.0
+LHS_000,Qualified Secondary Inventory,Adaptive,22.00999999999931
+LHS_001,Qualified Secondary Inventory,Adaptive,13.260000000000218
+LHS_002,Qualified Secondary Inventory,Adaptive,17.460000000000036
+LHS_003,Qualified Secondary Inventory,Adaptive,-5.369999999998981
+LHS_004,Qualified Secondary Inventory,Adaptive,0.0
+LHS_005,Qualified Secondary Inventory,Adaptive,17.170000000000073
+LHS_006,Qualified Secondary Inventory,Adaptive,0.4600000000009459
+LHS_007,Qualified Secondary Inventory,Adaptive,35.23000000000047
+LHS_008,Qualified Secondary Inventory,Adaptive,3.630000000000109
+LHS_009,Qualified Secondary Inventory,Adaptive,0.0
+LHS_010,Qualified Secondary Inventory,Adaptive,-4.069999999999709
+LHS_011,Qualified Secondary Inventory,Adaptive,0.019999999999527063
+LHS_012,Qualified Secondary Inventory,Adaptive,0.7799999999997453
+LHS_013,Qualified Secondary Inventory,Adaptive,-0.01999999999998181
+LHS_014,Qualified Secondary Inventory,Adaptive,0.2600000000002183
+LHS_015,Qualified Secondary Inventory,Adaptive,8.010000000000218
+LHS_016,Qualified Secondary Inventory,Adaptive,-1.4700000000002547
+LHS_017,Qualified Secondary Inventory,Adaptive,22.390000000000327
+LHS_018,Qualified Secondary Inventory,Adaptive,32.910000000000764
+LHS_019,Qualified Secondary Inventory,Adaptive,0.0
+LHS_020,Qualified Secondary Inventory,Adaptive,17.68000000000029
+LHS_021,Qualified Secondary Inventory,Adaptive,-2.9600000000000364
+LHS_022,Qualified Secondary Inventory,Adaptive,8.86999999999989
+LHS_023,Qualified Secondary Inventory,Adaptive,9.539999999999964
+LHS_024,Qualified Secondary Inventory,Adaptive,-1.819999999999709
+LHS_025,Qualified Secondary Inventory,Adaptive,-0.07999999999992724
+LHS_026,Qualified Secondary Inventory,Adaptive,-4.729999999999563
+LHS_027,Qualified Secondary Inventory,Adaptive,18.1299999999992
+LHS_028,Qualified Secondary Inventory,Adaptive,0.21000000000003638
+LHS_029,Qualified Secondary Inventory,Adaptive,0.9600000000000364
+LHS_030,Qualified Secondary Inventory,Adaptive,5.649999999999636
+LHS_031,Qualified Secondary Inventory,Adaptive,19.329999999999927
+LHS_032,Qualified Secondary Inventory,Adaptive,-3.6700000000000728
+LHS_033,Qualified Secondary Inventory,Adaptive,10.829999999999927
+LHS_034,Qualified Secondary Inventory,Adaptive,-7.399999999999636
+LHS_035,Qualified Secondary Inventory,Adaptive,0.49000000000023647
+LHS_036,Qualified Secondary Inventory,Adaptive,0.010000000000218279
+LHS_037,Qualified Secondary Inventory,Adaptive,10.1899999999996
+LHS_038,Qualified Secondary Inventory,Adaptive,1.9399999999995998
+LHS_039,Qualified Secondary Inventory,Adaptive,33.11000000000058
+LHS_040,Qualified Secondary Inventory,Adaptive,30.409999999999854
+LHS_041,Qualified Secondary Inventory,Adaptive,18.30999999999949
+LHS_042,Qualified Secondary Inventory,Adaptive,0.6700000000000728
+LHS_043,Qualified Secondary Inventory,Adaptive,-1.6899999999995998
+LHS_044,Qualified Secondary Inventory,Adaptive,-1.3100000000004002
+LHS_045,Qualified Secondary Inventory,Adaptive,-1.0
+LHS_046,Qualified Secondary Inventory,Adaptive,-6.350000000000364
+LHS_047,Qualified Secondary Inventory,Adaptive,-0.020000000000436557
+LHS_048,Qualified Secondary Inventory,Adaptive,-2.7200000000002547
+LHS_049,Qualified Secondary Inventory,Adaptive,16.92999999999938
+LHS_050,Qualified Secondary Inventory,Adaptive,-0.02999999999974534
+LHS_051,Qualified Secondary Inventory,Adaptive,-7.069999999999709
+LHS_052,Qualified Secondary Inventory,Adaptive,-0.02999999999974534
+LHS_053,Qualified Secondary Inventory,Adaptive,-5.490000000000691
+LHS_054,Qualified Secondary Inventory,Adaptive,0.010000000000218279
+LHS_055,Qualified Secondary Inventory,Adaptive,8.61999999999989
+LHS_056,Qualified Secondary Inventory,Adaptive,0.02999999999974534
+LHS_057,Qualified Secondary Inventory,Adaptive,-19.840000000000146
+LHS_058,Qualified Secondary Inventory,Adaptive,30.76000000000022
+LHS_059,Qualified Secondary Inventory,Adaptive,-0.6900000000005093
+LHS_060,Qualified Secondary Inventory,Adaptive,-3.0100000000002183
+LHS_061,Qualified Secondary Inventory,Adaptive,0.01999999999998181
+LHS_062,Qualified Secondary Inventory,Adaptive,0.37999999999919964
+LHS_063,Qualified Secondary Inventory,Adaptive,31.920000000000073
+LHS_064,Qualified Secondary Inventory,Adaptive,8.300000000000182
+LHS_065,Qualified Secondary Inventory,Adaptive,16.970000000000255
+LHS_066,Qualified Secondary Inventory,Adaptive,-2.269999999999982
+LHS_067,Qualified Secondary Inventory,Adaptive,-0.4499999999998181
+LHS_068,Qualified Secondary Inventory,Adaptive,-5.350000000000364
+LHS_069,Qualified Secondary Inventory,Adaptive,8.670000000000073
+LHS_070,Qualified Secondary Inventory,Adaptive,0.0500000000001819
+LHS_071,Qualified Secondary Inventory,Adaptive,-2.619999999999891
+LHS_072,Qualified Secondary Inventory,Adaptive,-4.419999999999163
+LHS_073,Qualified Secondary Inventory,Adaptive,-2.2199999999998
+LHS_074,Qualified Secondary Inventory,Adaptive,8.399999999999636
+LHS_075,Qualified Secondary Inventory,Adaptive,-0.009999999999308784
+LHS_076,Qualified Secondary Inventory,Adaptive,0.05999999999994543
+LHS_077,Qualified Secondary Inventory,Adaptive,-0.010000000000218279
+LHS_078,Qualified Secondary Inventory,Adaptive,0.010000000000218279
+LHS_079,Qualified Secondary Inventory,Adaptive,-0.020000000000436557
+LHS_080,Qualified Secondary Inventory,Adaptive,3.050000000000182
+LHS_081,Qualified Secondary Inventory,Adaptive,15.989999999999782
+LHS_082,Qualified Secondary Inventory,Adaptive,0.050000000001091394
+LHS_083,Qualified Secondary Inventory,Adaptive,-0.8400000000001455
+LHS_084,Qualified Secondary Inventory,Adaptive,2.910000000000764
+LHS_085,Qualified Secondary Inventory,Adaptive,3.600000000000364
+LHS_086,Qualified Secondary Inventory,Adaptive,-2.380000000000109
+LHS_087,Qualified Secondary Inventory,Adaptive,-5.079999999999927
+LHS_088,Qualified Secondary Inventory,Adaptive,21.780000000000655
+LHS_089,Qualified Secondary Inventory,Adaptive,0.0
+LHS_090,Qualified Secondary Inventory,Adaptive,9.800000000000182
+LHS_091,Qualified Secondary Inventory,Adaptive,-1.6899999999995998
+LHS_092,Qualified Secondary Inventory,Adaptive,1.0400000000004184
+LHS_093,Qualified Secondary Inventory,Adaptive,0.8599999999996726
+LHS_094,Qualified Secondary Inventory,Adaptive,22.600000000000364
+LHS_095,Qualified Secondary Inventory,Adaptive,2.619999999999891
+LHS_096,Qualified Secondary Inventory,Adaptive,0.27999999999974534
+LHS_097,Qualified Secondary Inventory,Adaptive,-1.2799999999997453
+LHS_098,Qualified Secondary Inventory,Adaptive,-0.019999999999527063
+LHS_099,Qualified Secondary Inventory,Adaptive,0.0
+LHS_100,Qualified Secondary Inventory,Adaptive,0.330000000000382
+LHS_101,Qualified Secondary Inventory,Adaptive,9.980000000000473
+LHS_102,Qualified Secondary Inventory,Adaptive,10.460000000000036
+LHS_103,Qualified Secondary Inventory,Adaptive,8.769999999999527
+LHS_104,Qualified Secondary Inventory,Adaptive,1.1900000000000546
+LHS_105,Qualified Secondary Inventory,Adaptive,36.06999999999971
+LHS_106,Qualified Secondary Inventory,Adaptive,0.07999999999992724
+LHS_107,Qualified Secondary Inventory,Adaptive,0.050000000001091394
+LHS_108,Qualified Secondary Inventory,Adaptive,-2.050000000000182
+LHS_109,Qualified Secondary Inventory,Adaptive,19.549999999999272
+LHS_110,Qualified Secondary Inventory,Adaptive,-0.030000000000654836
+LHS_111,Qualified Secondary Inventory,Adaptive,17.73999999999978
+LHS_112,Qualified Secondary Inventory,Adaptive,0.0
+LHS_113,Qualified Secondary Inventory,Adaptive,25.17999999999938
+LHS_114,Qualified Secondary Inventory,Adaptive,17.360000000000582
+LHS_115,Qualified Secondary Inventory,Adaptive,4.710000000000036
+LHS_116,Qualified Secondary Inventory,Adaptive,4.399999999999636
+LHS_117,Qualified Secondary Inventory,Adaptive,20.5600000000004
+LHS_118,Qualified Secondary Inventory,Adaptive,-5.119999999999891
+LHS_119,Qualified Secondary Inventory,Adaptive,23.139999999999418
+LHS_120,Qualified Secondary Inventory,Adaptive,11.949999999999818
+LHS_121,Qualified Secondary Inventory,Adaptive,0.8099999999994907
+LHS_122,Qualified Secondary Inventory,Adaptive,-3.889999999999418
+LHS_123,Qualified Secondary Inventory,Adaptive,-3.780000000000655
+LHS_124,Qualified Secondary Inventory,Adaptive,0.07999999999992724
+LHS_125,Qualified Secondary Inventory,Adaptive,-6.600000000000364
+LHS_126,Qualified Secondary Inventory,Adaptive,-3.2799999999997453
+LHS_127,Qualified Secondary Inventory,Adaptive,3.0900000000001455
+LHS_000,Qualified Secondary Inventory,Fixed Transfer 10,383.1399999999994
+LHS_001,Qualified Secondary Inventory,Fixed Transfer 10,138.46000000000004
+LHS_002,Qualified Secondary Inventory,Fixed Transfer 10,446.60000000000036
+LHS_003,Qualified Secondary Inventory,Fixed Transfer 10,739.1900000000005
+LHS_004,Qualified Secondary Inventory,Fixed Transfer 10,0.05999999999994543
+LHS_005,Qualified Secondary Inventory,Fixed Transfer 10,371.72999999999956
+LHS_006,Qualified Secondary Inventory,Fixed Transfer 10,657.1900000000005
+LHS_007,Qualified Secondary Inventory,Fixed Transfer 10,476.9399999999996
+LHS_008,Qualified Secondary Inventory,Fixed Transfer 10,-7.970000000000255
+LHS_009,Qualified Secondary Inventory,Fixed Transfer 10,0.09000000000014552
+LHS_010,Qualified Secondary Inventory,Fixed Transfer 10,507.03000000000065
+LHS_011,Qualified Secondary Inventory,Fixed Transfer 10,1.4799999999995634
+LHS_012,Qualified Secondary Inventory,Fixed Transfer 10,-1.5799999999999272
+LHS_013,Qualified Secondary Inventory,Fixed Transfer 10,0.38000000000010914
+LHS_014,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_015,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_016,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_017,Qualified Secondary Inventory,Fixed Transfer 10,540.3200000000006
+LHS_018,Qualified Secondary Inventory,Fixed Transfer 10,594.7299999999996
+LHS_019,Qualified Secondary Inventory,Fixed Transfer 10,0.38000000000010914
+LHS_020,Qualified Secondary Inventory,Fixed Transfer 10,422.90999999999985
+LHS_021,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_022,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_023,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_024,Qualified Secondary Inventory,Fixed Transfer 10,61.55000000000018
+LHS_025,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_026,Qualified Secondary Inventory,Fixed Transfer 10,532.1199999999999
+LHS_027,Qualified Secondary Inventory,Fixed Transfer 10,438.1399999999994
+LHS_028,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_029,Qualified Secondary Inventory,Fixed Transfer 10,-1.930000000000291
+LHS_030,Qualified Secondary Inventory,Fixed Transfer 10,364.28999999999996
+LHS_031,Qualified Secondary Inventory,Fixed Transfer 10,348.15000000000055
+LHS_032,Qualified Secondary Inventory,Fixed Transfer 10,356.3699999999999
+LHS_033,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_034,Qualified Secondary Inventory,Fixed Transfer 10,552.04
+LHS_035,Qualified Secondary Inventory,Fixed Transfer 10,-1.9899999999997817
+LHS_036,Qualified Secondary Inventory,Fixed Transfer 10,0.3400000000001455
+LHS_037,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_038,Qualified Secondary Inventory,Fixed Transfer 10,201.69999999999982
+LHS_039,Qualified Secondary Inventory,Fixed Transfer 10,687.8400000000001
+LHS_040,Qualified Secondary Inventory,Fixed Transfer 10,670.3900000000012
+LHS_041,Qualified Secondary Inventory,Fixed Transfer 10,379.0499999999993
+LHS_042,Qualified Secondary Inventory,Fixed Transfer 10,-1.2300000000000182
+LHS_043,Qualified Secondary Inventory,Fixed Transfer 10,488.5799999999999
+LHS_044,Qualified Secondary Inventory,Fixed Transfer 10,289.5100000000002
+LHS_045,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_046,Qualified Secondary Inventory,Fixed Transfer 10,612.5100000000002
+LHS_047,Qualified Secondary Inventory,Fixed Transfer 10,0.13999999999941792
+LHS_048,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_049,Qualified Secondary Inventory,Fixed Transfer 10,449.5099999999993
+LHS_050,Qualified Secondary Inventory,Fixed Transfer 10,0.11999999999989086
+LHS_051,Qualified Secondary Inventory,Fixed Transfer 10,580.21
+LHS_052,Qualified Secondary Inventory,Fixed Transfer 10,0.3500000000003638
+LHS_053,Qualified Secondary Inventory,Fixed Transfer 10,107.94999999999982
+LHS_054,Qualified Secondary Inventory,Fixed Transfer 10,0.10999999999967258
+LHS_055,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_056,Qualified Secondary Inventory,Fixed Transfer 10,1.0499999999992724
+LHS_057,Qualified Secondary Inventory,Fixed Transfer 10,-89.26000000000022
+LHS_058,Qualified Secondary Inventory,Fixed Transfer 10,818.0500000000011
+LHS_059,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_060,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_061,Qualified Secondary Inventory,Fixed Transfer 10,-0.009999999999763531
+LHS_062,Qualified Secondary Inventory,Fixed Transfer 10,85.83999999999924
+LHS_063,Qualified Secondary Inventory,Fixed Transfer 10,586.6300000000001
+LHS_064,Qualified Secondary Inventory,Fixed Transfer 10,338.39999999999964
+LHS_065,Qualified Secondary Inventory,Fixed Transfer 10,397.21000000000004
+LHS_066,Qualified Secondary Inventory,Fixed Transfer 10,12.159999999999854
+LHS_067,Qualified Secondary Inventory,Fixed Transfer 10,496.8800000000001
+LHS_068,Qualified Secondary Inventory,Fixed Transfer 10,18.109999999999673
+LHS_069,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_070,Qualified Secondary Inventory,Fixed Transfer 10,2.5200000000004366
+LHS_071,Qualified Secondary Inventory,Fixed Transfer 10,361.1300000000001
+LHS_072,Qualified Secondary Inventory,Fixed Transfer 10,60.470000000000255
+LHS_073,Qualified Secondary Inventory,Fixed Transfer 10,-9.859999999999673
+LHS_074,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_075,Qualified Secondary Inventory,Fixed Transfer 10,7.220000000000255
+LHS_076,Qualified Secondary Inventory,Fixed Transfer 10,0.15999999999985448
+LHS_077,Qualified Secondary Inventory,Fixed Transfer 10,0.1799999999998363
+LHS_078,Qualified Secondary Inventory,Fixed Transfer 10,0.42000000000007276
+LHS_079,Qualified Secondary Inventory,Fixed Transfer 10,0.42000000000007276
+LHS_080,Qualified Secondary Inventory,Fixed Transfer 10,-7.550000000000182
+LHS_081,Qualified Secondary Inventory,Fixed Transfer 10,422.3199999999997
+LHS_082,Qualified Secondary Inventory,Fixed Transfer 10,10.989999999999782
+LHS_083,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_084,Qualified Secondary Inventory,Fixed Transfer 10,18.780000000000655
+LHS_085,Qualified Secondary Inventory,Fixed Transfer 10,433.8900000000003
+LHS_086,Qualified Secondary Inventory,Fixed Transfer 10,393.3899999999994
+LHS_087,Qualified Secondary Inventory,Fixed Transfer 10,-2.4899999999997817
+LHS_088,Qualified Secondary Inventory,Fixed Transfer 10,463.1400000000003
+LHS_089,Qualified Secondary Inventory,Fixed Transfer 10,0.1999999999998181
+LHS_090,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_091,Qualified Secondary Inventory,Fixed Transfer 10,38.35999999999967
+LHS_092,Qualified Secondary Inventory,Fixed Transfer 10,-2.319999999999709
+LHS_093,Qualified Secondary Inventory,Fixed Transfer 10,-1.400000000000091
+LHS_094,Qualified Secondary Inventory,Fixed Transfer 10,504.02999999999975
+LHS_095,Qualified Secondary Inventory,Fixed Transfer 10,22.75999999999931
+LHS_096,Qualified Secondary Inventory,Fixed Transfer 10,15.139999999999873
+LHS_097,Qualified Secondary Inventory,Fixed Transfer 10,34.24000000000024
+LHS_098,Qualified Secondary Inventory,Fixed Transfer 10,0.2600000000002183
+LHS_099,Qualified Secondary Inventory,Fixed Transfer 10,0.11999999999989086
+LHS_100,Qualified Secondary Inventory,Fixed Transfer 10,-0.31999999999970896
+LHS_101,Qualified Secondary Inventory,Fixed Transfer 10,201.70000000000073
+LHS_102,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_103,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_104,Qualified Secondary Inventory,Fixed Transfer 10,-1.9299999999998363
+LHS_105,Qualified Secondary Inventory,Fixed Transfer 10,753.0
+LHS_106,Qualified Secondary Inventory,Fixed Transfer 10,0.6599999999998545
+LHS_107,Qualified Secondary Inventory,Fixed Transfer 10,5.230000000001382
+LHS_108,Qualified Secondary Inventory,Fixed Transfer 10,-12.88000000000011
+LHS_109,Qualified Secondary Inventory,Fixed Transfer 10,442.1099999999997
+LHS_110,Qualified Secondary Inventory,Fixed Transfer 10,0.12999999999919964
+LHS_111,Qualified Secondary Inventory,Fixed Transfer 10,407.9399999999996
+LHS_112,Qualified Secondary Inventory,Fixed Transfer 10,0.24000000000023647
+LHS_113,Qualified Secondary Inventory,Fixed Transfer 10,393.90999999999985
+LHS_114,Qualified Secondary Inventory,Fixed Transfer 10,430.03999999999996
+LHS_115,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_116,Qualified Secondary Inventory,Fixed Transfer 10,-9.909999999999854
+LHS_117,Qualified Secondary Inventory,Fixed Transfer 10,479.78999999999996
+LHS_118,Qualified Secondary Inventory,Fixed Transfer 10,377.5100000000002
+LHS_119,Qualified Secondary Inventory,Fixed Transfer 10,605.6999999999989
+LHS_120,Qualified Secondary Inventory,Fixed Transfer 10,201.69999999999982
+LHS_121,Qualified Secondary Inventory,Fixed Transfer 10,201.73999999999978
+LHS_122,Qualified Secondary Inventory,Fixed Transfer 10,301.84000000000015
+LHS_123,Qualified Secondary Inventory,Fixed Transfer 10,773.25
+LHS_124,Qualified Secondary Inventory,Fixed Transfer 10,-0.1799999999998363
+LHS_125,Qualified Secondary Inventory,Fixed Transfer 10,723.75
+LHS_126,Qualified Secondary Inventory,Fixed Transfer 10,100.98999999999978
+LHS_127,Qualified Secondary Inventory,Fixed Transfer 10,401.64999999999964
+LHS_000,Verified Product Records,Fixed Routing,-927.1000000000022
+LHS_001,Verified Product Records,Fixed Routing,0.0
+LHS_002,Verified Product Records,Fixed Routing,-4478.199999999997
+LHS_003,Verified Product Records,Fixed Routing,-10853.0
+LHS_004,Verified Product Records,Fixed Routing,-11.89999999999418
+LHS_005,Verified Product Records,Fixed Routing,-1124.7000000000044
+LHS_006,Verified Product Records,Fixed Routing,-9933.699999999997
+LHS_007,Verified Product Records,Fixed Routing,-4484.5999999999985
+LHS_008,Verified Product Records,Fixed Routing,-3354.2000000000007
+LHS_009,Verified Product Records,Fixed Routing,0.0
+LHS_010,Verified Product Records,Fixed Routing,-4458.5
+LHS_011,Verified Product Records,Fixed Routing,-11.100000000002183
+LHS_012,Verified Product Records,Fixed Routing,0.09999999999854481
+LHS_013,Verified Product Records,Fixed Routing,-7.100000000002183
+LHS_014,Verified Product Records,Fixed Routing,0.0
+LHS_015,Verified Product Records,Fixed Routing,0.0
+LHS_016,Verified Product Records,Fixed Routing,0.0
+LHS_017,Verified Product Records,Fixed Routing,-2746.500000000002
+LHS_018,Verified Product Records,Fixed Routing,-7929.5
+LHS_019,Verified Product Records,Fixed Routing,-83.40000000000146
+LHS_020,Verified Product Records,Fixed Routing,-3620.5
+LHS_021,Verified Product Records,Fixed Routing,0.0
+LHS_022,Verified Product Records,Fixed Routing,0.0
+LHS_023,Verified Product Records,Fixed Routing,0.0
+LHS_024,Verified Product Records,Fixed Routing,-1414.1000000000022
+LHS_025,Verified Product Records,Fixed Routing,0.0
+LHS_026,Verified Product Records,Fixed Routing,-4825.100000000002
+LHS_027,Verified Product Records,Fixed Routing,-2416.199999999997
+LHS_028,Verified Product Records,Fixed Routing,0.0
+LHS_029,Verified Product Records,Fixed Routing,0.0
+LHS_030,Verified Product Records,Fixed Routing,-887.9000000000015
+LHS_031,Verified Product Records,Fixed Routing,-65.60000000000582
+LHS_032,Verified Product Records,Fixed Routing,-501.90000000000146
+LHS_033,Verified Product Records,Fixed Routing,0.0
+LHS_034,Verified Product Records,Fixed Routing,-4170.700000000001
+LHS_035,Verified Product Records,Fixed Routing,0.0
+LHS_036,Verified Product Records,Fixed Routing,-12.19999999999709
+LHS_037,Verified Product Records,Fixed Routing,0.0
+LHS_038,Verified Product Records,Fixed Routing,0.0
+LHS_039,Verified Product Records,Fixed Routing,-4145.200000000001
+LHS_040,Verified Product Records,Fixed Routing,-8171.9000000000015
+LHS_041,Verified Product Records,Fixed Routing,-1522.699999999997
+LHS_042,Verified Product Records,Fixed Routing,-1.5
+LHS_043,Verified Product Records,Fixed Routing,-3867.7000000000007
+LHS_044,Verified Product Records,Fixed Routing,0.0
+LHS_045,Verified Product Records,Fixed Routing,0.0
+LHS_046,Verified Product Records,Fixed Routing,-3169.7000000000007
+LHS_047,Verified Product Records,Fixed Routing,-1654.0
+LHS_048,Verified Product Records,Fixed Routing,0.0
+LHS_049,Verified Product Records,Fixed Routing,-4861.0
+LHS_050,Verified Product Records,Fixed Routing,0.0
+LHS_051,Verified Product Records,Fixed Routing,-4687.799999999999
+LHS_052,Verified Product Records,Fixed Routing,-4254.9000000000015
+LHS_053,Verified Product Records,Fixed Routing,-4245.5
+LHS_054,Verified Product Records,Fixed Routing,-187.79999999999927
+LHS_055,Verified Product Records,Fixed Routing,0.0
+LHS_056,Verified Product Records,Fixed Routing,-1893.8999999999978
+LHS_057,Verified Product Records,Fixed Routing,0.0
+LHS_058,Verified Product Records,Fixed Routing,-10768.2
+LHS_059,Verified Product Records,Fixed Routing,0.0
+LHS_060,Verified Product Records,Fixed Routing,0.0
+LHS_061,Verified Product Records,Fixed Routing,-68.5
+LHS_062,Verified Product Records,Fixed Routing,-2426.5
+LHS_063,Verified Product Records,Fixed Routing,-8653.5
+LHS_064,Verified Product Records,Fixed Routing,0.0
+LHS_065,Verified Product Records,Fixed Routing,-1865.0
+LHS_066,Verified Product Records,Fixed Routing,0.0
+LHS_067,Verified Product Records,Fixed Routing,-5051.0999999999985
+LHS_068,Verified Product Records,Fixed Routing,-182.79999999999927
+LHS_069,Verified Product Records,Fixed Routing,0.0
+LHS_070,Verified Product Records,Fixed Routing,-1228.5999999999985
+LHS_071,Verified Product Records,Fixed Routing,-465.8999999999978
+LHS_072,Verified Product Records,Fixed Routing,0.0
+LHS_073,Verified Product Records,Fixed Routing,-0.9000000000014552
+LHS_074,Verified Product Records,Fixed Routing,0.0
+LHS_075,Verified Product Records,Fixed Routing,0.3000000000029104
+LHS_076,Verified Product Records,Fixed Routing,-1.2000000000007276
+LHS_077,Verified Product Records,Fixed Routing,0.0
+LHS_078,Verified Product Records,Fixed Routing,0.0
+LHS_079,Verified Product Records,Fixed Routing,-4962.699999999997
+LHS_080,Verified Product Records,Fixed Routing,-5.19999999999709
+LHS_081,Verified Product Records,Fixed Routing,-3041.2999999999956
+LHS_082,Verified Product Records,Fixed Routing,-6545.5
+LHS_083,Verified Product Records,Fixed Routing,0.0
+LHS_084,Verified Product Records,Fixed Routing,0.0
+LHS_085,Verified Product Records,Fixed Routing,-3063.199999999997
+LHS_086,Verified Product Records,Fixed Routing,-2297.2999999999956
+LHS_087,Verified Product Records,Fixed Routing,0.0
+LHS_088,Verified Product Records,Fixed Routing,-1939.2000000000007
+LHS_089,Verified Product Records,Fixed Routing,-22.599999999998545
+LHS_090,Verified Product Records,Fixed Routing,0.0
+LHS_091,Verified Product Records,Fixed Routing,0.0
+LHS_092,Verified Product Records,Fixed Routing,0.0
+LHS_093,Verified Product Records,Fixed Routing,0.0
+LHS_094,Verified Product Records,Fixed Routing,-3167.5
+LHS_095,Verified Product Records,Fixed Routing,0.0
+LHS_096,Verified Product Records,Fixed Routing,-76.20000000000073
+LHS_097,Verified Product Records,Fixed Routing,0.0
+LHS_098,Verified Product Records,Fixed Routing,0.0
+LHS_099,Verified Product Records,Fixed Routing,0.0
+LHS_100,Verified Product Records,Fixed Routing,0.0
+LHS_101,Verified Product Records,Fixed Routing,0.0
+LHS_102,Verified Product Records,Fixed Routing,0.0
+LHS_103,Verified Product Records,Fixed Routing,0.0
+LHS_104,Verified Product Records,Fixed Routing,-179.90000000000146
+LHS_105,Verified Product Records,Fixed Routing,-3867.1000000000004
+LHS_106,Verified Product Records,Fixed Routing,-206.10000000000582
+LHS_107,Verified Product Records,Fixed Routing,-4154.799999999999
+LHS_108,Verified Product Records,Fixed Routing,0.0
+LHS_109,Verified Product Records,Fixed Routing,-2917.800000000003
+LHS_110,Verified Product Records,Fixed Routing,-1173.4000000000015
+LHS_111,Verified Product Records,Fixed Routing,-1276.2000000000007
+LHS_112,Verified Product Records,Fixed Routing,-10.700000000000728
+LHS_113,Verified Product Records,Fixed Routing,-2278.5999999999985
+LHS_114,Verified Product Records,Fixed Routing,-1779.2999999999993
+LHS_115,Verified Product Records,Fixed Routing,0.0
+LHS_116,Verified Product Records,Fixed Routing,-4129.5999999999985
+LHS_117,Verified Product Records,Fixed Routing,-3789.2999999999993
+LHS_118,Verified Product Records,Fixed Routing,-1284.300000000003
+LHS_119,Verified Product Records,Fixed Routing,-7854.800000000003
+LHS_120,Verified Product Records,Fixed Routing,0.0
+LHS_121,Verified Product Records,Fixed Routing,0.0
+LHS_122,Verified Product Records,Fixed Routing,-2962.0999999999985
+LHS_123,Verified Product Records,Fixed Routing,-5115.5999999999985
+LHS_124,Verified Product Records,Fixed Routing,0.0
+LHS_125,Verified Product Records,Fixed Routing,-10277.0
+LHS_126,Verified Product Records,Fixed Routing,-3562.0999999999985
+LHS_127,Verified Product Records,Fixed Routing,-1691.4000000000015
+LHS_000,Verified Product Records,Rule-Based,0.0
+LHS_001,Verified Product Records,Rule-Based,0.0
+LHS_002,Verified Product Records,Rule-Based,0.0
+LHS_003,Verified Product Records,Rule-Based,0.0
+LHS_004,Verified Product Records,Rule-Based,0.0
+LHS_005,Verified Product Records,Rule-Based,0.0
+LHS_006,Verified Product Records,Rule-Based,0.0
+LHS_007,Verified Product Records,Rule-Based,0.0
+LHS_008,Verified Product Records,Rule-Based,0.0
+LHS_009,Verified Product Records,Rule-Based,0.0
+LHS_010,Verified Product Records,Rule-Based,0.0
+LHS_011,Verified Product Records,Rule-Based,0.0
+LHS_012,Verified Product Records,Rule-Based,0.0
+LHS_013,Verified Product Records,Rule-Based,0.0
+LHS_014,Verified Product Records,Rule-Based,0.0
+LHS_015,Verified Product Records,Rule-Based,0.0
+LHS_016,Verified Product Records,Rule-Based,0.0
+LHS_017,Verified Product Records,Rule-Based,0.0
+LHS_018,Verified Product Records,Rule-Based,0.0
+LHS_019,Verified Product Records,Rule-Based,0.0
+LHS_020,Verified Product Records,Rule-Based,0.0
+LHS_021,Verified Product Records,Rule-Based,0.0
+LHS_022,Verified Product Records,Rule-Based,0.0
+LHS_023,Verified Product Records,Rule-Based,0.0
+LHS_024,Verified Product Records,Rule-Based,0.0
+LHS_025,Verified Product Records,Rule-Based,0.0
+LHS_026,Verified Product Records,Rule-Based,0.0
+LHS_027,Verified Product Records,Rule-Based,0.0
+LHS_028,Verified Product Records,Rule-Based,0.0
+LHS_029,Verified Product Records,Rule-Based,0.0
+LHS_030,Verified Product Records,Rule-Based,0.0
+LHS_031,Verified Product Records,Rule-Based,0.0
+LHS_032,Verified Product Records,Rule-Based,0.0
+LHS_033,Verified Product Records,Rule-Based,0.0
+LHS_034,Verified Product Records,Rule-Based,0.0
+LHS_035,Verified Product Records,Rule-Based,0.0
+LHS_036,Verified Product Records,Rule-Based,0.0
+LHS_037,Verified Product Records,Rule-Based,0.0
+LHS_038,Verified Product Records,Rule-Based,0.0
+LHS_039,Verified Product Records,Rule-Based,0.0
+LHS_040,Verified Product Records,Rule-Based,0.0
+LHS_041,Verified Product Records,Rule-Based,0.0
+LHS_042,Verified Product Records,Rule-Based,0.0
+LHS_043,Verified Product Records,Rule-Based,0.0
+LHS_044,Verified Product Records,Rule-Based,0.0
+LHS_045,Verified Product Records,Rule-Based,0.0
+LHS_046,Verified Product Records,Rule-Based,0.0
+LHS_047,Verified Product Records,Rule-Based,0.0
+LHS_048,Verified Product Records,Rule-Based,0.0
+LHS_049,Verified Product Records,Rule-Based,0.0
+LHS_050,Verified Product Records,Rule-Based,0.0
+LHS_051,Verified Product Records,Rule-Based,0.0
+LHS_052,Verified Product Records,Rule-Based,0.0
+LHS_053,Verified Product Records,Rule-Based,0.0
+LHS_054,Verified Product Records,Rule-Based,0.0
+LHS_055,Verified Product Records,Rule-Based,0.0
+LHS_056,Verified Product Records,Rule-Based,0.0
+LHS_057,Verified Product Records,Rule-Based,0.0
+LHS_058,Verified Product Records,Rule-Based,0.0
+LHS_059,Verified Product Records,Rule-Based,0.0
+LHS_060,Verified Product Records,Rule-Based,0.0
+LHS_061,Verified Product Records,Rule-Based,0.0
+LHS_062,Verified Product Records,Rule-Based,0.0
+LHS_063,Verified Product Records,Rule-Based,0.0
+LHS_064,Verified Product Records,Rule-Based,0.0
+LHS_065,Verified Product Records,Rule-Based,0.0
+LHS_066,Verified Product Records,Rule-Based,0.0
+LHS_067,Verified Product Records,Rule-Based,0.0
+LHS_068,Verified Product Records,Rule-Based,0.0
+LHS_069,Verified Product Records,Rule-Based,0.0
+LHS_070,Verified Product Records,Rule-Based,0.0
+LHS_071,Verified Product Records,Rule-Based,0.0
+LHS_072,Verified Product Records,Rule-Based,0.0
+LHS_073,Verified Product Records,Rule-Based,0.0
+LHS_074,Verified Product Records,Rule-Based,0.0
+LHS_075,Verified Product Records,Rule-Based,0.0
+LHS_076,Verified Product Records,Rule-Based,0.0
+LHS_077,Verified Product Records,Rule-Based,0.0
+LHS_078,Verified Product Records,Rule-Based,0.0
+LHS_079,Verified Product Records,Rule-Based,0.0
+LHS_080,Verified Product Records,Rule-Based,0.0
+LHS_081,Verified Product Records,Rule-Based,0.0
+LHS_082,Verified Product Records,Rule-Based,0.0
+LHS_083,Verified Product Records,Rule-Based,0.0
+LHS_084,Verified Product Records,Rule-Based,0.0
+LHS_085,Verified Product Records,Rule-Based,0.0
+LHS_086,Verified Product Records,Rule-Based,0.0
+LHS_087,Verified Product Records,Rule-Based,0.0
+LHS_088,Verified Product Records,Rule-Based,0.0
+LHS_089,Verified Product Records,Rule-Based,0.0
+LHS_090,Verified Product Records,Rule-Based,0.0
+LHS_091,Verified Product Records,Rule-Based,0.0
+LHS_092,Verified Product Records,Rule-Based,0.0
+LHS_093,Verified Product Records,Rule-Based,0.0
+LHS_094,Verified Product Records,Rule-Based,0.0
+LHS_095,Verified Product Records,Rule-Based,0.0
+LHS_096,Verified Product Records,Rule-Based,0.0
+LHS_097,Verified Product Records,Rule-Based,0.0
+LHS_098,Verified Product Records,Rule-Based,0.0
+LHS_099,Verified Product Records,Rule-Based,0.0
+LHS_100,Verified Product Records,Rule-Based,0.0
+LHS_101,Verified Product Records,Rule-Based,0.0
+LHS_102,Verified Product Records,Rule-Based,0.0
+LHS_103,Verified Product Records,Rule-Based,0.0
+LHS_104,Verified Product Records,Rule-Based,0.0
+LHS_105,Verified Product Records,Rule-Based,0.0
+LHS_106,Verified Product Records,Rule-Based,0.0
+LHS_107,Verified Product Records,Rule-Based,0.0
+LHS_108,Verified Product Records,Rule-Based,0.0
+LHS_109,Verified Product Records,Rule-Based,0.0
+LHS_110,Verified Product Records,Rule-Based,0.0
+LHS_111,Verified Product Records,Rule-Based,0.0
+LHS_112,Verified Product Records,Rule-Based,0.0
+LHS_113,Verified Product Records,Rule-Based,0.0
+LHS_114,Verified Product Records,Rule-Based,0.0
+LHS_115,Verified Product Records,Rule-Based,0.0
+LHS_116,Verified Product Records,Rule-Based,0.0
+LHS_117,Verified Product Records,Rule-Based,0.0
+LHS_118,Verified Product Records,Rule-Based,0.0
+LHS_119,Verified Product Records,Rule-Based,0.0
+LHS_120,Verified Product Records,Rule-Based,0.0
+LHS_121,Verified Product Records,Rule-Based,0.0
+LHS_122,Verified Product Records,Rule-Based,0.0
+LHS_123,Verified Product Records,Rule-Based,0.0
+LHS_124,Verified Product Records,Rule-Based,0.0
+LHS_125,Verified Product Records,Rule-Based,0.0
+LHS_126,Verified Product Records,Rule-Based,0.0
+LHS_127,Verified Product Records,Rule-Based,0.0
+LHS_000,Verified Product Records,Adaptive,62.599999999998545
+LHS_001,Verified Product Records,Adaptive,32.599999999998545
+LHS_002,Verified Product Records,Adaptive,177.70000000000437
+LHS_003,Verified Product Records,Adaptive,30.5
+LHS_004,Verified Product Records,Adaptive,0.20000000000436557
+LHS_005,Verified Product Records,Adaptive,146.59999999999854
+LHS_006,Verified Product Records,Adaptive,-27.19999999999709
+LHS_007,Verified Product Records,Adaptive,62.5
+LHS_008,Verified Product Records,Adaptive,1.2999999999992724
+LHS_009,Verified Product Records,Adaptive,0.0
+LHS_010,Verified Product Records,Adaptive,-21.599999999998545
+LHS_011,Verified Product Records,Adaptive,0.09999999999854481
+LHS_012,Verified Product Records,Adaptive,1.1999999999970896
+LHS_013,Verified Product Records,Adaptive,-0.2000000000007276
+LHS_014,Verified Product Records,Adaptive,7.400000000001455
+LHS_015,Verified Product Records,Adaptive,102.59999999999854
+LHS_016,Verified Product Records,Adaptive,-11.69999999999709
+LHS_017,Verified Product Records,Adaptive,49.5
+LHS_018,Verified Product Records,Adaptive,113.80000000000291
+LHS_019,Verified Product Records,Adaptive,0.09999999999854481
+LHS_020,Verified Product Records,Adaptive,148.8000000000029
+LHS_021,Verified Product Records,Adaptive,-14.900000000001455
+LHS_022,Verified Product Records,Adaptive,126.30000000000291
+LHS_023,Verified Product Records,Adaptive,163.3000000000029
+LHS_024,Verified Product Records,Adaptive,-2.2000000000007276
+LHS_025,Verified Product Records,Adaptive,1.3000000000029104
+LHS_026,Verified Product Records,Adaptive,-32.10000000000218
+LHS_027,Verified Product Records,Adaptive,85.30000000000291
+LHS_028,Verified Product Records,Adaptive,4.5
+LHS_029,Verified Product Records,Adaptive,1.0
+LHS_030,Verified Product Records,Adaptive,51.19999999999709
+LHS_031,Verified Product Records,Adaptive,121.09999999999854
+LHS_032,Verified Product Records,Adaptive,-16.80000000000291
+LHS_033,Verified Product Records,Adaptive,106.79999999999927
+LHS_034,Verified Product Records,Adaptive,-13.900000000001455
+LHS_035,Verified Product Records,Adaptive,6.5
+LHS_036,Verified Product Records,Adaptive,0.0
+LHS_037,Verified Product Records,Adaptive,104.19999999999709
+LHS_038,Verified Product Records,Adaptive,-27.400000000001455
+LHS_039,Verified Product Records,Adaptive,54.0
+LHS_040,Verified Product Records,Adaptive,152.1999999999971
+LHS_041,Verified Product Records,Adaptive,159.59999999999854
+LHS_042,Verified Product Records,Adaptive,-0.5
+LHS_043,Verified Product Records,Adaptive,-4.100000000002183
+LHS_044,Verified Product Records,Adaptive,-10.900000000001455
+LHS_045,Verified Product Records,Adaptive,-44.799999999995634
+LHS_046,Verified Product Records,Adaptive,18.19999999999709
+LHS_047,Verified Product Records,Adaptive,-0.09999999999854481
+LHS_048,Verified Product Records,Adaptive,-4.099999999998545
+LHS_049,Verified Product Records,Adaptive,161.89999999999418
+LHS_050,Verified Product Records,Adaptive,-0.5
+LHS_051,Verified Product Records,Adaptive,-2.7999999999992724
+LHS_052,Verified Product Records,Adaptive,-0.9000000000014552
+LHS_053,Verified Product Records,Adaptive,-15.0
+LHS_054,Verified Product Records,Adaptive,0.0
+LHS_055,Verified Product Records,Adaptive,95.29999999999927
+LHS_056,Verified Product Records,Adaptive,0.0
+LHS_057,Verified Product Records,Adaptive,-83.60000000000218
+LHS_058,Verified Product Records,Adaptive,140.8000000000029
+LHS_059,Verified Product Records,Adaptive,30.0
+LHS_060,Verified Product Records,Adaptive,-8.599999999998545
+LHS_061,Verified Product Records,Adaptive,0.2000000000007276
+LHS_062,Verified Product Records,Adaptive,-1.5
+LHS_063,Verified Product Records,Adaptive,152.5
+LHS_064,Verified Product Records,Adaptive,79.79999999999563
+LHS_065,Verified Product Records,Adaptive,100.40000000000146
+LHS_066,Verified Product Records,Adaptive,-14.0
+LHS_067,Verified Product Records,Adaptive,-36.200000000004366
+LHS_068,Verified Product Records,Adaptive,-12.400000000001455
+LHS_069,Verified Product Records,Adaptive,83.20000000000073
+LHS_070,Verified Product Records,Adaptive,0.3000000000029104
+LHS_071,Verified Product Records,Adaptive,-13.799999999999272
+LHS_072,Verified Product Records,Adaptive,-46.5
+LHS_073,Verified Product Records,Adaptive,-13.80000000000291
+LHS_074,Verified Product Records,Adaptive,70.19999999999709
+LHS_075,Verified Product Records,Adaptive,0.10000000000582077
+LHS_076,Verified Product Records,Adaptive,0.09999999999854481
+LHS_077,Verified Product Records,Adaptive,-0.20000000000436557
+LHS_078,Verified Product Records,Adaptive,0.09999999999854481
+LHS_079,Verified Product Records,Adaptive,-0.3000000000029104
+LHS_080,Verified Product Records,Adaptive,0.4000000000014552
+LHS_081,Verified Product Records,Adaptive,94.80000000000291
+LHS_082,Verified Product Records,Adaptive,0.10000000000218279
+LHS_083,Verified Product Records,Adaptive,21.900000000001455
+LHS_084,Verified Product Records,Adaptive,0.3999999999978172
+LHS_085,Verified Product Records,Adaptive,-10.19999999999709
+LHS_086,Verified Product Records,Adaptive,-28.89999999999418
+LHS_087,Verified Product Records,Adaptive,-31.80000000000291
+LHS_088,Verified Product Records,Adaptive,48.70000000000073
+LHS_089,Verified Product Records,Adaptive,-0.09999999999854481
+LHS_090,Verified Product Records,Adaptive,99.09999999999854
+LHS_091,Verified Product Records,Adaptive,-5.400000000001455
+LHS_092,Verified Product Records,Adaptive,0.5
+LHS_093,Verified Product Records,Adaptive,0.0
+LHS_094,Verified Product Records,Adaptive,63.89999999999782
+LHS_095,Verified Product Records,Adaptive,9.799999999999272
+LHS_096,Verified Product Records,Adaptive,0.3999999999978172
+LHS_097,Verified Product Records,Adaptive,-9.700000000000728
+LHS_098,Verified Product Records,Adaptive,-1.0999999999985448
+LHS_099,Verified Product Records,Adaptive,0.0
+LHS_100,Verified Product Records,Adaptive,2.6999999999970896
+LHS_101,Verified Product Records,Adaptive,17.69999999999709
+LHS_102,Verified Product Records,Adaptive,81.30000000000291
+LHS_103,Verified Product Records,Adaptive,55.20000000000073
+LHS_104,Verified Product Records,Adaptive,0.5
+LHS_105,Verified Product Records,Adaptive,39.900000000001455
+LHS_106,Verified Product Records,Adaptive,0.5
+LHS_107,Verified Product Records,Adaptive,0.09999999999854481
+LHS_108,Verified Product Records,Adaptive,-7.600000000000364
+LHS_109,Verified Product Records,Adaptive,81.09999999999854
+LHS_110,Verified Product Records,Adaptive,-0.2000000000007276
+LHS_111,Verified Product Records,Adaptive,57.0
+LHS_112,Verified Product Records,Adaptive,-0.09999999999854481
+LHS_113,Verified Product Records,Adaptive,79.5
+LHS_114,Verified Product Records,Adaptive,82.5
+LHS_115,Verified Product Records,Adaptive,34.5
+LHS_116,Verified Product Records,Adaptive,0.7999999999992724
+LHS_117,Verified Product Records,Adaptive,99.0
+LHS_118,Verified Product Records,Adaptive,-6.5
+LHS_119,Verified Product Records,Adaptive,127.0
+LHS_120,Verified Product Records,Adaptive,89.39999999999418
+LHS_121,Verified Product Records,Adaptive,27.0
+LHS_122,Verified Product Records,Adaptive,-52.0
+LHS_123,Verified Product Records,Adaptive,-9.700000000000728
+LHS_124,Verified Product Records,Adaptive,0.7000000000007276
+LHS_125,Verified Product Records,Adaptive,-38.299999999995634
+LHS_126,Verified Product Records,Adaptive,-13.799999999999272
+LHS_127,Verified Product Records,Adaptive,-30.400000000001455
+LHS_000,Verified Product Records,Fixed Transfer 10,624.0999999999985
+LHS_001,Verified Product Records,Fixed Transfer 10,303.5
+LHS_002,Verified Product Records,Fixed Transfer 10,1278.6000000000058
+LHS_003,Verified Product Records,Fixed Transfer 10,1304.0999999999985
+LHS_004,Verified Product Records,Fixed Transfer 10,2.1000000000058208
+LHS_005,Verified Product Records,Fixed Transfer 10,1071.3999999999942
+LHS_006,Verified Product Records,Fixed Transfer 10,1341.800000000003
+LHS_007,Verified Product Records,Fixed Transfer 10,687.4000000000015
+LHS_008,Verified Product Records,Fixed Transfer 10,-1.2999999999992724
+LHS_009,Verified Product Records,Fixed Transfer 10,0.6000000000003638
+LHS_010,Verified Product Records,Fixed Transfer 10,900.0
+LHS_011,Verified Product Records,Fixed Transfer 10,3.099999999998545
+LHS_012,Verified Product Records,Fixed Transfer 10,-1.4000000000014552
+LHS_013,Verified Product Records,Fixed Transfer 10,1.1999999999970896
+LHS_014,Verified Product Records,Fixed Transfer 10,769.6000000000022
+LHS_015,Verified Product Records,Fixed Transfer 10,1300.199999999997
+LHS_016,Verified Product Records,Fixed Transfer 10,982.8000000000029
+LHS_017,Verified Product Records,Fixed Transfer 10,489.1999999999971
+LHS_018,Verified Product Records,Fixed Transfer 10,1213.5
+LHS_019,Verified Product Records,Fixed Transfer 10,0.8999999999978172
+LHS_020,Verified Product Records,Fixed Transfer 10,1283.6000000000058
+LHS_021,Verified Product Records,Fixed Transfer 10,1330.699999999997
+LHS_022,Verified Product Records,Fixed Transfer 10,929.5
+LHS_023,Verified Product Records,Fixed Transfer 10,1228.0
+LHS_024,Verified Product Records,Fixed Transfer 10,85.29999999999927
+LHS_025,Verified Product Records,Fixed Transfer 10,1001.0
+LHS_026,Verified Product Records,Fixed Transfer 10,883.7999999999956
+LHS_027,Verified Product Records,Fixed Transfer 10,739.5
+LHS_028,Verified Product Records,Fixed Transfer 10,695.8999999999978
+LHS_029,Verified Product Records,Fixed Transfer 10,-1.0999999999985448
+LHS_030,Verified Product Records,Fixed Transfer 10,1181.9000000000015
+LHS_031,Verified Product Records,Fixed Transfer 10,1118.199999999997
+LHS_032,Verified Product Records,Fixed Transfer 10,1196.2999999999956
+LHS_033,Verified Product Records,Fixed Transfer 10,801.5999999999985
+LHS_034,Verified Product Records,Fixed Transfer 10,715.5999999999985
+LHS_035,Verified Product Records,Fixed Transfer 10,20.39999999999418
+LHS_036,Verified Product Records,Fixed Transfer 10,1.1000000000021828
+LHS_037,Verified Product Records,Fixed Transfer 10,992.9000000000015
+LHS_038,Verified Product Records,Fixed Transfer 10,948.0
+LHS_039,Verified Product Records,Fixed Transfer 10,533.4000000000015
+LHS_040,Verified Product Records,Fixed Transfer 10,1080.0
+LHS_041,Verified Product Records,Fixed Transfer 10,1142.5
+LHS_042,Verified Product Records,Fixed Transfer 10,0.7000000000007276
+LHS_043,Verified Product Records,Fixed Transfer 10,850.2999999999993
+LHS_044,Verified Product Records,Fixed Transfer 10,1157.5999999999985
+LHS_045,Verified Product Records,Fixed Transfer 10,1328.0
+LHS_046,Verified Product Records,Fixed Transfer 10,466.09999999999854
+LHS_047,Verified Product Records,Fixed Transfer 10,0.6000000000021828
+LHS_048,Verified Product Records,Fixed Transfer 10,616.4000000000015
+LHS_049,Verified Product Records,Fixed Transfer 10,1357.2999999999956
+LHS_050,Verified Product Records,Fixed Transfer 10,0.4000000000014552
+LHS_051,Verified Product Records,Fixed Transfer 10,743.4000000000015
+LHS_052,Verified Product Records,Fixed Transfer 10,0.5
+LHS_053,Verified Product Records,Fixed Transfer 10,218.1999999999971
+LHS_054,Verified Product Records,Fixed Transfer 10,0.9000000000014552
+LHS_055,Verified Product Records,Fixed Transfer 10,723.7999999999993
+LHS_056,Verified Product Records,Fixed Transfer 10,2.3000000000029104
+LHS_057,Verified Product Records,Fixed Transfer 10,-21.900000000001455
+LHS_058,Verified Product Records,Fixed Transfer 10,1192.4000000000015
+LHS_059,Verified Product Records,Fixed Transfer 10,857.7999999999993
+LHS_060,Verified Product Records,Fixed Transfer 10,782.2000000000007
+LHS_061,Verified Product Records,Fixed Transfer 10,0.8999999999978172
+LHS_062,Verified Product Records,Fixed Transfer 10,123.29999999999927
+LHS_063,Verified Product Records,Fixed Transfer 10,1350.4000000000015
+LHS_064,Verified Product Records,Fixed Transfer 10,895.1999999999971
+LHS_065,Verified Product Records,Fixed Transfer 10,937.8000000000029
+LHS_066,Verified Product Records,Fixed Transfer 10,121.90000000000146
+LHS_067,Verified Product Records,Fixed Transfer 10,1021.0999999999985
+LHS_068,Verified Product Records,Fixed Transfer 10,123.29999999999927
+LHS_069,Verified Product Records,Fixed Transfer 10,837.7999999999993
+LHS_070,Verified Product Records,Fixed Transfer 10,7.200000000004366
+LHS_071,Verified Product Records,Fixed Transfer 10,750.8000000000029
+LHS_072,Verified Product Records,Fixed Transfer 10,268.6999999999971
+LHS_073,Verified Product Records,Fixed Transfer 10,30.299999999999272
+LHS_074,Verified Product Records,Fixed Transfer 10,498.0
+LHS_075,Verified Product Records,Fixed Transfer 10,27.80000000000291
+LHS_076,Verified Product Records,Fixed Transfer 10,0.8999999999978172
+LHS_077,Verified Product Records,Fixed Transfer 10,1.2999999999956344
+LHS_078,Verified Product Records,Fixed Transfer 10,2.7000000000007276
+LHS_079,Verified Product Records,Fixed Transfer 10,1.3000000000029104
+LHS_080,Verified Product Records,Fixed Transfer 10,-0.09999999999854481
+LHS_081,Verified Product Records,Fixed Transfer 10,1085.2000000000044
+LHS_082,Verified Product Records,Fixed Transfer 10,10.900000000001455
+LHS_083,Verified Product Records,Fixed Transfer 10,755.2000000000007
+LHS_084,Verified Product Records,Fixed Transfer 10,7.700000000000728
+LHS_085,Verified Product Records,Fixed Transfer 10,973.8000000000029
+LHS_086,Verified Product Records,Fixed Transfer 10,1238.1000000000058
+LHS_087,Verified Product Records,Fixed Transfer 10,-2.900000000001455
+LHS_088,Verified Product Records,Fixed Transfer 10,492.5
+LHS_089,Verified Product Records,Fixed Transfer 10,0.7000000000007276
+LHS_090,Verified Product Records,Fixed Transfer 10,698.0999999999985
+LHS_091,Verified Product Records,Fixed Transfer 10,134.8000000000029
+LHS_092,Verified Product Records,Fixed Transfer 10,-0.5
+LHS_093,Verified Product Records,Fixed Transfer 10,0.3999999999996362
+LHS_094,Verified Product Records,Fixed Transfer 10,647.7999999999993
+LHS_095,Verified Product Records,Fixed Transfer 10,56.70000000000073
+LHS_096,Verified Product Records,Fixed Transfer 10,54.0
+LHS_097,Verified Product Records,Fixed Transfer 10,104.59999999999854
+LHS_098,Verified Product Records,Fixed Transfer 10,1.0
+LHS_099,Verified Product Records,Fixed Transfer 10,1.7000000000043656
+LHS_100,Verified Product Records,Fixed Transfer 10,2.6999999999970896
+LHS_101,Verified Product Records,Fixed Transfer 10,307.5
+LHS_102,Verified Product Records,Fixed Transfer 10,1112.2000000000044
+LHS_103,Verified Product Records,Fixed Transfer 10,526.0
+LHS_104,Verified Product Records,Fixed Transfer 10,-0.09999999999854481
+LHS_105,Verified Product Records,Fixed Transfer 10,457.2999999999993
+LHS_106,Verified Product Records,Fixed Transfer 10,7.099999999998545
+LHS_107,Verified Product Records,Fixed Transfer 10,5.399999999997817
+LHS_108,Verified Product Records,Fixed Transfer 10,39.20000000000073
+LHS_109,Verified Product Records,Fixed Transfer 10,863.5999999999985
+LHS_110,Verified Product Records,Fixed Transfer 10,0.2999999999992724
+LHS_111,Verified Product Records,Fixed Transfer 10,543.4000000000015
+LHS_112,Verified Product Records,Fixed Transfer 10,1.0
+LHS_113,Verified Product Records,Fixed Transfer 10,1216.0999999999985
+LHS_114,Verified Product Records,Fixed Transfer 10,586.5999999999985
+LHS_115,Verified Product Records,Fixed Transfer 10,473.2999999999993
+LHS_116,Verified Product Records,Fixed Transfer 10,-0.7999999999992724
+LHS_117,Verified Product Records,Fixed Transfer 10,872.0999999999985
+LHS_118,Verified Product Records,Fixed Transfer 10,1007.9000000000015
+LHS_119,Verified Product Records,Fixed Transfer 10,1172.3999999999942
+LHS_120,Verified Product Records,Fixed Transfer 10,1192.2999999999956
+LHS_121,Verified Product Records,Fixed Transfer 10,603.0
+LHS_122,Verified Product Records,Fixed Transfer 10,624.5
+LHS_123,Verified Product Records,Fixed Transfer 10,591.7000000000007
+LHS_124,Verified Product Records,Fixed Transfer 10,-1.0999999999985448
+LHS_125,Verified Product Records,Fixed Transfer 10,1258.9000000000015
+LHS_126,Verified Product Records,Fixed Transfer 10,165.70000000000073
+LHS_127,Verified Product Records,Fixed Transfer 10,656.5

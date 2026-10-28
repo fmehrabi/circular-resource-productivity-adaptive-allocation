@@ -1,0 +1,11 @@
+Section 5.1.2 – DATA QUALITY CHECK
+Input: Ablation_5_1_2.tab
+Rows: 961; Start: 0; End: 120; Step: 0.125
+Expected order: S1 Full Adaptive; S2 No Information Weight; S3 No Forecast; S4 No Decision Updating
+S4 raw Agent Decision Score may change: the Effective Decision Score is the frozen variable.
+All seven stocks must be present; supplementary series may be absent but are then marked as missing.
+Table circular resource productivity = time-integral useful service / time-integral virgin material.
+Model validity, mass conservation and integration-error tests are not proven by these plots.
+
+WARNINGS:
+None

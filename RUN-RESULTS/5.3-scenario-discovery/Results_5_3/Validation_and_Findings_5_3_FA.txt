@@ -1,0 +1,25 @@
+Section 5.3 — Scenario Discovery — analysis of existing Vensim runs
+Source: 128 Latin Hypercube matched conditions x 4 policies; other 15 scenario groups excluded from discovery.
+No new simulation generated. No empirically calibrated probabilities are claimed.
+
+Adaptive numerically best: 53/128
+Adaptive ahead by >0.5 percent: 28/128
+Adaptive behind best rival by >0.5 percent: 28/128
+Within +/-0.5 percent: 72/128
+Repeated stratified 5-fold ROC-AUC mean +/- SD: 0.764 +/- 0.071
+Balanced accuracy mean +/- SD: 0.728 +/- 0.080
+Data-driven thresholds from fitted shallow CART (exploratory, not physical constants):
+  Region 1: Reactive Repair Workload Intensity > 0.0054329543; numerical wins 22/24; >0.5% advantages 20/24; median margin +5.447%
+  Region 2: Reactive Repair Workload Intensity <= 0.0054329543 AND Return Capture Fraction <= 0.53992856; numerical wins 23/36; >0.5% advantages 6/36; median margin +0.010%
+  Region 3: Reactive Repair Workload Intensity <= 0.0054329543 AND Return Capture Fraction > 0.53992856; numerical wins 8/68; >0.5% advantages 2/68; median margin -0.240%
+Bootstrap feature inclusion (300 resamples):
+  Second Use Demand Share: 5.0%; root: 0.0%
+  Return Capture Fraction: 100.0%; root: 58.3%
+  Virgin Material Availability Rate: 4.0%; root: 0.0%
+  Reactive Repair Workload Intensity: 99.7%; root: 41.7%
+  Verified Records per Resolved Product: 1.7%; root: 0.0%
+CAVEAT: Thresholds derived and initially summarized using same scenarios. CV is internal validation, not truly external confirmation.
+Cutoff +/-0.5% was selected as a practical interpretive threshold (not empirical materiality standard).
+Suggested next step: confirm discovered boundaries using an independent scenario set before calling them stable thresholds.
+If more runs are required: generate at least 128-256 new matched scenarios, preserving five input bounds and all four policies, to test frozen rules out of sample.
+Representative cases: success LHS_072; failure LHS_006.

@@ -1,0 +1,5 @@
+Decision Policy Mode	Adaptive Information Dependence Switch	Adaptive Forecast Dependence Switch	Adaptive Decision Updating Switch	Fixed Labor Transfer Rate	Second Use Demand Share	Agent Planning Horizon	Agent Maximum Labor Transfer Rate
+2	1	1	1	0	0.15	6	20
+2	0	1	1	0	0.15	6	20
+2	1	0	1	0	0.15	6	20
+2	1	1	0	0	0.15	6	20

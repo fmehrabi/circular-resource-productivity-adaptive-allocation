@@ -1,0 +1,4 @@
+Leaf_Node,Rule,Sample_Count,Fitted_Win_Fraction,Win_Count,Win_Fraction,Wilson_Low_Descriptive,Wilson_High_Descriptive,Strong_Wins_Above_0_5_Percent,Strong_Losses_Below_Minus_0_5_Percent,Median_Advantage_Percent,Median_Service_Change_Percent,Regime_Label
+4,Reactive Repair Workload Intensity > 0.0054329543,24,0.9166666666666666,22,0.9166666666666666,0.7415119780678993,0.976841184702956,20,1,5.446766794148672,5.533481463092771,Region 1
+2,Reactive Repair Workload Intensity <= 0.0054329543 AND Return Capture Fraction <= 0.53992856,36,0.6388888888888888,23,0.6388888888888888,0.4757507548555848,0.7752440705348431,6,2,0.010422911909879762,0.015013692254528532,Region 2
+3,Reactive Repair Workload Intensity <= 0.0054329543 AND Return Capture Fraction > 0.53992856,68,0.11764705882352941,8,0.11764705882352941,0.06083492602331453,0.21534903719791376,2,25,-0.24004200381438912,-0.04545990921667742,Region 3

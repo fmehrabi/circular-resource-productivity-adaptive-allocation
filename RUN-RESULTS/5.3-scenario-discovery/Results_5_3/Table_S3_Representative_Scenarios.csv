@@ -1,0 +1,3 @@
+Case,Scenario_ID,Second Use Demand Share,Return Capture Fraction,Virgin Material Availability Rate,Reactive Repair Workload Intensity,Verified Records per Resolved Product,Adaptive_Advantage_vs_Best_Alternative_Percent,Best_Alternative,Adaptive_CRP,Rule_Based_CRP,Fixed_Transfer_10_CRP,Adaptive_Service_Change_vs_Rule_Based_Percent
+Adaptive advantage,LHS_072,0.23716559104,0.55574089689,6942.7881233,0.0056425717347,0.67737567296,6.102764679008743,Fixed Routing,1.9884886165263835,1.8741157429235056,1.6343561061759764,6.17524305550925
+Adaptive vulnerability,LHS_006,0.080777163585,0.60051398705,6976.6700673,0.0051786423061,0.73703965827,-4.250453277097266,Fixed Routing,3.4050028837266697,3.355042840221683,2.704601586065287,1.5307331654894174

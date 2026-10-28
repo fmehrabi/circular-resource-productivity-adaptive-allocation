@@ -1,0 +1,113 @@
+Simulation,Context_ID,Policy_Name,Physical_Material_Balance_Discrepancy_kg
+1,Baseline,Fixed Routing,1.13
+2,Baseline,Rule-Based,1.1445625
+3,Baseline,Adaptive,1.6999375
+4,Baseline,Fixed Transfer 5,0.543625
+5,Baseline,Fixed Transfer 10,0.436625
+6,Baseline,Fixed Transfer 15,0.72825
+7,Baseline,Fixed Transfer 20,0.3649375
+8,LHS_122,Fixed Routing,-0.067875
+9,LHS_122,Rule-Based,0.535001625
+10,LHS_122,Adaptive,-0.657888125
+11,LHS_122,Fixed Transfer 5,0.59074425
+12,LHS_122,Fixed Transfer 10,0.040250625
+13,LHS_122,Fixed Transfer 15,-0.64092
+14,LHS_122,Fixed Transfer 20,-0.749898005
+15,LHS_093,Fixed Routing,-0.4258125
+16,LHS_093,Rule-Based,-0.4258125
+17,LHS_093,Adaptive,0.2255
+18,LHS_093,Fixed Transfer 5,-0.1371875
+19,LHS_093,Fixed Transfer 10,-0.0044375
+20,LHS_093,Fixed Transfer 15,-1.169
+21,LHS_093,Fixed Transfer 20,-0.2705625
+22,LHS_060,Fixed Routing,0.511875
+23,LHS_060,Rule-Based,0.511875
+24,LHS_060,Adaptive,0.325
+25,LHS_060,Fixed Transfer 5,-0.66
+26,LHS_060,Fixed Transfer 10,1.009375
+27,LHS_060,Fixed Transfer 15,0.451875
+28,LHS_060,Fixed Transfer 20,1.109375
+29,LHS_123,Fixed Routing,0.5995625
+30,LHS_123,Rule-Based,-0.0644375
+31,LHS_123,Adaptive,-0.5403125
+32,LHS_123,Fixed Transfer 5,-0.352125
+33,LHS_123,Fixed Transfer 10,0.0453125
+34,LHS_123,Fixed Transfer 15,-0.1934125
+35,LHS_123,Fixed Transfer 20,-0.378397338
+36,LHS_092,Fixed Routing,0.86964375
+37,LHS_092,Rule-Based,0.86964375
+38,LHS_092,Adaptive,1.93061
+39,LHS_092,Fixed Transfer 5,-0.10803875
+40,LHS_092,Fixed Transfer 10,0.06282375
+41,LHS_092,Fixed Transfer 15,-0.86824125
+42,LHS_092,Fixed Transfer 20,-0.708951875
+43,LHS_013,Fixed Routing,0.26185925
+44,LHS_013,Rule-Based,-0.215203663
+45,LHS_013,Adaptive,-0.929417213
+46,LHS_013,Fixed Transfer 5,-0.40189695
+47,LHS_013,Fixed Transfer 10,-0.233086675
+48,LHS_013,Fixed Transfer 15,0.7454237
+49,LHS_013,Fixed Transfer 20,0.171702813
+50,LHS_079,Fixed Routing,1.041625
+51,LHS_079,Rule-Based,0.75178325
+52,LHS_079,Adaptive,0.08459375
+53,LHS_079,Fixed Transfer 5,-0.29725
+54,LHS_079,Fixed Transfer 10,-0.4475775
+55,LHS_079,Fixed Transfer 15,-0.99426875
+56,LHS_079,Fixed Transfer 20,1.45255
+57,LHS_035,Fixed Routing,0.8671875
+58,LHS_035,Rule-Based,0.8671875
+59,LHS_035,Adaptive,1.0535625
+60,LHS_035,Fixed Transfer 5,1.1699375
+61,LHS_035,Fixed Transfer 10,-0.3276875
+62,LHS_035,Fixed Transfer 15,2.346625
+63,LHS_035,Fixed Transfer 20,-0.7085
+64,LHS_068,Fixed Routing,0.3341308
+65,LHS_068,Rule-Based,1.08753591
+66,LHS_068,Adaptive,0.1038102
+67,LHS_068,Fixed Transfer 5,1.00157912
+68,LHS_068,Fixed Transfer 10,0.054114125
+69,LHS_068,Fixed Transfer 15,0.501620087
+70,LHS_068,Fixed Transfer 20,1.30555183
+71,LHS_097,Fixed Routing,0.259875
+72,LHS_097,Rule-Based,0.259875
+73,LHS_097,Adaptive,0.9234375
+74,LHS_097,Fixed Transfer 5,0.405625
+75,LHS_097,Fixed Transfer 10,0.9883125
+76,LHS_097,Fixed Transfer 15,-0.72025
+77,LHS_097,Fixed Transfer 20,-0.02225
+78,LHS_064,Fixed Routing,-0.2666875
+79,LHS_064,Rule-Based,-0.2666875
+80,LHS_064,Adaptive,-0.577
+81,LHS_064,Fixed Transfer 5,-0.7694375
+82,LHS_064,Fixed Transfer 10,0.6799375
+83,LHS_064,Fixed Transfer 15,0.645625
+84,LHS_064,Fixed Transfer 20,0.8308125
+85,LHS_039,Fixed Routing,-0.61875
+86,LHS_039,Rule-Based,0.366875
+87,LHS_039,Adaptive,-0.464375
+88,LHS_039,Fixed Transfer 5,0.664875
+89,LHS_039,Fixed Transfer 10,0.2318125
+90,LHS_039,Fixed Transfer 15,0.9640625
+91,LHS_039,Fixed Transfer 20,-0.4275625
+92,LHS_002,Fixed Routing,-0.1525
+93,LHS_002,Rule-Based,0.535625
+94,LHS_002,Adaptive,0.128125
+95,LHS_002,Fixed Transfer 5,-0.079375
+96,LHS_002,Fixed Transfer 10,0.40625
+97,LHS_002,Fixed Transfer 15,0.404375
+98,LHS_002,Fixed Transfer 20,-0.3275
+99,LHS_126,Fixed Routing,0.805875
+100,LHS_126,Rule-Based,-0.1413125
+101,LHS_126,Adaptive,1.1523125
+102,LHS_126,Fixed Transfer 5,0.793375
+103,LHS_126,Fixed Transfer 10,-0.2598125
+104,LHS_126,Fixed Transfer 15,-0.5723125
+105,LHS_126,Fixed Transfer 20,-0.103125
+106,LHS_074,Fixed Routing,0.3835625
+107,LHS_074,Rule-Based,0.3835625
+108,LHS_074,Adaptive,0.080375
+109,LHS_074,Fixed Transfer 5,-0.4961875
+110,LHS_074,Fixed Transfer 10,0.6113125
+111,LHS_074,Fixed Transfer 15,-0.24125
+112,LHS_074,Fixed Transfer 20,1.1430625

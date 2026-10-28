@@ -1,0 +1,13 @@
+Input: Uncertainty_5_2_Main.tab
+Export format: Time-across
+Validated 572 simulation runs and 143 matched scenario groups
+Distributional/regret figures and robustness summary use 128 scenarios (Latin Hypercube only).
+Boundary and joint-stress cases are excluded from sampled distribution summaries but retained in separate output.
+Each scenario was applied to Fixed Routing, Rule-Based, Adaptive, and Fixed Transfer 10.
+Time grid verified: 0..120 months, 961 points, dt=0.125.
+Uncertainties sampled from user-selected hypothetical ranges; scenario fractions are NOT empirical probabilities.
+CRP=trapezoidal-integrated service / trapezoidal-integrated virgin material.
+Regret is best observed CRP within a matched scenario minus policy CRP; this is single-objective regret.
+Physical stocks checked nonnegative for all runs.
+Max absolute physical-material balance numerical discrepancy (kg): 6.4974
+Material-balance discrepancies from integration/export precision require interpretation and are not auto-certified.

@@ -1,0 +1,69 @@
+{
+  "sample_type": "Stratified Latin Hypercube (independent uniform design; epistemic uncertainty, not probabilities)",
+  "seed": 521203,
+  "parameter_definitions": [
+    {
+      "name": "Second Use Demand Share",
+      "baseline": 0.15,
+      "low": 0.05,
+      "high": 0.3
+    },
+    {
+      "name": "Return Capture Fraction",
+      "baseline": 0.6,
+      "low": 0.4,
+      "high": 0.8
+    },
+    {
+      "name": "Virgin Material Availability Rate",
+      "baseline": 7000,
+      "low": 5000,
+      "high": 8000
+    },
+    {
+      "name": "Reactive Repair Workload Intensity",
+      "baseline": 0.004,
+      "low": 0.003,
+      "high": 0.006
+    },
+    {
+      "name": "Verified Records per Resolved Product",
+      "baseline": 0.5,
+      "low": 0.25,
+      "high": 0.75
+    }
+  ],
+  "policies": [
+    {
+      "mode": 0,
+      "name": "Fixed Routing",
+      "fixed_transfer": 0
+    },
+    {
+      "mode": 1,
+      "name": "Rule-Based",
+      "fixed_transfer": 0
+    },
+    {
+      "mode": 2,
+      "name": "Adaptive",
+      "fixed_transfer": 0
+    },
+    {
+      "mode": 3,
+      "name": "Fixed Transfer 10",
+      "fixed_transfer": 10
+    }
+  ],
+  "shared_agent_settings": {
+    "Adaptive Information Dependence Switch": 1,
+    "Adaptive Forecast Dependence Switch": 1,
+    "Adaptive Decision Updating Switch": 1,
+    "Agent Planning Horizon": 6,
+    "Agent Maximum Labor Transfer Rate": 20
+  },
+  "pilot_scenarios": 15,
+  "main_scenarios": 143,
+  "pilot_runs": 60,
+  "main_runs": 572
+}

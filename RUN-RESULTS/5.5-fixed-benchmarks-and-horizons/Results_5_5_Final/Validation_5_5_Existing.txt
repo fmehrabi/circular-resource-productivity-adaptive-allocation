@@ -1,0 +1,5 @@
+Existing-data stage verified: 7 baseline policy runs and 572 uncertainty runs; 128 Latin Hypercube matched contexts analysed at 60/90/120 months.
+At 120 months, Adaptive beats Fixed Transfer 10 in 110/128 designed sampled contexts.
+Current existing stage does NOT establish alternative fixed-rate benchmark robustness under uncertainty.
+For alternative fixed rates in matched environments, export Benchmark_5_5_Main.tab from Vensim and run final stage.
+Scenario counts reflect a designed experiment, not real-world probabilities.

@@ -1,0 +1,13 @@
+Source file: Policy_Comparison_5_1_1.tab
+Number of runs: 7
+Time points: 961
+Time: 0.0 to 120.0 months
+Run S1: Fixed Routing
+Run S2: Rule-Based
+Run S3: Adaptive
+Run S4: Fixed Transfer 5
+Run S5: Fixed Transfer 10
+Run S6: Fixed Transfer 15
+Run S7: Fixed Transfer 20
+Numerical integrals use trapezoidal rule. No empirical data are assumed.
+NOTE: S1 and S2 baseline service delivery are IDENTICAL. Check whether demand is high enough that routing share saturates.

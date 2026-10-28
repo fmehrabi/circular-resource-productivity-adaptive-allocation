@@ -1,0 +1,1052 @@
+{UTF-8}
+Actual Virgin Material Use Rate  = A FUNCTION OF( Conventional Product Sales Rate,Product Material Content\
+		)
+	~	
+	~		|
+
+Adaptive Information Dependence Switch  = A FUNCTION OF( )
+	~	
+	~		|
+
+Net Physical Material Boundary Rate  = A FUNCTION OF( -Product Material Content,-Rejected Return Disposal Rate\
+		,-Uncollected Product Exit Rate,-Uncollected Service Fleet Retirement Rate) ~~|
+Net Physical Material Boundary Rate=Actual Virgin Material Use Rate
+	-
+	Product Material Content
+	* (
+	    Uncollected Product Exit Rate
+	    + Uncollected Service Fleet Retirement Rate
+	    + Rejected Return Disposal Rate
+	)
+	-
+	Recycling Residual Disposal Rate
+	~	kilogram/Month
+	~		|
+
+Recycling Residual Disposal Rate  = A FUNCTION OF( Product Material Content,Qualified Secondary Material Generation Rate\
+		,Recycling Processing Rate)
+	~	
+	~		|
+
+Recovery Net Accumulation Rate  = A FUNCTION OF( Total Captured Product Return Rate,Total Recovery Backlog Resolution Rate\
+		)
+	~	
+	~		|
+
+Adaptive Information Weight  = A FUNCTION OF( Adaptive Information Dependence Switch,\
+		Recovery Backlog,Verified Product Records,Verified Records per Resolved Product) ~~|
+Adaptive Information Weight=IF THEN ELSE(
+	    Adaptive Information Dependence Switch = 1,
+	    ZIDZ(
+	        Verified Product Records,
+	        Verified Product Records
+	        + Recovery Backlog
+	        * Verified Records per Resolved Product
+	    ),
+	    1
+	)
+	~	Dmnl
+	~		|
+
+Decision Policy Mode  = A FUNCTION OF( )
+	~	
+	~		|
+
+Agent Labor Transfer Rate  = A FUNCTION OF( Adaptive Effective Decision Score,Agent Maximum Labor Transfer Rate\
+		,Fixed Labor Transfer Rate) ~~|
+Agent Labor Transfer Rate=IF THEN ELSE(
+	    Decision Policy Mode = 2,
+	
+	    Agent Maximum Labor Transfer Rate
+	    * MAX(
+	        -1,
+	        MIN(1, Adaptive Effective Decision Score)
+	    ),
+	
+	    IF THEN ELSE(
+	        Decision Policy Mode = 3,
+	
+	        MAX(
+	            -Agent Maximum Labor Transfer Rate,
+	            MIN(
+	                Agent Maximum Labor Transfer Rate,
+	                Fixed Labor Transfer Rate
+	            )
+	        ),
+	
+	        0
+	    )
+	)
+	~	labor hour/Month
+	~		|
+
+Recovery Capacity Utilization Fraction  = A FUNCTION OF( Recovery Processing Capacity\
+		,Second Use Reentry Rate)
+	~	
+	~		|
+
+Repair Preventable Premature Exit Share  = A FUNCTION OF( )
+	~	
+	~		|
+
+Fixed Labor Transfer Rate  = A FUNCTION OF( )
+	~	
+	~		|
+
+Unused Recovery Processing Capacity Rate  = A FUNCTION OF( Recovery Processing Capacity\
+		,Total Recovery Backlog Resolution Rate)
+	~	
+	~		|
+
+Premature Product Exit Rate  = A FUNCTION OF( Premature Product Exit Hazard,Products in Use\
+		,Repair Preventable Premature Exit Share,-Service Availability) ~~|
+Premature Product Exit Rate=Products in Use * Premature Product Exit Hazard
+	* (
+	    1
+	    - Repair Preventable Premature Exit Share
+	    * Service Availability
+	)
+	~	product/Month
+	~		|
+
+Retention Routing Share  = A FUNCTION OF( Available Recovery Processing Rate,Available Second Use Demand Rate\
+		,Baseline Retention Routing Share,Decision Policy Mode) ~~|
+Retention Routing Share=    IF THEN ELSE(
+	        Decision Policy Mode = 0,
+	        Baseline Retention Routing Share,
+	        MIN(
+	            Baseline Retention Routing Share,
+	            ZIDZ(
+	                Available Second Use Demand Rate,
+	                Available Recovery Processing Rate
+	            )
+	        )
+	    )
+	~	Dmnl
+	~		|
+
+Agent Predicted Repair Backlog=MAX(
+	    0,
+	    Repair Work Backlog
+	    + Agent Planning Horizon * (
+	        Reactive Repair Work Arrival Rate
+	        - Base Reactive Maintenance Capacity * (
+	            1 - EXP(
+	                -Repair Work Backlog
+	                / (
+	                    Base Reactive Maintenance Capacity
+	                    * Repair Completion Time
+	                )
+	            )
+	        )
+	    )
+	)
+	~	labor hour
+	~		|
+
+Adaptive Decision Updating Switch=1
+	~	Dmnl
+	~		|
+
+Adaptive Effective Decision Score=IF THEN ELSE(
+	    Adaptive Decision Updating Switch = 1,
+	    Agent Decision Score,
+	    Adaptive Initial Decision Score
+	)
+	~	Dmnl
+	~		|
+
+Adaptive Forecast Dependence Switch=1
+	~	Dmnl
+	~		|
+
+Adaptive Initial Decision Score= INITIAL(Agent Decision Score)
+	~	Dmnl
+	~		|
+
+Agent Decision Score=Adaptive Information Weight
+	*
+	IF THEN ELSE(
+	    Adaptive Forecast Dependence Switch = 1,
+	
+	    ZIDZ(
+	        Agent Predicted Recovery Backlog
+	        - Recovery Backlog,
+	        Agent Predicted Recovery Backlog
+	        + Recovery Backlog
+	    ),
+	
+	    ZIDZ(
+	        Recovery Backlog,
+	        Recovery Backlog
+	        + Base Recovery Processing Capacity
+	        * Recovery Processing Time
+	    )
+	)
+	-
+	IF THEN ELSE(
+	    Adaptive Forecast Dependence Switch = 1,
+	
+	    ZIDZ(
+	        Agent Predicted Repair Backlog
+	        - Repair Work Backlog,
+	        Agent Predicted Repair Backlog
+	        + Repair Work Backlog
+	    ),
+	
+	    ZIDZ(
+	        Repair Work Backlog,
+	        Repair Work Backlog
+	        + Base Reactive Maintenance Capacity
+	        * Repair Completion Time
+	    )
+	)
+	~	Dmnl
+	~		|
+
+Effective Reactive Maintenance Capacity=MAX(
+	    0,
+	    Base Reactive Maintenance Capacity
+	    - Agent Labor Transfer Rate
+	)
+	~	labor hour/Month
+	~		|
+
+Agent Predicted Recovery Backlog=MAX(
+	    0,
+	    Recovery Backlog
+	    + Agent Planning Horizon * (
+	        Total Captured Product Return Rate
+	        - MIN(
+	            Recovery Backlog / Recovery Processing Time,
+	            Base Recovery Processing Capacity
+	        )
+	    )
+	)
+	~	product
+	~		|
+
+Recovery Processing Capacity=MAX(
+	    0,
+	    Base Recovery Processing Capacity
+	    + Agent Labor Transfer Rate
+	    * Agent Recovery Labor Productivity
+	)
+	~	product/Month
+	~		|
+
+Base Recovery Processing Capacity=700
+	~	product/Month
+	~		|
+
+Base Reactive Maintenance Capacity=350
+	~	labor hour/Month
+	~		|
+
+Total Tracked Physical Material=(
+	    Products in Use
+	    + Product Service Fleet
+	    + Recovery Backlog
+	    + Circular Product Inventory
+	)
+	* Product Material Content
+	+ Qualified Secondary Inventory
+	~	kilogram
+	~		|
+
+Total Useful Service Delivery Rate=Products in Use Service Rate
+	+
+	Product Service Fleet
+	* Service Output per Product
+	* Service Availability
+	~	service unit/Month
+	~		|
+
+Conventional Product Sales Rate=MIN(
+	    MAX(
+	        0,
+	        Desired Product Demand Rate
+	        - Circular Product Sales Rate
+	        - Second Use Reentry Rate
+	    ),
+	    Virgin Material Availability Rate
+	    / Product Material Content
+	)
+	~	product/Month
+	~		|
+
+Agent Maximum Labor Transfer Rate=20
+	~	labor hour/Month
+	~		|
+
+Agent Planning Horizon=6
+	~	Month
+	~		|
+
+Agent Recovery Labor Productivity=2
+	~	product/labor hour
+	~		|
+
+Uncollected Service Fleet Retirement Rate=Total Product Service System Fleet Retirement Rate\
+		 * 0.1
+	~	product/Month
+	~		|
+
+Available Circular Product Dispatch Rate=IF THEN ELSE( Requested Circular Product Dispatch Rate\
+		 > 0, Requested Circular Product Dispatch Rate * (1 - EXP(-Circular Product Inventory\
+		 / (Requested Circular Product Dispatch Rate * Product Dispatch Time))), 0 )
+	~	product/Month
+	~		|
+
+Total Qualified Secondary Material Receipt Rate=Qualified Secondary Material Generation Rate
+	~	kilogram/Month
+	~		|
+
+Newly Verified Unique Record Rate=Total Recovery Backlog Resolution Rate * Verified Records per Resolved Product\
+		*1.2
+	~	record/Month
+	~		|
+
+Repair Service Downtime Fraction=MIN(1, Repair Work Backlog / Repair Downtime Reference Backlog\
+		)
+	~	Dmnl
+	~		|
+
+Premature Product Exit Hazard=0.00277778
+	~	1/Month
+	~		|
+
+Captured Service Fleet Retirement Rate=Total Product Service System Fleet Retirement Rate\
+		 * 0.9
+	~	product/Month
+	~		|
+
+Total Product Departure Rate=MIN(
+	    Products in Use / TIME STEP,
+	    End of Life Exit Rate
+	    + Premature Product Exit Rate
+	)
+	~	product/Month
+	~		|
+
+Reactive Repair Work Completion Rate=Effective Reactive Maintenance Capacity * (1 - EXP\
+		(-Repair Work Backlog / (Effective Reactive Maintenance Capacity * Repair Completion Time\
+		)))
+	~	labor hour/Month
+	~		|
+
+Recycling Routing Share=1 - Retention Routing Share - 0.15
+	~	Dmnl
+	~		|
+
+Rejected Return Disposal Rate=Available Recovery Processing Rate * 0.15
+	~	product/Month
+	~		|
+
+Second Use Reentry Rate=MIN ( Available Recovery Processing Rate * Retention Routing Share\
+		 , Available Second Use Demand Rate )
+	~	product/Month
+	~		|
+
+Repair Downtime Reference Backlog=3000
+	~	labor hour
+	~		|
+
+Products in Use Service Rate=MIN ( Products in Use * Service Output per Product * Service Availability\
+		 , Desired Nonfleet Service Demand Rate )
+	~	service unit/Month
+	~		|
+
+Reactive Repair Work Arrival Rate=(Products in Use + Product Service Fleet) * Reactive Repair Workload Intensity
+	~	labor hour/Month
+	~		|
+
+Desired Product Demand Rate=1200
+	~	product/Month
+	~		|
+
+Verified Records per Resolved Product=0.5
+	~	record/product
+	~		|
+
+Total Product Service System Fleet Retirement Rate=MIN(Product Service Fleet / TIME STEP\
+		, Product Service Fleet / Product Service Fleet Lifetime)
+	~	product/Month
+	~		|
+
+Reactive Repair Workload Intensity=0.004
+	~	labor hour/(product*Month)
+	~		|
+
+Total Product Service System Fleet Acquisition Rate=Circular Product Fleet Allocation Rate\
+		*1.2
+	~	product/Month
+	~		|
+
+Total Qualified Secondary Material Removal Rate=Qualified Secondary Material Use Rate
+	~	kilogram/Month
+	~		|
+
+Recovery Processing Time=1
+	~	Month
+	~		|
+
+Available Recovery Processing Rate=MIN(
+	        Recovery Backlog / Recovery Processing Time,
+	        Recovery Processing Capacity
+	    )
+	~	product/Month
+	~		|
+
+Baseline Retention Routing Share=0.35
+	~	Dmnl
+	~		|
+
+Requested Circular Product Dispatch Rate=Desired Circular Product Demand Rate
+	    + Circular Fleet Allocation Request Rate
+	~	product/Month
+	~		|
+
+Circular Product Sales Rate=    MAX(
+	        0,
+	        Available Circular Product Dispatch Rate
+	        - Circular Product Fleet Allocation Rate
+	    )
+	~	product/Month
+	~		|
+
+Repair Completion Time=0.5
+	~	Month
+	~		|
+
+Product Dispatch Time=1
+	~	Month
+	~		|
+
+Circular Product Completion Rate=    Circular Manufacturing Capacity
+	    * (
+	        1 - EXP(
+	            - Qualified Secondary Inventory
+	            / (
+	                Circular Manufacturing Capacity
+	                * Product Material Content
+	                * Material Preparation Time
+	            )
+	        )
+	    )
+	~	product/Month
+	~		|
+
+Circular Product Fleet Allocation Rate=    MIN(
+	        Circular Fleet Allocation Request Rate,
+	        Available Circular Product Dispatch Rate
+	    )
+	~	product/Month
+	~		|
+
+Material Preparation Time=2
+	~	Month
+	~		|
+
+Captured Products in Use Return Rate=Total Product Departure Rate
+	* Return Capture Fraction
+	~	product/Month
+	~		|
+
+Uncollected Product Exit Rate=Total Product Departure Rate
+	* (1 - Return Capture Fraction)
+	~	product/Month
+	~		|
+
+Available Second Use Demand Rate=Desired Product Demand Rate * Second Use Demand Share
+	~	product/Month
+	~		|
+
+Circular Fleet Allocation Request Rate=40
+	~	product/Month
+	~		|
+
+Circular Manufacturing Capacity=400
+	~	product/Month
+	~		|
+
+Circular Product Demand Share=0.25
+	~	Dmnl
+	~		|
+
+Circular Product Inventory= INTEG (Circular Product Completion Rate-Total Circular Product Dispatch Rate\
+		,
+		2000 )
+	~	product
+	~		|
+
+Desired Circular Product Demand Rate=Desired Product Demand Rate * Circular Product Demand Share
+	~	product/Month
+	~		|
+
+Desired Nonfleet Service Demand Rate=60000
+	~	service unit/Month
+	~		|
+
+Physical Product Lifetime=72
+	~	Month
+	~		|
+
+End of Life Exit Rate=MIN(
+	    Products in Use / Physical Product Lifetime,
+	    Products in Use / TIME STEP
+	)
+	~	product/Month
+	~		|
+
+Product Material Content=8
+	~	kilogram/product
+	~		|
+
+Product Service Fleet= INTEG (Total Product Service System Fleet Acquisition Rate - Total Product Service System Fleet Retirement Rate\
+		,
+		10000)
+	~	product
+	~		|
+
+Product Service Fleet Lifetime=72
+	~	Month
+	~		|
+
+Products in Use= INTEG (Total Product Entry Rate-Total Product Exit Rate,
+		60000)
+	~	product
+	~		|
+
+Qualified Secondary Inventory= INTEG (Total Qualified Secondary Material Receipt Rate\
+		-Total Qualified Secondary Material Removal Rate,
+		10000 )
+	~	kilogram
+	~		|
+
+Qualified Secondary Material Generation Rate=Recycling Processing Rate * Product Material Content\
+		 * Recycling Mass Yield * Secondary Material Qualification Fraction
+	~	kilogram/Month
+	~		|
+
+Qualified Secondary Material Use Rate=Circular Product Completion Rate * Product Material Content
+	~	kilogram/Month
+	~		|
+
+Record Obsolescence Rate=MIN( Verified Product Records / Record Validity Time, Verified Product Records\
+		 / TIME STEP )
+	~	record/Month
+	~		|
+
+Record Validity Time=120
+	~	Month
+	~		|
+
+Recovery Backlog= INTEG (Total Captured Product Return Rate-Total Recovery Backlog Resolution Rate\
+		,
+		1000)
+	~	product
+	~		|
+
+Recycling Mass Yield=0.7
+	~	Dmnl
+	~		|
+
+Recycling Processing Rate=Available Recovery Processing Rate * Recycling Routing Share
+	~	product/Month
+	~		|
+
+Repair Work Backlog= INTEG (Reactive Repair Work Arrival Rate-Reactive Repair Work Completion Rate\
+		,
+		400 )
+	~	labor hour
+	~		|
+
+Return Capture Fraction=0.6
+	~	Dmnl
+	~		|
+
+Second Use Demand Share=0.25
+	~	Dmnl
+	~		|
+
+Secondary Material Qualification Fraction=0.85
+	~	Dmnl
+	~		|
+
+Service Availability=MAX( 0, MIN( 1, 1 - Repair Service Downtime Fraction ) )
+	~	Dmnl
+	~		|
+
+Service Output per Product=1
+	~	service unit/(product*Month)
+	~		|
+
+Total Captured Product Return Rate=Captured Products in Use Return Rate + Captured Service Fleet Retirement Rate
+	~	product/Month
+	~		|
+
+Total Circular Product Dispatch Rate=Circular Product Sales Rate + Circular Product Fleet Allocation Rate
+	~	product/Month
+	~		|
+
+Total Product Entry Rate=Conventional Product Sales Rate + Circular Product Sales Rate\
+		 + Second Use Reentry Rate*1.5
+	~	product/Month
+	~		|
+
+Total Product Exit Rate=Captured Products in Use Return Rate + Uncollected Product Exit Rate
+	~	product/Month
+	~		|
+
+Total Recovery Backlog Resolution Rate=Second Use Reentry Rate + Recycling Processing Rate\
+		 + Rejected Return Disposal Rate
+	~	product/Month
+	~		|
+
+Verified Product Records= INTEG (Newly Verified Unique Record Rate-Record Obsolescence Rate\
+		,
+		4000)
+	~	record
+	~		|
+
+Virgin Material Availability Rate=7000
+	~	kilogram/Month
+	~		|
+
+********************************************************
+	.Control
+********************************************************~
+		Simulation Control Parameters
+	|
+
+FINAL TIME  = 120
+	~	Month
+	~	The final time for the simulation.
+	|
+
+INITIAL TIME  = 0
+	~	Month
+	~	The initial time for the simulation.
+	|
+
+SAVEPER  = 
+        TIME STEP
+	~	Month [0,?]
+	~	The frequency with which output is stored.
+	|
+
+TIME STEP  = 0.125
+	~	Month [0,?]
+	~	The time step for the simulation.
+	|
+
+\\\---/// Sketch information - do not modify anything except names
+V300  Do not put anything below this section - it will be ignored
+*View 1
+$-1--1--1,0,|12||-1--1--1|-1--1--1|-1--1--1|-1--1--1|-1--1--1|96,96,102,2
+10,1,Products in Use,386,54,113,27,3,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,2,Repair Work Backlog,386,699,113,27,3,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,3,Product Service Fleet,386,506,113,27,3,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,4,Recovery Backlog,386,902,113,27,3,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,5,Circular Product Inventory,386,1115,113,27,3,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,6,Qualified Secondary Inventory,386,1318,113,27,3,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,7,Verified Product Records,386,1501,113,27,3,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+12,8,48,59,54,25,15,0,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,9,11,8,100,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(123,54)|
+1,10,11,1,4,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(224,54)|
+11,11,0,168,54,6,8,34,3,0,2,1,0,0,0,0-0-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,12,Total Product Entry Rate,168,88,48,26,40,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+12,13,48,706,54,25,15,0,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,14,16,1,100,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(538,54)|
+1,15,16,13,4,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(635,54)|
+11,16,0,583,54,6,8,34,3,0,2,1,0,0,0,0-0-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,17,Total Product Exit Rate,583,88,58,26,40,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+12,18,48,59,506,25,15,0,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,19,21,18,100,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(125,506)|
+1,20,21,3,4,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(225,506)|
+11,21,0,171,506,6,8,34,3,0,2,1,0,0,0,0-0-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,22,Total Product Service System Fleet Acquisition Rate,171,543,74,29,40,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+12,23,48,706,506,25,15,0,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,24,26,3,100,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(538,506)|
+1,25,26,23,4,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(635,506)|
+11,26,0,583,506,6,8,34,3,0,2,1,0,0,0,0-0-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,27,Total Product Service System Fleet Retirement Rate,583,547,74,33,40,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+12,28,48,59,699,25,15,0,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,29,31,28,100,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(125,699)|
+1,30,31,2,4,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(226,699)|
+11,31,0,172,699,6,8,34,3,0,2,1,0,0,0,0-0-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,32,Reactive Repair Work Arrival Rate,172,729,67,22,40,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+12,33,48,706,699,25,15,0,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,34,36,2,100,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(538,699)|
+1,35,36,33,4,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(635,699)|
+11,36,0,583,699,6,8,34,3,0,2,1,0,0,0,0-0-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,37,Reactive Repair Work Completion Rate,583,737,56,30,40,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+12,38,48,59,902,25,15,0,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,39,41,38,100,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(124,902)|
+1,40,41,4,4,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(224,902)|
+11,41,0,169,902,6,8,34,3,0,2,1,0,0,0,0-0-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,42,Total Captured Product Return Rate,169,936,70,26,40,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+12,43,48,706,902,25,15,0,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,44,46,4,100,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(546,902)|
+1,45,46,43,4,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(643,902)|
+11,46,0,599,902,6,8,34,3,0,2,1,0,0,0,0-0-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,47,Total Recovery Backlog Resolution Rate,599,938,76,28,40,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+12,48,48,59,1115,25,15,0,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,49,51,48,100,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(123,1115)|
+1,50,51,5,4,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(223,1115)|
+11,51,0,167,1115,6,8,34,3,0,2,1,0,0,0,0-0-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,52,Circular Product Completion Rate,167,1149,59,26,40,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+12,53,48,706,1115,25,15,0,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,54,56,5,100,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(541,1115)|
+1,55,56,53,4,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(638,1115)|
+11,56,0,589,1115,6,8,34,3,0,2,1,0,0,0,0-0-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,57,Total Circular Product Dispatch Rate,589,1151,72,28,40,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+12,58,48,59,1318,25,15,0,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,59,61,58,100,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(125,1318)|
+1,60,61,6,4,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(226,1318)|
+11,61,0,172,1318,6,8,34,3,0,2,1,0,0,0,0-0-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,62,Total Qualified Secondary Material Receipt Rate,172,1356,70,30,40,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+12,63,48,706,1318,25,15,0,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,64,66,6,100,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(543,1318)|
+1,65,66,63,4,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(640,1318)|
+11,66,0,593,1318,6,8,34,3,0,2,1,0,0,0,0-0-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,67,Total Qualified Secondary Material Removal Rate,593,1352,71,26,40,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+12,68,48,59,1501,25,15,0,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,69,71,68,100,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(125,1501)|
+1,70,71,7,4,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(226,1501)|
+11,71,0,172,1501,6,8,34,3,0,2,1,0,0,0,0-0-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,72,Newly Verified Unique Record Rate,172,1536,72,27,40,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+12,73,48,706,1501,25,15,0,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,74,76,7,100,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(538,1501)|
+1,75,76,73,4,0,0,22,1,192,0,0-64-64,|||0-0-0,1|(635,1501)|
+11,76,0,583,1501,6,8,34,3,0,2,1,0,0,0,0-0-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,77,Record Obsolescence Rate,583,1535,60,26,40,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,78,Captured Products in Use Return Rate,638,7,66,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,79,Uncollected Product Exit Rate,721,128,64,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,80,78,16,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(571,33)|
+1,81,79,17,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(655,97)|
+10,82,Desired Product Demand Rate,-116,250,52,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,83,Conventional Product Sales Rate,58,136,60,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,84,Circular Product Demand Share,-38,73,53,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,85,Desired Circular Product Demand Rate,-167,122,54,30,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,86,82,85,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-177,200)|
+1,87,84,85,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-105,78)|
+10,88,Circular Product Sales Rate,215,-3,55,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,89,Circular Product Fleet Allocation Rate,240,608,64,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,90,TIME STEP,896,239,50,14,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,91,Second Use Reentry Rate,295,135,64,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,92,Available Second Use Demand Rate,428,303,57,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,93,92,91,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(366,241)|
+10,94,Second Use Demand Share,88,245,65,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,95,End of Life Exit Rate,851,166,66,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,96,1,95,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(553,131)|
+10,97,Physical Product Lifetime,715,211,56,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,98,97,95,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(789,203)|
+1,99,90,95,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(862,212)|
+10,100,Return Capture Fraction,776,27,49,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,101,100,78,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(733,-3)|
+1,102,100,79,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(774,54)|
+10,103,Service Availability,596,232,60,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,104,Repair Service Downtime Fraction,672,306,61,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,105,104,103,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(601,283)|
+10,106,Service Output per Product,580,183,60,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,107,Products in Use Service Rate,416,144,51,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,108,Desired Nonfleet Service Demand Rate,454,233,54,30,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,109,108,107,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(422,205)|
+10,110,Recycling Processing Rate,593,1004,52,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,111,110,47,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(542,994)|
+10,112,Rejected Return Disposal Rate,787,931,51,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,113,112,47,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(702,943)|
+1,114,83,12,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(132,133)|
+1,115,88,12,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(158,29)|
+1,116,91,12,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(254,104)|
+10,117,Circular Fleet Allocation Request Rate,44,585,59,30,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,118,117,89,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(133,586)|
+1,119,89,22,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(257,565)|
+1,120,3,27,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(460,562)|
+10,121,Product Service Fleet Lifetime,567,637,52,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,122,121,27,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(569,590)|
+1,123,2,37,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(494,740)|
+10,124,Available Recovery Processing Rate,213,372,60,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,125,Recovery Processing Capacity,187,868,66,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,126,Retention Routing Share,252,243,57,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,127,Recycling Routing Share,679,1070,58,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,128,127,110,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(632,1043)|
+10,129,Captured Service Fleet Retirement Rate,171,1045,55,30,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,130,129,42,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(181,1009)|
+10,131,Product Material Content,380,1170,53,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,132,Virgin Material Availability Rate,-112,168,51,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,133,Circular Manufacturing Capacity,119,1243,70,23,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,134,6,52,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(232,1283)|
+1,135,133,52,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(119,1200)|
+1,136,131,52,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(273,1168)|
+10,137,Recycling Mass Yield,38,1429,51,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,138,Secondary Material Qualification Fraction,391,1438,61,30,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,139,Qualified Secondary Material Generation Rate,223,1438,63,30,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,140,137,139,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(120,1447)|
+1,141,138,139,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(319,1452)|
+1,142,139,62,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(188,1403)|
+10,143,Qualified Secondary Material Use Rate,562,1428,63,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,144,143,67,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(550,1402)|
+10,145,Record Validity Time,694,1593,63,19,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,146,7,77,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(464,1549)|
+1,147,145,77,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(621,1582)|
+10,148,Premature Product Exit Rate,587,-55,52,22,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,149,1,148,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(463,-7)|
+10,150,Total Product Departure Rate,805,-89,49,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,151,1,150,0,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(0,0)|
+1,152,95,150,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(886,48)|
+1,153,148,150,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(695,-88)|
+1,154,150,78,0,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(0,0)|
+1,155,150,79,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(843,32)|
+1,156,92,126,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(308,306)|
+1,157,124,126,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(211,319)|
+10,158,Repair Completion Time,725,770,58,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,159,158,37,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(666,731)|
+10,160,Material Preparation Time,45,1208,63,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,161,160,52,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(82,1167)|
+10,162,Product Dispatch Time,287,-62,56,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,163,Requested Circular Product Dispatch Rate,-81,18,60,30,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,164,85,163,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-175,69)|
+10,165,Available Circular Product Dispatch Rate,63,-2,56,30,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,166,163,165,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-19,-17)|
+1,167,162,165,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(172,-47)|
+1,168,165,88,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(136,-18)|
+10,169,Recovery Processing Time,149,451,66,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,170,169,124,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(187,419)|
+10,171,Baseline Retention Routing Share,350,362,57,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,172,171,126,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(281,333)|
+10,173,Products in Use,59,758,59,14,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,174,173,32,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(75,731)|
+1,175,3,31,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(317,615)|
+1,176,1,107,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(379,109)|
+1,177,106,107,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(513,136)|
+1,178,103,107,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(508,211)|
+10,179,Available Recovery Processing Rate,180,202,64,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,180,179,91,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(220,174)|
+1,181,126,91,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(276,190)|
+1,182,82,83,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-51,186)|
+1,183,132,83,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-39,137)|
+10,184,Product Material Content,6,213,57,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,185,184,83,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(47,188)|
+10,186,Total Recovery Backlog Resolution Rate,45,1584,53,25,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,187,Verified Records per Resolved Product,174,1621,65,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,188,187,72,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(154,1594)|
+1,189,186,72,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(127,1571)|
+10,190,Premature Product Exit Hazard,404,-80,60,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,191,190,148,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(499,-80)|
+10,192,Total Product Service System Fleet Retirement Rate,317,1042,66,30,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,193,192,129,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(255,1018)|
+10,194,Reactive Repair Workload Intensity,306,763,60,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,195,194,32,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(228,763)|
+10,196,Effective Reactive Maintenance Capacity,425,769,58,30,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,197,Repair Downtime Reference Backlog,830,268,59,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,198,196,37,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(513,776)|
+10,199,Repair Work Backlog,882,319,46,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,200,199,104,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(760,304)|
+1,201,197,104,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(764,272)|
+10,202,TIME STEP,440,609,50,14,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,203,202,27,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(500,595)|
+10,204,Retention Routing Share,481,1054,61,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,205,204,127,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(557,1071)|
+10,206,Available Recovery Processing Rate,744,979,64,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,207,206,110,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(684,1007)|
+10,208,Product Material Content,391,1376,57,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,209,Circular Product Completion Rate,724,1405,57,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,210,209,143,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(645,1420)|
+1,211,208,143,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(453,1409)|
+10,212,Qualified Secondary Material Generation Rate,591,1276,61,30,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,213,208,139,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(317,1387)|
+10,214,Recycling Processing Rate,46,1378,56,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,215,214,139,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(112,1408)|
+10,216,TIME STEP,490,1603,50,14,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,217,216,77,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(549,1585)|
+10,218,Conventional Product Sales Rate,418,1267,64,26,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,219,Recycling Processing Rate,692,1249,56,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,220,Circular Product Sales Rate,773,1150,57,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,221,220,57,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(691,1163)|
+10,222,Circular Product Fleet Allocation Rate,773,1204,57,30,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,223,222,57,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(676,1201)|
+10,224,Available Recovery Processing Rate,681,848,64,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,225,224,112,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(766,880)|
+10,226,Second Use Reentry Rate,551,850,47,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,227,226,46,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(607,879)|
+10,228,Captured Products in Use Return Rate,44,1023,63,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,229,228,42,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(109,993)|
+10,230,Circular Fleet Allocation Request Rate,-27,-69,59,30,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,231,230,163,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-64,-36)|
+10,232,Available Circular Product Dispatch Rate,116,656,60,30,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,233,232,89,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(194,649)|
+10,234,Circular Product Fleet Allocation Rate,365,-9,57,30,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,235,234,88,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(288,-31)|
+10,236,Total Recovery Backlog Resolution Rate,-89,301,60,30,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,237,Recovery Processing Capacity,497,403,64,24,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,238,237,124,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(344,401)|
+10,239,Recovery Backlog,379,444,66,14,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,240,239,124,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(306,442)|
+10,241,Circular Product Inventory,211,-105,57,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,242,241,165,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(110,-63)|
+10,243,Desired Product Demand Rate,570,345,56,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,244,243,92,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(537,318)|
+10,245,Second Use Demand Share,641,407,52,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,246,245,92,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(555,383)|
+10,247,TIME STEP,773,-22,50,14,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,248,247,150,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(800,-44)|
+10,249,Uncollected Service Fleet Retirement Rate,679,612,62,30,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,250,27,249,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(650,567)|
+1,251,88,83,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(120,44)|
+1,252,91,83,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(179,151)|
+10,253,Service Availability,499,-125,41,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,254,253,148,0,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(0,0)|
+10,255,Agent Labor Transfer Rate,-111,1083,46,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,256,Agent Recovery Labor Productivity,81,792,59,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,257,256,125,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(106,842)|
+10,258,Agent Planning Horizon,-66,556,49,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,259,Agent Maximum Labor Transfer Rate,36,1064,64,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,260,Agent Predicted Recovery Backlog,-24,479,58,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,261,Recovery Backlog,-94,418,66,14,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,262,261,260,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-86,446)|
+1,263,258,260,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-36,541)|
+10,264,Total Captured Product Return Rate,-176,461,52,30,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,265,264,260,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-109,483)|
+1,266,169,260,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(65,450)|
+10,267,Agent Predicted Repair Backlog,-75,668,51,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,268,Repair Work Backlog,-217,637,46,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,269,258,267,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-84,600)|
+1,270,268,267,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-148,640)|
+1,271,32,267,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(29,663)|
+10,272,Repair Completion Time,-36,743,62,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,273,272,267,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-83,741)|
+10,274,Agent Decision Score,-70,887,49,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,275,Recovery Backlog,-204,843,66,14,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,276,Agent Predicted Recovery Backlog,-20,981,62,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,277,275,274,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-152,875)|
+1,278,276,274,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-65,951)|
+10,279,Agent Predicted Repair Backlog,-200,960,55,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,280,279,274,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-165,939)|
+10,281,Repair Work Backlog,-116,1007,46,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,282,281,274,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-124,946)|
+1,283,259,255,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-15,1088)|
+10,284,Agent Labor Transfer Rate,193,800,49,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,285,284,125,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(139,830)|
+1,286,284,196,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(274,803)|
+10,287,Total Useful Service Delivery Rate,-124,1336,64,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,288,Products in Use Service Rate,-23,1278,55,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,289,Product Service Fleet,-220,1244,56,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,290,Service Output per Product,-121,1409,64,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,291,Service Availability,-107,1229,41,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,292,290,287,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-180,1377)|
+1,293,288,287,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-35,1311)|
+1,294,291,287,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-130,1271)|
+1,295,289,287,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-229,1289)|
+10,296,Base Reactive Maintenance Capacity,598,794,46,30,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,297,296,196,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(514,808)|
+10,298,Base Recovery Processing Capacity,10,833,64,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,299,298,125,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(86,862)|
+10,300,Base Reactive Maintenance Capacity,-201,732,49,30,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,301,300,267,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-143,718)|
+10,302,Base Recovery Processing Capacity,-193,546,52,30,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,303,302,260,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-123,529)|
+10,304,Adaptive Information Weight,402,1609,66,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,305,7,304,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(361,1550)|
+10,306,Recovery Backlog,271,1580,35,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,307,306,304,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(337,1628)|
+1,308,187,304,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(254,1663)|
+10,309,Adaptive Information Weight,-60,790,66,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,310,309,274,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-56,836)|
+10,311,Adaptive Forecast Dependence Switch,-226,901,63,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,312,311,274,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-148,908)|
+1,313,300,274,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-124,785)|
+1,314,298,274,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-5,865)|
+10,315,Recovery Processing Time,-193,799,58,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,316,315,274,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-118,831)|
+10,317,Repair Completion Time,39,939,62,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,318,317,274,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-25,942)|
+10,319,Adaptive Decision Updating Switch,-188,1496,57,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,320,Adaptive Initial Decision Score,-41,1539,49,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,321,Agent Decision Score,-88,1469,53,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,322,321,320,1,0,0,0,1,192,1,0-64-64,|||0-0-0,1|(-74,1508)|
+10,323,Adaptive Effective Decision Score,-121,1606,58,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,324,319,323,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-173,1544)|
+1,325,321,323,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-121,1531)|
+1,326,320,323,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-51,1572)|
+10,327,Adaptive Effective Decision Score,-38,1145,62,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,328,327,255,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-96,1133)|
+10,329,Recovery Processing Capacity,-127,358,68,23,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,330,Total Tracked Physical Material,769,456,54,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,331,Products in Use,897,453,59,14,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,332,3,330,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(561,464)|
+1,333,331,330,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(863,468)|
+10,334,Recovery Backlog,766,553,66,14,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,335,334,330,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(759,524)|
+10,336,Circular Product Inventory,884,521,57,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,337,336,330,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(801,511)|
+10,338,Product Material Content,890,397,57,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,339,338,330,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(799,410)|
+10,340,Qualified Secondary Inventory,773,352,38,30,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,341,340,330,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(750,399)|
+10,342,Net Physical Material Boundary Rate,802,642,66,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,343,Product Material Content,890,602,57,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+10,344,Uncollected Product Exit Rate,788,728,60,22,8,2,0,43,-1,0,0,0,128-128-128,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,345,249,342,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(716,651)|
+1,346,343,342,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(820,591)|
+1,347,344,342,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(780,696)|
+1,348,112,342,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(800,848)|
+10,349,Repair Preventable Premature Exit Share,625,-141,66,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,350,349,148,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(598,-106)|
+10,351,Decision Policy Mode,101,301,50,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,352,351,126,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(179,285)|
+10,353,Unused Recovery Processing Capacity Rate,51,368,64,30,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,354,236,353,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-19,320)|
+1,355,329,353,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-53,383)|
+10,356,Recovery Capacity Utilization Fraction,375,845,60,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,357,125,356,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(270,847)|
+1,358,226,356,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(466,827)|
+10,359,Fixed Labor Transfer Rate,-194,1037,46,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,360,359,255,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(-181,1072)|
+10,361,Recovery Net Accumulation Rate,379,970,60,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,362,47,361,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(481,948)|
+1,363,42,361,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(263,958)|
+10,364,Actual Virgin Material Use Rate,266,1219,56,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,365,131,364,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(356,1199)|
+1,366,218,364,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(355,1240)|
+10,367,Recycling Residual Disposal Rate,496,1212,60,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,368,131,367,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(458,1177)|
+1,369,219,367,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(611,1222)|
+1,370,212,367,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(579,1241)|
+10,371,Adaptive Information Dependence Switch,582,1643,66,26,8,3,0,42,-1,0,0,0,0-0-0,0-0-0,Book Antiqua|11||0-0-0,0,0,0,0,0,0
+1,372,371,304,1,0,0,0,1,192,0,0-64-64,|||0-0-0,1|(488,1647)|
+///---\\\
+:L<%^E!@
+4:Time
+5:Repair Completion Time
+9:Higher Second-Use Demand
+19:102,0
+24:0
+25:120
+26:120
+23:0
+15:0,0,0,1,0,0
+27:0,
+34:0,
+42:0
+72:0
+73:0
+95:0
+96:0
+97:0
+77:0
+78:0
+102:0
+93:0
+94:0
+92:0
+91:0
+90:0
+87:0
+75:
+43:
+103:8,8,8,3,8
+105:0,0,0,0,0,0,0,0,0,0
+104:Times New Roman|12||0-0-0|0-0-0|-1--1--1|0-0-255|192-192-192|-1--1--1

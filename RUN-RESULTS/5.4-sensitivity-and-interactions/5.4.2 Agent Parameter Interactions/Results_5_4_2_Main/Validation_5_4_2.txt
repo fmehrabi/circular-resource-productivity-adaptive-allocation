@@ -1,0 +1,12 @@
+Analysis version: 5.4.2, actual Vensim export
+Stage: Main; Format: Time-across; Runs: 432; Contexts: 16
+Time grid: months 0..120, 961 points, interval 0.125
+Agent configurations: H=2/4/6/9/12 months, M=10/15/20/25/30 labor hour per month (Main)
+All 7 stocks checked nonnegative and output variables verified against run map.
+Decision policy comparators are unchanged between contexts: Rule-Based and Fixed Transfer 10.
+Maximum absolute numerical balance discrepancy: 1.93061 kg.
+Attention: integration/export discrepancy is a numerical consistency check, NOT empirical validation.
+Baseline H=6, M=20: CRP=10.174911
+Scenario-selection is intentionally balanced across discovered regions; frequencies are NOT probabilities.
+All statistics are calculated from model-generated hypothetical simulation outcomes.
+Python is used for offline postprocessing; the adaptive decision policy is simulated within Vensim.

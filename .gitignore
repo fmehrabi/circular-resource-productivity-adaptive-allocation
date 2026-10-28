@@ -1,0 +1,23 @@
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# VS Code local settings
+.vscode/
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files
+*.tmp
+*.bak
+~$*
